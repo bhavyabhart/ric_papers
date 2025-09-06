@@ -1,0 +1,19 @@
+Application ID: RIC6a529eaf
+Title: Experimental Analysis of Enhanced FSO Communication Using Karhunen–Loève Function- Based Beam Optimization
+Abstract: Free Space Optical (FSO) communication offers high-speed, license-free data transmission using light beams. Advanced multiplexing techniques, including the use of structured light such as Orbital Angular Momentum (OAM) and Zernike modes, enhance capacity but face challenges like intermodal crosstalk. This paper addresses these limitations by introducing Karhunen–Loève (KL) modes, derived from Zernike modes, for improved orthogonality and signal stability. Experimental analysis using a Ferroelectric Liquid Crystal Spatial Light Modulator (FLCSLM) demonstrates the superior performance of KL modes in stability and signal detection. Results confirm KL modes as a promising solution for robust, high-capacity FSO communication systems.
+
+Keywords: Free Space Optical Communication, Computer Generated Holography, Spatial Light Modulator,  Zernike Polynomial, Karhunen Loeve Function
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Nimish Gupta, g.nimish@iitg.ac.in, PhD Student, Indian Institute of Technology Guwahati
+
+Corresponding Author: Nimish Gupta (g.nimish@iitg.ac.in)
+
+--- Presenter ---
+Nimish Gupta, g.nimish@iitg.ac.in, PhD Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-03 07:17:22

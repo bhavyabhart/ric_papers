@@ -1,0 +1,24 @@
+Application ID: RIC724257a9
+Title: Organic Polymer-Assisted Fabrication of Gold Nanocomposites
+Abstract: Gold nanocomposites (AuNCs) represent a significant advancement in nanotechnology due to their distinctive optical and structural properties. This study presents an eco-friendly approach to synthesizing AuNCs using an organic biopolymer that serves as both a reducing and stabilizing agent. The synthesis was performed under mild conditions, minimizing the use of hazardous chemicals and aligning with green chemistry principles. Characterization techniques, including UV-Vis spectroscopy, XRD, FTIR, and SEM, confirmed the successful formation and stability of the AuNCs. The UV-Vis analysis indicated a progressive morphological development over a 5-day period, culminating in stable nanocomposites with a characteristic absorbance peak at 540 nm.
+Keywords: nanocomposites, nanomaterials, organic polymers
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Arijit Mohanta, arijitmohanta2003@gmail.com, Student, Dept of Chemical Engineering, IIT Guwahati
+Author 2: Anchit Rajiv Prasad, p.anchit@iitg.ac.in, Student, Dept of Chemistry, IIT Guwahati
+Author 3: Saurabh Dubey, saurabh.dubey@iitg.ac.in, Student, Centre for Nanotechnology, IIT Guwahati
+Author 4: Srijita De, d.srijita@iitg.ac.in, Student, Centre for Nanotechnology, IIT Guwahati
+Author 5: Sachin Kumar Sharma, sachin.ks@iitg.ac.in, Student, Dept of Chemical Engineering, IIT Guwahati
+Author 6: Mohd Najmus Saquib, mohd.saquib@iitg.ac.in, Student, Dept of Chemical Engineering, IIT Guwahati
+Author 7: Prof. Dipankar Bandyopadhyay, dipban@iitg.ac.in, Professor, Dept of Chemical Engineering, Centre for Nanotechnology, Jyoti and Bhupat Mehta School of Health Science, IIT Guwahati
+
+Corresponding Author: Prof. Dipankar Bandyopadhyay (dipban@iitg.ac.in)
+
+--- Presenter ---
+Arijit Mohanta, arijitmohanta2003@gmail.com, Student, Dept of Chemical Engineering, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 17:48:47

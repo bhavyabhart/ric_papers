@@ -1,0 +1,33 @@
+Application ID: RIC3dc69d81
+Title: Dual Inhibition of HIF-1α and SOX2 in Glioblastoma: A Combined Strategy to Suppress Stemness, Enhance TMZ Sensitivity, and Improve Prognosis
+Abstract: Dual Inhibition of HIF-1α and SOX2 in Glioblastoma: A Multi-Modal Strategy to Suppress Stemness, Restore Temozolomide Sensitivity, and Improve Prognosis
+
+Glioblastoma multiforme (GBM) is a highly aggressive brain tumor characterized by treatment resistance and tumor recurrence. This resistance is partly due to glioma stem-like cells (GSCs) maintained by hypoxic conditions within the tumor microenvironment. Two key factors, Hypoxia-Inducible Factor-1 alpha (HIF-1α) and SOX2, contribute significantly to GSC stemness and chemotherapy resistance. This study proposes a dual inhibition approach targeting both HIF-1α and SOX2 to suppress stemness markers, restore sensitivity to temozolomide (TMZ), and improve patient prognosis.
+
+Using molecular docking tools such as PyRx and SwissDock, inhibitors like PX-478 are modeled for their binding affinity to HIF-1α, while potential dual-targeting compounds are explored. Bioinformatics analyses of The Cancer Genome Atlas (TCGA) datasets via GEPIA and cBioPortal assess co-expression patterns of HIF-1α and SOX2 and their correlation with overall survival in GBM patients. Additionally, RNA-seq data is analyzed to predict changes in stemness gene expression (e.g., CD133, NANOG, OCT4) following inhibition.
+
+This study is based on in-silico molecular docking and bioinformatics analyses. Future experimental validation through wet lab work is planned to confirm these findings.
+
+Expected outcomes include a stronger reduction of stemness markers and increased TMZ sensitivity under hypoxic conditions with dual inhibition compared to single targets. High co-expression of HIF-1α and SOX2 is anticipated to correlate with poorer survival, validating the therapeutic relevance of this approach.
+
+This computational and bioinformatics study lays the foundation for future experimental validation and dual-inhibitor development, offering a promising multi-modal strategy to improve GBM treatment.
+Keywords: Glioblastoma, HIF-1α, SOX2, Stemness, Hypoxia, Temozolomide Resistance, Molecular Docking, Bioinformatics, TCGA, Dual Inhibition
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Amatya Singh, amatyasingh4@gmail.com, Independent Researcher, High School Student
+
+Corresponding Author: Amatya Singh (amatyasingh4@gmail.com)
+
+--- Presenter ---
+Amatya Singh, amatyasingh4@gmail.com, Independent Researcher, High School Student
+
+Mode of Presentation: oral
+Submitted At: 2025-07-24T06:35:57.538595

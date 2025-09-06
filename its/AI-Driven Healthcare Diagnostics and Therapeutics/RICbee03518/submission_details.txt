@@ -1,0 +1,32 @@
+Application ID: RICbee03518
+Title:  Cirrhosis Prediction Using Machine Learning Algorithms and Convolutional Neural Networks
+Abstract: Cirrhosis, a progressive and life-threatening liver disorder, is a major global health concern that demands early and accurate diagnosis for effective treatment. Traditional diagnostic methods often rely on invasive procedures and manual interpretation of imaging data, which may lead to delays and inconsistencies. In recent years, machine learning (ML) and deep learning (DL) approaches have shown significant promise in advancing medical diagnostics. This study investigates the application of multiple machine learning algorithms—Convolutional Neural Networks (CNN), Support Vector Machines (SVM), Decision Trees, K-Nearest Neighbors (KNN), Gaussian Naive Bayes (GNB), and Gradient Boosting (GBoost)—for the prediction of cirrhosis using a publicly available dataset comprising 14,000 liver images (https://osf.io/cuk24/
+).
+
+The experimental framework involved preprocessing of medical images, feature extraction, and training of models using standard supervised learning techniques. Model performance was evaluated based on widely accepted classification metrics including accuracy, precision, recall, and F1-score. Results reveal that while traditional algorithms such as SVM, KNN, and Decision Trees perform reasonably well, CNN significantly outperforms them in both accuracy and generalization. Specifically, CNN achieved a training accuracy of 93% and a testing accuracy of 92%, demonstrating its robustness in handling high-dimensional image data.
+
+The comparative analysis highlights several important findings: (a) CNN consistently surpasses conventional algorithms by leveraging automated feature extraction from images, (b) preprocessing and appropriate feature engineering play a critical role in improving prediction reliability, (c) ML models provide a non-invasive, rapid, and cost-effective tool for clinical decision support, and (d) CNN-based systems hold strong potential for integration into real-world medical imaging applications.
+
+This study underscores the transformative role of deep learning in healthcare, particularly in liver disease diagnostics. By providing a scalable and accurate diagnostic support system, CNNs not only advance cirrhosis prediction but also contribute broadly to the future of AI-driven medical imaging solutions.
+Keywords: Cirrhosis prediction, Machine learning, Deep learning, Convolutional Neural Network (CNN), Support Vector Machine (SVM), Decision Tree, K-Nearest Neighbors (KNN), Gaussian Naive Bayes (GNB), Gradient Boosting, Medical imaging, Feature extraction, Clinical decision support.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: alaina shoeb, alaina.2226csit1050@kiet.edu, student, kiet group of institution
+Author 2: dhruvji, dhruv.2226csit1076@kiet.edu, student, kiet group of institution
+Author 3: ayush maithil, ayush.2226csit1062@kiet.edu, student, kiet group of institution
+
+Corresponding Author: alaina shoeb (alaina.2226csit1050@kiet.edu)
+
+--- Presenter ---
+dhruvji, dhruv.2226csit1076@kiet.edu, student, kiet group of institution
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:26:53

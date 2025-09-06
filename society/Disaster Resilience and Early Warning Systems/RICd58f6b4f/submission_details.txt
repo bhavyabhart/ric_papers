@@ -1,0 +1,18 @@
+Application ID: RICd58f6b4f
+Title: Brahmaputra-CoPilot: An Offline, Multilingual AI Assistant for Flood and Landslide Resilience
+Abstract: Communities in Northeast India face recurring floods and landslides, yet existing advisories remain fragmented, English-centric, and difficult to act upon. We propose Brahmaputra-CoPilot, an offline, multilingual, code-mixed AI assistant that converts river-gauge, rainfall, and satellite data into hyperlocal “what, when, how” advisories accessible on low-cost Android phones. Powered by a distilled small LLM with citation guardrails, the system delivers clear voice and text guidance in Assamese, Hindi, and English. By combining edge AI, disaster analytics, and human-centered design, Brahmaputra-CoPilot enables timely, trusted early action, aligning with RIC’s vision of technology for society.
+Keywords: Disaster resilience, Edge AI, Multilingual NLP, Flood early warning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Priyanka Nayak, priyanka_2403res60@iitp.ac.in, Student, IIT Patna
+
+Corresponding Author: Priyanka Nayak (priyanka_2403res60@iitp.ac.in)
+
+--- Presenter ---
+Priyanka Nayak, priyanka_2403res60@iitp.ac.in, Student, IIT Patna
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 10:38:08

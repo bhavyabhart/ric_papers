@@ -1,0 +1,36 @@
+Application ID: RIC4974f481
+Title: Artificial Neural Network-Aided Computational Approach for Mechanophenotyping of Biological Cells for Disease Diagnostics
+Abstract: The artificial neural network (ANN) based models have shown the potential to provide
+alternate data-driven solutions in disease diagnostics, cell sorting and overcoming AFM-related
+limitations. Hertzian model-based prediction of mechanical properties of biological
+cells, although most widely used, has shown to have limited potential in determining constitutive
+parameters of cells of uneven shape and nonlinear nature of force-indentation curves
+in AFM-based cell nano-indentation. We report a new artificial neural network-aided
+approach, which takes into account, the variation in cell shapes and their effect on the predictions
+in cell mechanophenotyping. We have developed an artificial neural network
+(ANN) model which could predict the mechanical properties of biological cells by utilizing
+the force versus indentation curve of AFM. For cells with 1 μm contact length (platelets),
+we obtained a recall of 0.976 ± 0.03 and 0.996 ± 0.0 for cells with hyperelastic and linear
+elastic constitutive properties respectively with a prediction error of less than 10%. Also,
+for cells with 6–8 μm contact length (red blood cells), we obtained the recall of 0.975 in
+predicting mechanical properties with less than 15% error. We envisage that the developed
+technique can be used for better estimation of cells’ constitutive parameters by incorporating
+cell topography into account.
+Keywords: mechanophenotyping, AFM, ANN, FEM, nanoindentation, disease diagnostics
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1115/1.4056916
+
+--- Authors ---
+Author 1: Yuvaraj Kamble, yuvaraj_2121me19@iitp.ac.in, PhD Research Scholar, Indian Institute of Technology Patna
+Author 2: Abhishek Raj, araj@iitp.ac.in, Assistant Professor, Indian Institute of Technology Patna
+Author 3: Atul Thakur, athakur@iitp.ac.in, Associate Professor, Indian Institute of Technology Patna
+
+Corresponding Author: Atul Thakur (athakur@iitp.ac.in)
+
+--- Presenter ---
+Yuvaraj Kamble, yuvaraj_2121me19@iitp.ac.in, PhD Research Scholar, Indian Institute of Technology Patna
+
+Mode of Presentation: oral
+Submitted At: 2025-08-19 06:11:27

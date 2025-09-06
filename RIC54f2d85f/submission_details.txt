@@ -1,0 +1,19 @@
+Application ID: RIC54f2d85f
+Title: Exploring the role of FAM168B in neurodegeneration and cancer.
+Abstract: Myelin-associated inhibitors (MAIs) and chondroitin sulfate proteoglycans (CSPs) are the two main classes of axonal regeneration inhibitors in the central nervous system (CNS). FAM168B, a novel CNS-specific neuronal protein known as MANI (myelin-associated neurite-outgrowth inhibitor), has been identified as an axonal outgrowth inhibitor and might contribute to neurodegeneration. However, molecular pathways in mediating axonal outgrowth inhibition remain elusive. This study uses mRNA and protein expression analysis to understand the FAM168B expression in neurodegeneration using databases, e.g., Hippo Seq, the Human Protein Atlas (HPA), and Brain-RNA Seq. RNA-seq analysis and visualization of excitatory cell populations suggest elevated Fam168b expression in the
+Keywords: FAM168B, MANI,  neurite outgrowth, neuron, transcriptomics, neurodegenerative diseases 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sidharth Dash Sharma, d.sidharth@iitg.ac.in, PhD scholar, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+
+--- Presenter ---
+Sidharth Dash Sharma, d.sidharth@iitg.ac.in, PhD scholar, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-07T04:16:42.932854

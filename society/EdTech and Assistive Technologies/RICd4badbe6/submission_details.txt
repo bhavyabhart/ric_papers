@@ -1,0 +1,29 @@
+Application ID: RICd4badbe6
+Title: Multisensory learning ecosystem for children with Learning Difficulties
+Abstract: Inclusion goes beyond classroom access, it means creating educational experiences that reflect the diverse ways children learn. With growing recognition of the importance of early identification and individualized support, there is a need to adapt proven models like Montessori to address the developmental needs of children with early signs of learning disabilities (Fidler, 2003).
+Learning disabilities, as Jamieson notes, can appear as difficulties in reading, writing, math, memory, attention, or sensory processing. Conditions like dyslexia and dyscalculia often combine these challenges, and without early support, they can hinder not only academic progress but also broader development and self-esteem.
+This paper envisions a unified, inclusive ecosystem, rooted in educational theory and made practical through design, that enables every child to learn, express, and grow with confidence. True inclusion, as Dattke emphasizes, is achieved only when society takes deliberate steps to create equitable opportunities (Dhatke, 2024)
+
+
+Keywords: learning, children, multi-sensory, ecosystem
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dhwani Doshi, dhwanidoshi02@gmail.com, Student, IITG
+Author 2: Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+Author 3: Dr  Shakuntala Acharya, shakuntala.a@iitg.ac.in, Asst Professor, IITG
+
+Corresponding Author: Kavyashree Venkatesh (v.kavyashree@iitg.ac.in)
+
+--- Presenter ---
+Dhwani Doshi, dhwanidoshi02@gmail.com, Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:30:39

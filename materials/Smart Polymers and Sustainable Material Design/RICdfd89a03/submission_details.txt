@@ -1,0 +1,25 @@
+Application ID: RICdfd89a03
+Title: Polyaminomethylsilsesquioxane Based Flow Improvers for Flow Assurance of North-east Indian Waxy Crude Oil
+Abstract: The constant exploration of conventional crude oil resources shifted the major focus to unconventional waxy crude oil reserves worldwide. Regionally, the Assam basin in the north-eastern India accounts for almost 15 % of total national crude oil output and is a significant contributor of high-wax crude oil with report of paraffin content in the range of 11-25 % posing serious issues in transportation and storage of crude oil. When temperature drops below a certain temperature known as Wax Appearance Temperature (WAT), n-paraffins in the oil phase begins to phase out, precipitate and crystalize into three-dimensional interlocked structures leading to deposition and gelation of the pipeline, reduced pipeline diameter, requiring expensive pigging operations. To mitigate these issues, flow improvers were utilized. But, due to certain limitations with complex synthetic protocols, toxicity and high carbon footprint, nanomaterial-based moieties when introduced with those polymer-based ones, improved the wax-crystal inhibition considerably. The use of polymeric nanocomposites to improve the rheology of waxy crude oil has paved the way for a new research frontier in the petroleum industry. In this research work, a novel polymeric nanomaterial Polyaminomethylsilsesquioxane (PAMSQ) was synthesized in the laboratory using two-step sol-gel method under basic conditions and the effect of the polymeric nanomaterial on the pour point depression and rheological properties of two Indian waxy crude oil (X1 and X2) was evaluated. The evaluation was carried out on the basis of changes in the mol% of the constituting organosilanes for PAMSQs (2,5,10,15 and 20). Excellent pour point depression and viscosity reduction effects has been achieved with PAMSQ5. The pour point was reduced from initial 33 ºC to 22 ºC with ΔPP = 11 ºC. Moreover, the degree of viscosity reduction (%DVR) drops more than 70% when compared to the raw untreated crude oil X1 supported by DSC and POM analyses.
+Keywords: Waxy crude oil, Polymeric Nanocomposite, Pour point depression, Wax appearance temperature, Polarized optical microscopy.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Bikash Kumar Das, bikashkumar@iitg.ac.in, Research Scholar, Department  of Chemistry, IITG
+Author 2: Abhijit kakati, abhijitkakati@iitg.ac.in, Assistant Professor, Department  of Chemical Engineering, IITG
+Author 3: Kalyan Raidongia, k.raidongia@iitg.ac.in, Professor, Department  of Chemistry, IITG
+
+Corresponding Author: Kalyan Raidongia (k.raidongia@iitg.ac.in)
+
+--- Presenter ---
+Bikash Kumar Das, bikashkumar@iitg.ac.in, Research Scholar, Department  of Chemistry, IITG
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 18:34:26

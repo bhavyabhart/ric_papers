@@ -1,0 +1,24 @@
+Application ID: RIC018376f5
+Title: Experimental Evaluation of Physicochemical and Geotechnical Properties of Bentonite
+Abstract: Safe management of landfill leachate requires barrier materials with low permeability, adequate swelling capacity, and chemical compatibility with aggressive environments. Bentonite has long been regarded as a promising liner material, but its performance must be verified through basic physicochemical and geotechnical characterization. In this study, the suitability of bentonite for landfill liner applications was assessed using a focused experimental program. Tests conducted includes pH, electrical conductivity (EC), specific gravity, liquid limit (LL), plastic limit (PL), and free swell index. These parameters were selected because they directly reflect the chemical stability, workability, and swelling potential that govern bentonite’s containment efficiency. The measured pH and EC values confirmed favorable ionic interaction behavior, while the free swell index indicated strong expansion potential in water. Atterberg limit tests revealed high plasticity, suggesting excellent workability and resistance to cracking under field conditions. Specific gravity values were consistent with reported ranges for high-quality bentonite. Collectively, these results reinforce the classification of bentonite as a reliable landfill liner material, with its physicochemical and geotechnical characteristics aligning well with the requirements of effective barrier systems. The study highlights the significance of basic index testing as a foundation for evaluating bentonite in waste containment applications.
+Keywords: bentonite, physicochemical, geotechnical properties
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Muhsina Shirin Barbhuiya, muhsina@iitg.ac.in, PhD Scholar, Indian Institute of Technology Guwahati
+Author 2: K Ravi, ravi.civil@iitg.ac.in, Associate Professor , Indian Institute of Technology Guwahati
+
+Corresponding Author: Muhsina Shirin Barbhuiya (muhsina@iitg.ac.in)
+
+--- Presenter ---
+Muhsina Shirin Barbhuiya, muhsina@iitg.ac.in, PhD Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:11:48

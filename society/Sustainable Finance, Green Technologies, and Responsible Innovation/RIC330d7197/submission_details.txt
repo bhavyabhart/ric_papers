@@ -1,0 +1,25 @@
+Application ID: RIC330d7197
+Title: Design and Analysis of a Liquid piston hydrogen Compressor for High-pressure Applications
+Abstract: High-pressure hydrogen compressors are used for hydrogen refueling, high-pressure hydrogen storage, and tube trailer filling. The development of efficient, cost-effective, and robust compression technology is a critical essential for the entire hydrogen value chain from production to refuelling stations. A liquid piston compressor (LPC) is one of the most efficient and reliable emerging compression technologies for these applications due to its quasi-isothermal, minimal noise, and frictionless operation [1]. LPC can achieve a very high value of isothermal efficiency and volumetric efficiency by applying heat transfer enhancement technology during the compression process [2][3]. LPC has very little specific energy consumption due to quasi-isothermal operations. This work focused on a comprehensive design and analysis for a three-stage LPC having a high output pressure of 1000 bar with a 4-bar input pressure for green hydrogen applications. A comparative analysis of different available hydrogen compressors has been done based on the required compression work and their specific work consumption. This study not only focused on the component design of LPC but also its endurance life and material modelling. The goal of these analyses is to understand the factors involved during compressor design and their implications on the compressor’s performance. A brief review of these works, as well as the different parameters used for the analysis, is presented in the paper. Based on these, in this work, modelling of LPC and a finite element analysis are carried out to predict stress distribution and factor of safety for the compression chamber under combined loading conditions, and the results are compared with a simple analytical design model developed by the authors for the optimization. It is ascertained from the experimental results available in the literature that this theoretical analysis provides a reasonably good prediction of the factor of safety. It is also shown that the design is
+Keywords: Hydrogen compression, Liquid piston compressor, FEM, Hydrogen Energy, High capacity pump
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Digvijay Kumar Gupta , g.digvijay@iitg.ac.in, Research Scholar , IIT Guwahati
+Author 2: Debanjan Mukherjee, dmukherjee@iitg.ac.in, Research Scholar , IIT Guwahati
+Author 3: Karuna Kalita, karuna.kalita@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Digvijay Kumar Gupta  (g.digvijay@iitg.ac.in)
+
+--- Presenter ---
+Debanjan Mukherjee, dmukherjee@iitg.ac.in, Research Scholar , IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:07:21

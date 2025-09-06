@@ -1,0 +1,19 @@
+Application ID: RIC5c4484ad
+Title: Unlocking Japanese Encephalitis drug properties: A QSPR approach with Topological Descriptors
+Abstract: Japanese Encephalitis Virus (JEV), a mosquito-borne RNA virus, poses a severe health risk in Asia, especially among children, by crossing the blood–brain barrier and causing neurological damage. With limited antiviral options, computational methods are valuable for drug evaluation. This study applies graph-theoretic approaches to six anti-JEV drugs using Quantitative Structure–Property Relationship (QSPR) modeling. Degree-based topological descriptors (TDs) and centrality measures were derived from molecular graphs and correlated with physicochemical properties via regression models. Results revealed strong predictive relationships, highlighting key descriptors that influence drug efficacy. Integrating graph theory with QSPR streamlines early drug profiling and supports therapeutic design.
+Keywords: Graph theory, Centrality measure, Molecular graph, drug design, flavivirus
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Prerana Kalita, preranakalita007@gmail.com, Research Scholar, Department of Molecular Biology and Biotechnology, Tezpur University, Tezpur, Assam- 784 028, India
+Author 2: Dr. Venkata Satish Kumar Mattaparthi, mvenkatasatishkumar@gmail.com, Professor, Department of Molecular Biology and Biotechnology, Tezpur University, Tezpur, Assam- 784 028, India
+
+Corresponding Author: Dr. Venkata Satish Kumar Mattaparthi (mvenkatasatishkumar@gmail.com)
+
+--- Presenter ---
+Prerana Kalita, preranakalita007@gmail.com, Research Scholar, Department of Molecular Biology and Biotechnology, Tezpur University, Tezpur, Assam- 784 028, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-21 12:35:46

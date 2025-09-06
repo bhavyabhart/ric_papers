@@ -1,0 +1,23 @@
+Application ID: RIC3fb4037c
+Title: The Practical Revolution of AI and ML
+Abstract: As the human population has grown, the demand for efficient development has increased, leading to a rise in new challenges. To deal with these challenges, the use of Artificial Intelligence and Machine Learning is necessary. Identification of the root cause of the problem is a necessary process. Creating an AI model suitable for the required task and utilising Machine Learning and Deep Learning for the proper functioning of the AI model. AI model undergoes a test run, and after debugging, it is ready for practical implementation. A public survey is also important for understanding how practically efficient the model is, and for fixing issues. With data analytics and predictive maintenance functionalities, the model guarantees optimal performance, with real-time data available.	By using Artificial Intelligence and Machine Learning, many problems can be solved in an instant. Artificial Intelligence is important for the development of society
+Keywords: Artificial Intelligence, Machine Learning, Deep Learning, Predictive Maintenance.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Aaryan Nilesh Kumbhar , aaryan.nilesh2025@vitstudent.ac.in, Student, VIT Chennai
+
+Corresponding Author: Aaryan Nilesh Kumbhar  (aaryan.nilesh2025@vitstudent.ac.in)
+
+--- Presenter ---
+Aaryan Nilesh Kumbhar , aaryan.nilesh2025@vitstudent.ac.in, Student, VIT Chennai
+
+Mode of Presentation: thesis
+Submitted At: 2025-08-31 18:33:43

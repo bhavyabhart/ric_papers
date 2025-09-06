@@ -1,0 +1,24 @@
+Application ID: RICa7ab9162
+Title: Optimizing Smart Buildings with AI and IoT Integration
+Abstract: As intelligent creatures, human beings have the inherent ability to learn from their environment and respond to new situations by integrating new experiences with their knowledge base. This process of learning and applying knowledge is what differentiates intelligent beings from “unintelligent” machines or non-automated machines. Therefore, a machine that can take information from its environment and make decisions on projected future data based on the past data can be said to be intelligent. Essentially, AI can be defined as the process of demonstrating that intelligence. This paper reflects on the reinforcement learning(RL) and deep learning(DL) models outperform traditional models by dynamically adjusting building operations based on real-time sensor data, occupancy patterns, and environmental conditions. Moreover, the study underscores the growing potential of hybrid AI models integrating IoT, blockchain, and cloud computing in enabling real-time energy monitoring, decentralized energy trading, and secure automation. AI-powered fault detection and predictive maintenance further improve building operations by reducing unexpected system failures, lowering maintenance costs by up to 35%, and extending equipment lifespan. To tackle these challenges, a Multi-faceted Smart Buildings using Deep Learning Framework (M-FSB-DLF) is proposed. It combines a comprehensive sensor network for data acquisition, advanced deep learning models like convolutional and recurrent neural networks, and reinforcement learning algorithms for adaptive control systems. The M-FSB-DLF has several potential uses, such as HVAC control, security systems, energy management, and occupancy optimization. By extensively analyzing simulations, this study shows that the proposed methodology improves building performance indicators such as energy efficiency, occupant comfort, resource utilization, security, and operational cost. Energy efficiency, system dependability, and user satisfaction are all shown to have markedly improved by a 20 % reduction in the simulations. Another critical gap is the lack of comprehensive studies that assess the long-term sustainability of AI-driven energy systems. Although many studies highlight the short-term
+Keywords: Artificial Intelligence (AI)  Reinforcement Learning (RL)  Deep Learning (DL)  Smart Buildings  Energy Efficiency  Building Energy Management Systems (BEMS)  IoT (Internet of Things)  Blockchain  Cloud Computing  Real-time Energy Monitoring  Predictive Maintenance  Fault Detection  HVAC Control  Occupancy Optimization  Adaptive Control Systems  Deep Learning Framework  Simulation  Energy Savings  Sustainability  Hybrid AI Models  Decentralized Energy Trading  Operational Reliability  Sensor Networks  Resource Utilization  I
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ishita Agrawal, ishag07.imag@gmail.com, student, Department of Computer Science Engineering(AI&ML),Vellore Institute Of Technology ,Chennai,India.
+Author 2: Reddem Manyatha Reddy, manyathareddy@gmail.com, student, Department of Computer Science Engineering(AI&ML),Vellore Institute Of Technology ,Chennai,India.
+
+Corresponding Author: Ishita Agrawal (ishag07.imag@gmail.com)
+
+--- Presenter ---
+Ishita Agrawal, ishag07.imag@gmail.com, student, Department of Computer Science Engineering(AI&ML),Vellore Institute Of Technology ,Chennai,India.
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:17:06

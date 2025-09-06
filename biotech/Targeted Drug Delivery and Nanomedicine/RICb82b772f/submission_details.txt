@@ -1,0 +1,24 @@
+Application ID: RICb82b772f
+Title: Therapeutic Modulation of RNA Splicing in Disease: Mechanistic Insights and Biotechnological Advances 
+Abstract: Pre-mRNA splicing is a central step in eukaryotic gene expression, ensuring accurate intron removal and exon ligation to generate mature mRNAs. Beyond canonical transcript formation, alternative splicing greatly expands proteomic diversity and enables context-specific/dependent regulation of cellular responses. This process is governed by the spliceosome, a dynamic, multimegadalton, ribonucleoprotein complex whose activity is modulated by cis-elements, RNA-binding proteins, ATP-dependent helicases, post-translational modifications, and molecular chaperones. Phosphorylation of SR proteins by SRPKs and CLKs, as well as RNA modifications such as N6-methyladenosine (m6A), further fine-tune splicing outcomes. Over the past two decades, mechanistic understanding of the spliceosome—its dynamic assembly, catalytic remodeling, and disassembly—has advanced significantly, revealing critical roles for ATP-dependent helicases, RNA-binding proteins, molecular chaperones, and epitranscriptomic modifications in maintaining splicing fidelity. These insights have underscored the potential for therapeutically targeting splicing processes. Mutations in splice sites or splicing regulators cause exon skipping, intron retention, or pathogenic isoforms. This in turn leads to aberrant splicing which is increasingly recognized as a driver of human disease, contributing to neuromuscular disorders such as spinal muscular atrophy (SMA) and Duchenne muscular dystrophy (DMD), retinal degenerations, hematological syndromes, and various cancers. Advances in biotechnology have transformed splicing into a therapeutic target. Antisense oligonucleotides, small-molecule modulators, and CRISPR-based RNA/DNA editing tools are now enabling precise modulation of splicing, bridging mechanistic insights with clinical translation. This article reviews the fundamental biology of RNA splicing, the consequences of aberrant splicing in disease, mechanistic insights leading to therapeutic innovation, and emerging RNA-based interventions. By integrating molecular understanding with translational strategies, it highlights the current state-of-the-art and future directions for RNA-targeted therapies.
+Keywords: Aberrant splicing, Antisense oligonucleotides (ASOs), Small-molecule splicing modulators, RNA therapeutics, Precision medicine
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Kirpa Yadav, kirpayadav6@gmail.com, POSTDOC, IIT Guwahati
+Author 2: Kusum K. Singh, kusumsingh@iitg.ac.in, Assistant professor, IIT Guwahati
+
+Corresponding Author: Kusum K. Singh (kusumsingh@iitg.ac.in)
+
+--- Presenter ---
+Kirpa Yadav, kirpayadav6@gmail.com, POSTDOC, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:14:55

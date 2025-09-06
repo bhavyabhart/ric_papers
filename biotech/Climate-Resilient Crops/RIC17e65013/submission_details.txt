@@ -1,0 +1,27 @@
+Application ID: RIC17e65013
+Title: Screening of Abiotic stress tolerant PGPE bacteria from Landrace rice: Potential Strain Identification and consortia preparation for trait Enhancement
+Abstract: From 3 landrace rice of Jharkhand—Karhani, Kaladani, and Tulsi Mukul—65 Endophytic Diazotrophic bacteria was isolated for multifunctional PGP (IAA, Siderophore Production and Phosphate solubilization) activity under abiotic stress (Temperature, pH, salinity, Heavy Metal-Zinc & Arsenic) for effective consortia preparation. Isolates were characterized both at biochemical and molecular (16s rDNA sequencing) level revealed B. megaterium, P. aryabhattai, S. hominis, and B. aryabhattai as major species, molecular screening verified the presence of nifH gene in 5 isolates confirming its nitrogen fixing ability. Quantitative assay showed highest IAA production by B. megaterium (28.6 µg/ml), highest Phosphate solubilization activity was in B. megaterium (74%), Siderophore production was also substantial, with B. megaterium forming largest halo zone (16 mm). Stress tolerance assay showed P. aryabhattai survived up to 10% NaCl, while B. megaterium and B. aryabhattai showed growth at broad temperature range (4–50°C) and tolerated acidic (pH 4) to neutral condition. Heavy metal resistance was evident, with B. megaterium and B. aryabhattai tolerating As and Zn stress at 200 ppm. Bacillus isolates developed over a wide temperature range (4–50°C) and withstood acidic (pH 4) to neutral environments, P. aryabhattai survived up to 10% NaCl. Ability of B. megaterium and B. aryabhattai to withstand Zn and As stress at 200 ppm demonstrated their resilience to heavy metals. Assays for stress tolerance demonstrated flexible resilient nature of these strains.
+The tested bio-consortia, combination of (B. megaterium), (P. aryabhattai), (B. aryabhattai), and (S. hominis) proved most effective potential train in enhancing rice growth, yield, and grain quality across tested varieties. Comparing Tulsi Mukul to control, plant dry weight increased by 24%, mature grains by 27%, and false grain formation dropped by 32%. Karhani and Kaladani showed comparable gains in yield and growth. 
+
+Keywords: Landrace, PGPEB, Siderophore , Endophytic ,nifH, Phosphate Solubilization, Consortia
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Md Zakir Hussain, hussainzakir543@gmail.com, Research Scholar, Ranchi University, Ranchi
+Author 2: Vishal Kumar Singh, vsevishal67@gmail.com, Research Scholar, Ranchi University, Ranchi
+Author 3: Ladly Rani, ladlyrani@gmail.com, HOD University Department of Botany & Director M.Sc. Biotechnology (Ranchi University, Ranchi), Ranchi University, Ranchi
+
+Corresponding Author: Ladly Rani (ladlyrani@gmail.com)
+
+--- Presenter ---
+Vishal Kumar Singh, vsevishal67@gmail.com, Research Scholar, Ranchi University, Ranchi
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 14:06:54

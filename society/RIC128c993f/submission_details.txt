@@ -1,0 +1,36 @@
+Application ID: RIC128c993f
+Title:  Generative AI for Livelihood and Value Creation in Assam's Agriculture
+Abstract: Technology for Society                                                 18 August,2025
+         Generative AI for Livelihood and Value Creation in Assam's Agriculture
+                                            Shreyashree Borthakur
+                    B.Tech, Assam Engineering College, Assam, India.
+                  Email of author : shreyashreeborthakur35@gmail.com
+
+Assam's agricultural sector, a cornerstone of its economy, is hampered by climate vulnerability, fragmented supply chains, and limited market access. These challenges not only lead to significant post-harvest losses (20-30%) and low farmer incomes but also disproportionately affect smallholder farmers and Self-Help Groups (SHGs), as a result of which the state's potential to become a key player in the high-value agri-food market is hindered.
+
+This study introduces that the strategic implementation of Generative AI (GenAI) can catalyze a paradigm shift in Assam's agriculture by addressing these systemic issues. We explore GenAI's capacity to transform the agri-food value chain by:
+1. Improving Market Access and Pricing: Creating real-time market intelligence platforms that connect farmers directly with buyers, reducing the influence of middlemen and ensuring fairer prices for producers.
+2. Empowering Smallholders and SHGs: Developing user-friendly GenAI tools that provide personalized advice on everything from cultivation to market linkages, thereby improving livelihoods and fostering economic resilience at the grassroots level.
+3. Boosting Niche Product Exports: Leveraging GenAI for digital marketing and supply chain traceability to enhance the global appeal and export potential of Assam's unique products, including tea, ginger, and pineapple.
+
+This research highlights that rather than just improving efficiency, GenAI can foster a more profitable, sustainable, and equitable agricultural ecosystem in Assam. By generating novel solutions to long-standing problems, GenAI offers a framework for Assam’s agriculture to strive in both local and global markets while creating lasting livelihood opportunities for those who depend on it the most.
+Keywords: Generative AI, Assam agriculture, post-harvest losses, smallholder farmers, supply chain, agricultural exports, livelihood improvement
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Shreyashree Borthakur, shreyashreeborthakur35@gmail.com, Student, Assam Science and Technology University
+
+Corresponding Author: Shreyashree Borthakur (shreyashreeborthakur35@gmail.com)
+
+--- Presenter ---
+Shreyashree Borthakur, shreyashreeborthakur35@gmail.com, Student, Assam Science and Technology University
+
+Mode of Presentation: oral
+Submitted At: 2025-08-19 17:48:42

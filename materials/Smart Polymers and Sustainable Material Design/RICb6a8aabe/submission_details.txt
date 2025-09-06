@@ -1,0 +1,27 @@
+Application ID: RICb6a8aabe
+Title: Viscoelastic material characterization and its constrained layer damping analysis
+Abstract: In this work, the mechanical properties of viscoelastic material are investigated by different
+material characterization processes to find a better damping material. First, the mechanical properties are
+investigated by uniaxial tension/compression test and viscoelastic properties of nitrile rubbers with three
+different Shore A hardness (55, 65 and 75) are determined experimentally through the dynamic mechanical analysis (DMA). Subsequently, the experimentally obtained dynamic properties are modelled through the four-parameter fractional Zener constitutive relation. After that, the performance of nitrile rubbers in the constrained layer damping (CLD) of vibration of a beam element is investigated. The beam element is taken in the sandwich configuration with the constrained rubber core between two stiff layers. The sandwich beam is considered to operate under a transverse triangular impulse excitation, and the corresponding linear transient responses are analyzed to address the usefulness of nitrile rubber-based CLD in structural vibration attenuation. The results reveal a good damping capability of all three nitrile rubbers, whereas the damping is higher for a lower value of shore A hardness of nitrile rubber.
+Keywords: Viscoelastic damping,constrained layer damping, fractional order derivative model, finite element method
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rahul Kumar, rahul kumar, reserch scholar, IIT Guwahati
+Author 2: Prof. Satyajit Panda, spanda@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Rahul Kumar (rahul kumar)
+
+--- Presenter ---
+Rahul Kumar, rahul kumar, reserch scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 06:17:27

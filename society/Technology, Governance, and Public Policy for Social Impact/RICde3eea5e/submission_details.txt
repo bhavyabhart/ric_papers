@@ -1,0 +1,25 @@
+Application ID: RICde3eea5e
+Title: Unravelling the Dynamics of University-Based Incubators: A Multi Method Framework for Entrepreneurial Ecosystem Development
+Abstract: University-based incubators (UBIs) have emerged as critical institutional actors in advancing entrepreneurial ecosystems by offering integrated support services to early-stage ventures. Beyond physical infrastructure, UBIs serve as conduits of mentorship, funding access, and innovation facilitation—bridging academia, industry, and government. Despite their prominence, the determinants of UBI effectiveness remain underexplored, particularly in emerging economies. Existing literature lacks a holistic understanding of how institutional, resource-based, relational, and policy factors interact to influence incubator and start-up outcomes.
+
+This study addresses this gap by developing a comprehensive, multi-method framework to model the causal relationships among key enablers of UBI performance. Using Total Interpretive Structural Modeling (TISM), MICMAC analysis, and Analytic Hierarchy Process (AHP), we analyze data from over 100 incubators and 300 incubated start-ups across India. The research identifies critical enablers such as leadership commitment, strategic mentorship, infrastructure, network orchestration, and policy alignment. Findings reveal that mentorship quality, leadership strength, and network capabilities exert the highest influence on ecosystem effectiveness. Infrastructure and financial support mechanisms function as dependent or linkage variables, contingent on higher-order drivers. The integration of TISM and MICMAC offers insights into structural interdependencies, while AHP aids in prioritizing factors based on expert judgment. The study offers actionable implications for incubator managers, policymakers, and university administrators by highlighting the importance of relational capital, infrastructure investment, and supportive regulatory frameworks. The proposed model can guide institutional strategies and inform policy design to strengthen incubator ecosystems and foster inclusive, innovation-driven growth.
+Keywords: University-based incubators, entrepreneurial ecosystems, innovation, mentorship, leadership commitment, network orchestration, TISM, MICMAC
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mohd Tabrej Alam, mohammadtabrej@kgpian.iitkgp.ac.in, research Scholar, Vinod Gupta School of Management, Indian Institute of Technology Kharagpur, India
+
+Corresponding Author: Mohd Tabrej Alam (mohammadtabrej@kgpian.iitkgp.ac.in)
+
+--- Presenter ---
+Mohd Tabrej Alam, mohammadtabrej@kgpian.iitkgp.ac.in, research Scholar, Vinod Gupta School of Management, Indian Institute of Technology Kharagpur, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 05:28:16

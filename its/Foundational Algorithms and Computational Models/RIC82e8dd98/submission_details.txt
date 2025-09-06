@@ -1,0 +1,20 @@
+Application ID: RIC82e8dd98
+Title: A Robust Higher-Order Compact Method for Unsteady Convection–Diffusion Problems with Runge–Kutta Time Advancement
+Abstract: We present high-order compact (HOC) finite-difference schemes for the two-dimensional unsteady convection–diffusion equation, combined with classical fourth-order Runge–Kutta (RK4) time integration. A nine-point stencil ensures high spatial accuracy, while explicit time marching retains simplicity and efficiency. Von Neumann stability analysis confirms robustness under convective conditions. Accuracy is validated on benchmarks with Dirichlet, Neumann, and periodic boundaries, including diffusion tests, cavity flow, and cylindrical wake problems. The method captures primary, secondary, and tertiary vortices, reproduces α, β, sub-α, and sub-β phenomena, and reveals a new simultaneous occurrence at Re=3000. Results agree with experiments, demonstrating robustness and suitability for complex unsteady flows.
+Keywords: Convection-diffusion, Navier-Stokes equations, Higher-order compact, RK fourth-order, High Re,  sub-α, and sub-β phenomena
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sumit Kumar, k.sumit@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Pratham Singh, s.pratham@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 3: Jiten C. Kalita, jiten@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Sumit Kumar (k.sumit@iitg.ac.in)
+
+--- Presenter ---
+Sumit Kumar, k.sumit@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 05:23:08

@@ -1,0 +1,24 @@
+Application ID: RIC4e9f1f22
+Title: A Sustainable Rechargeable Zn/MnO₂ Battery with Plastic Chip Electrode Architecture
+Abstract: Zinc-ion batteries (ZIBs) are promising candidates for safe and high-energy storage, yet their development is hindered by the scarcity of cathode materials that combine high potential with stable capacity. Stainless steel (SS) foil has emerged as a low-cost, corrosion-resistant current collector, showing superior stability over Ti, Ni, Al, and Cu foils in aqueous electrolytes. In parallel, the use of LiCl–based ionic liquid electrolytes enhances the reversibility of rechargeable Zn/MnO2 cells. In this work, a Plastic Chip Electrode (PCE) is introduced as the current collector for the MnO2 cathode, further improving electrode stability and extending shelf life. The cell design employs zinc (Zn) foil as the anode current collector, a cellulose-based separator infused with 1-butyl-3-methylimidazolium tetrafluoroborate ([Bmim][BF4]) as the electrolyte, and N-methyl-2-pyrrolidone (NMP) as the cathode slurry solvent. This configuration emphasizes sustainability and reproducibility, while maintaining energy density and operational stability. Electrochemical evaluation shows that the battery delivers an initial discharge specific capacity of 396.0 mAh•g-1 during the first cycle at a 0.1 kΩ load. A corresponding total energy density of 144.6 Wh•kg-1 is achieved under the same conditions. The synergy between Zn/MnO2 cathode chemistry and the PCE-based current collector provides a balance of sustainability, structural simplicity, and reliable electrochemical performance. Overall, this approach offers valuable guidance for the design of durable, cost-effective, and eco-conscious aqueous zinc-based energy storage systems with potential for scalable applications.
+Keywords: Ionic Liquid; Plastic Chip Electrode; Rechargeable Zn/MnO2 Batteries; Power; Specific capacity; Electrode/electrolyte interface
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: KULDIP M. KUKADIYA, kuldipkukadiya500@gmail.com, Ph.D. Student (CSIR-UGC NET-JRF), Department of Chemistry (DST-FIST Sponsored Department), Maharaja Krishnakumarsinhji Bhavnagar University, Bhavnagar, 364002 Gujarat, India
+Author 2: Tejas P. Joshi*, tejas2709@gmail.com, Professor, Department of Chemistry (DST-FIST Sponsored Department), Maharaja Krishnakumarsinhji Bhavnagar University, Bhavnagar, 364002 Gujarat, India
+
+Corresponding Author: KULDIP M. KUKADIYA (kuldipkukadiya500@gmail.com)
+
+--- Presenter ---
+KULDIP M. KUKADIYA, kuldipkukadiya500@gmail.com, Ph.D. Student (CSIR-UGC NET-JRF), Department of Chemistry (DST-FIST Sponsored Department), Maharaja Krishnakumarsinhji Bhavnagar University, Bhavnagar, 364002 Gujarat, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-22 08:36:05

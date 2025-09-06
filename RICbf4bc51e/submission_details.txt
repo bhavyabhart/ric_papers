@@ -1,0 +1,19 @@
+Application ID: RICbf4bc51e
+Title: Mesh-Free SPH Framework for Melt Pool Solidification with Forced Convection Effects
+Abstract: Laser Powder Bed Fusion (LPBF) melt pool evolution has traditionally been modeled with an emphasis on conduction, supported by benchmarks such as those from Promoppatum et al. (2017). However, these models frequently overlook the impact of fluid flow, which can play a significant role in shaping melt pool geometry and grain structure. In this study, we utilize an in-house GPU-parallelized Weakly Compressible Smoothed Particle Hydrodynamics (WCSPH) solver to replicate conduction-based predictions while also accounting for forced convection effects. Preliminary results demonstrate favorable alignment with Rosenthal-type models but highlight notable differences in melt pool geometry when convection is taken into consideration.
+Keywords: : Additive Manufacturing, Forced Convection, GPU Computing, Smoothed Particle Hydrodynamics, Thermal-Fluid Modelling
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Manav Sharma, amz238091@iitd.ac.in, Research Scholar, Indian Institute Of Technology Delhi
+Author 2: Prapanch Nair, Prapanch.Nair@am.iitd.ac.in, Assistant Professor, Indian Institute Of Technology Delhi
+
+Corresponding Author: Prapanch Nair (Prapanch.Nair@am.iitd.ac.in)
+
+--- Presenter ---
+Prapanch Nair, Prapanch.Nair@am.iitd.ac.in, Assistant Professor, Indian Institute Of Technology Delhi
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 13:34:27

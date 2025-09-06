@@ -1,0 +1,33 @@
+Application ID: RICd38d1e67
+Title: Current Diagnostic Techniques and Emerging Solutions for Low Bone Density Disorders: A Review
+Abstract: Low Bone Density Disorder is a non-diagnosed condition where bone density decreases below the standard value of 942 mg/cm2. This disorder leads to two conditions, namely Osteopenia and Osteoporosis. These two conditions are characterized by below-normal levels of minerals in the bone, leading to hollowing of the bone, ultimately resulting in unexplained fractures, sarcopenia, distorted walk, and other gait-related complications. This study gives an insight into the current diagnostic techniques like Dual Energy X-ray Absorptiometry (DEXA) [Figure 1], MRI, QCT, and other radiological and non-radiological means, and summarizes their pros and cons that affect the decision-making of the physician and medical staff. It also focuses on the recent techniques and emerging solutions like signal processing, Gait analysis, and Machine Learning approaches, which could pave the way for further research in this area.
+The summary from this review shows that
+a)	The diagnosis of Low Bone Density Disorder is an important concern, as the traditional techniques being utilized are radiation-based techniques.
+b)	The comparison between some existing diagnostic techniques with their specific Region of Interest (ROI), advantages, and disadvantages is shown in Table 1.
+c)	Recent work has shown promising results and may witness the utilization of multidomain techniques in the near future for better identification and improving the reliability of the condition, which may include methods from muscle estimation using surface electromyography (sEMG), muscle parameters, signal processing, machine learning, and other technologically advanced methods.
+
+Keywords: Low-bone-density, osteopenia, Osteoporosis, Dual energy x-ray absorptiometry, radiology, surface EMG signal,muscles, diagnostic techniques
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Lipika Boruah, lipika.boruah@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 2: Shahdah Khan, shahdab1921@gmail.com, Student, National Institute of Pharmaceutical Education and Research Guwahati
+Author 3: Subhojit Jash, subhojit.jash@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 4: Akshay Daydar, adaydar@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 5: Saurabh Kumar, saurabh@niperguwahati.in, Professor, National Institute of Pharmaceutical Education and Research Guwahati
+Author 6: Subramani Kanagaraj, kanagaraj@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Lipika Boruah (lipika.boruah@iitg.ac.in)
+
+--- Presenter ---
+Lipika Boruah, lipika.boruah@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 11:42:25

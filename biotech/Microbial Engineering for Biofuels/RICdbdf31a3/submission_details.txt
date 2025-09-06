@@ -1,0 +1,20 @@
+Application ID: RICdbdf31a3
+Title: Cloning of a putative β-xylosidase (AcGH43-Xyl) of GH43 family from A. clariflavus DSM 19732  for sustainable production of Xylitol and Ethanol
+Abstract:  Xylan (linear chain of β-(1→4)-linked D-xylopyranose), a key part of plant hemicellulose, must be completely broken down for efficient bio-based product synthesis like bioethanol, xylitol, furfural, arabinose, xylo-oligosaccharides, lactic acid and butanol. Xylan conversion requires the action of β-xylosidases with endoxylanase and xylobiohydrolase, which release xylose that can be subjected to fermentation. Acetivibrio clariflavus DSM 19732 is a thermophilic anaerobe which is widely studied for its capability to produce an array of CAZymes. It is reported to produces a diverse set of xylan-degrading enzymes capable of breaking down xylan. Due to its thermophilic nature, the xylosidase enzymes from A. clariflavus are anticipated to exhibit enhanced thermostability and a higher optimal temperature which is the desirable demand for various industries. In this study, Clocl_2442 gene (1422bp) encoding putative β-xylosidase (AcGH43-Xyl) of 474 amino acids belonging to glycoside hydrolase (GH) family 43 (GenBank accession No. AEV69017) from A. clariflavus DSM 19732 was cloned in pET28a(+) expression vector. The molecular architecture of AcGH43-Xyl showed two domains; one catalytic domain named GH43-Xy-1A like at N-terminal and other non-catalytic domain, named CBM6-Xylanase at C-terminal. The gene amplification was done by using polymerase chain reaction (PCR) at an optimized annealing temperature of 62⁰C with an extension time of 90 sec. The amplified DNA on agarose gel electrophoresis showed desired gene size of 1.45 kb. The amplified DNA was subjected to digestion by XhoI and NheI restriction enzymes and ligated to same enzymes digested pET28a(+) expression vector. Selection of positive Escherichia coli DH5α transformants was conducted using culture PCR and plasmid from positive transformant was isolated. The positive clone was confirmed by double digestion using XhoI and NheI restriction enzymes. Agarose gel electrophoresis showed two desired bands of insert size (1.45 kb) and vector size (5.3 kb).
+Keywords: xylan, lignocellulose, glycoside hydrolase, recombinant enzyme
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Deblina Hota, h.deblina@iitg.ac.in, PhD Scholar, Center for the Environment,IIT Guwahati
+Author 2: Arun Goyal, arungoyl@iitg.ac.in, Professor, IIT Guwahati
+Author 3: Animes Kumar Golder, animes@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Deblina Hota (h.deblina@iitg.ac.in)
+
+--- Presenter ---
+Deblina Hota, h.deblina@iitg.ac.in, PhD Scholar, Center for the Environment,IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 13:43:57

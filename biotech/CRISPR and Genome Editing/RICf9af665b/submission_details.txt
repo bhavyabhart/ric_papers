@@ -1,0 +1,19 @@
+Application ID: RICf9af665b
+Title: Chromobody-Based Imaging: A Novel Way to Live Track Pancreatic β-Cell Transcription Factors
+Abstract: Fool-proof knowledge of spatiotemporal localization and dynamics of β-Cell transcription factors is a critical need for reprogramming other somatic, matured adult cells into insulin producing β-cells. Current methods of studying endogenous protein localization has negative shortcomings like the cells have to killed and fixed or direct fusion with reporter proteins can alter biological function of protein. Hence, chromobodies, nanobody–fluorescent protein fusions can be genetically encoded for real-time visualization of endogenous proteins in living cells without altering the target protein itself. Applying chromobody technology to pancreatic transcription factors remains unexplored and could be a novel and timely strategy in regenerative medicine. 
+Keywords: Cell fate conversion, Regenerative medicine, Endogenous protein dynamics, Pancreatic cell reprogramming, β-cell transcription factors, Spatiotemporal protein localization, Nanobody-based live-cell imaging
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dr. Rajkumar P. Thummer, rthu@iitg.ac.in, Assistant Professor, Department of Biosciences & Bioengineering (BSBE), Indian Institute of Technology Guwahati (IITG).
+Author 2: Karthikeyan Kandhan, k.karthikeyan@iitg.ac.in, MTech Student , Jyothi and Bhupat Mehta School of Health Sciences and Technology
+
+Corresponding Author: Dr. Rajkumar P. Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Karthikeyan Kandhan, k.karthikeyan@iitg.ac.in, MTech Student , Jyothi and Bhupat Mehta School of Health Sciences and Technology
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 06:32:07

@@ -1,0 +1,21 @@
+Application ID: RICc4f45b67
+Title: Biochemical, structure and functional analysis of an endo-β-1,4-xylanase  (AcXyn30B_12) from Acetivibrio clariflavus DSM 19732 and its  application in efficient deinking of waste papers
+Abstract: A gene (GenBank Accession No. AEV69300.1) encoding a GH30 family endo-β-1,4-xylanase was identified from Acetivibrio clariflavus and designated AcXyn30B_12. The gene was cloned from genomic DNA, expressed in E. coli BL21 (DE3) and purified using immobilized metal-ion affinity and size-exclusion chromatography. SDS-PAGE revealed a molecular mass of ~74 kDa. AcXyn30B_12 exhibited maximum specific activity against partially acetylated birchwood xylan at 70°C and pH 5.5, retaining >80% activity across pH 4.5–8.0 and thermostability up to 60 °C. Kinetic analysis showed a Vmax of 133.3 U/mg and KM of 0.9 mg/mL. TLC, HPLC, and MALDI-TOF MS confirmed both endo- and exo-acting activities. Synergistic hydrolysis with the xylobiohydrolase AcGH30A enhanced TRS release. Hydrolysis of pretreated biomasses by AcXyn30B_12 yielded both xylo-oligosaccharides and xylose. The 3D model of AcXyn30B_12, predicted by AlphaFold2 and validated by Ramachandran plot and ERRAT analyses, demonstrated high accuracy. Docking with xylotriose (ΔG = −11.2 kcal/mol) indicated strong substrate affinity, further supported by molecular dynamics simulations showing reduced RMSD, Rg and SASA values upon ligand binding. SAXS and DLS analyses confirmed a monodispersed, globular protein with a hydrodynamic radius of 3.9 nm. DLS and protein–protein docking analyses revealed stable, irreversible dimerization at high concentrations without impairing catalytic activity. AcXyn30B_12 efficiently deinked newspaper (NEPW) and notebook paper (NOPW). Under optimized conditions (70 °C, 90 min; 46.4 U/g NEPW, 58.6 U/g NOPW), deinking efficiencies reached 80% and 77.2%, respectively. At larger reaction volumes, consistent efficiencies (79.0% NEPW, 72.1% NOPW) and biomass recovery (~77%) demonstrated scalability. Compared to NaOH, AcXyn30B_12 deinking produced effluents with lower TDS/TSS, improved brightness (75.3% NEPW, 48.0% NOPW), and better paper strength retention (Cobb test). FTIR, XRD and FESEM confirmed selective hemicellulose degradation and efficient ink removal.These results establish AcXyn30B_12 as a robust, multifunctional biocatalyst with strong potential in biomass degradation and sustainable paper deinking.
+
+Keywords: xylan, xylooligosaccharides, thermostable, brightness, total dissolved solids
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.ijbiomac.2025.141620
+
+--- Authors ---
+Author 1: Bipasha Choudhury, c.bipasha@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 2: Prof. Arun Goyal, arungoyl@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Bipasha Choudhury (c.bipasha@iitg.ac.in)
+
+--- Presenter ---
+Bipasha Choudhury, c.bipasha@iitg.ac.in, PhD Scholar, IIT Guwahati
+
+Mode of Presentation: thesis
+Submitted At: 2025-08-19 18:37:49

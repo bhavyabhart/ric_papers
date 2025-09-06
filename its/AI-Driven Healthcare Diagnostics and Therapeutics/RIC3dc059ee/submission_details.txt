@@ -1,0 +1,23 @@
+Application ID: RIC3dc059ee
+Title: Generative Adversarial Networks Driving Innovation in CT and MRI Imaging
+Abstract: Recent progress in Artificial Intelligence has introduced new methods to improve medical imaging, particularly CT and MRI scans. This paper discusses Generative Adversarial Networks(GANs) which are effective when data is limited, as they can generate synthetic images to train models without requiring large patient datasets. The Super-Resolution GAN(SRGAN) enhances low-resolution scans into high-quality images, helping doctors detect fine details such as early stage tumours. Another model, Pix2Pix, enables cross-modality conversion, that is turning CT scans into MRI-like images. These approaches show how GANs can enhance accuracy, support diagnosis, and improve the reliability of medical imaging.
+Keywords: Artificial Intelligence, Generative Adversarial Networks(GANs), Diagnosis, Medical Imaging, Super-Resolution GAN(SRGAN), Pix2Pix, Cross-Modality Conversion
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Adhithyan M A, adhithyan06m.a@gmail.com, BTech Student, Vellore Institute of Technology, Chennai
+
+Corresponding Author: Adhithyan M A (adhithyan06m.a@gmail.com)
+
+--- Presenter ---
+Adhithyan M A, adhithyan06m.a@gmail.com, BTech Student, Vellore Institute of Technology, Chennai
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-01 15:25:46

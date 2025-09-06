@@ -1,0 +1,19 @@
+Application ID: RICd3f6248b
+Title: Dielectric performance of perovskite-modified fluoropolymer composite films 
+Abstract: In this work, polyvinylidene fluoride (PVDF) is modified by loading barium iron niobate (BaFe0.5Nb0.5O3) perovskite as fillers to prepare flexible composite films through the solution casting method. X-ray diffraction and atomic force microscopy techniques are incorporated to study the structural and topographical properties of the composite films. Dielectric parameters such as dielectric constant (εr) and dielectric loss (tanδ) are assessed as a function of frequency (100 Hz–1 MHz) at multiple temperature intervals (RT–120 °C). The room temperature, high εr, and low tanδ values noted at lower frequencies indicate a strong capacitive behavior, making the films efficient for charge storage.
+Keywords: Dielectrics, Perovskites, PVDF
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dr. Rimpi Chakravarty, rimpi2024@iitg.ac.in, Institute Post Doctoral Fellow, Department of Physics, IIT Guwahati
+Author 2: Prof. Seenipandian Ravi, sravi@iitg.ac.in, Professor, Department of Physics, IIT Guwahati
+
+Corresponding Author: Prof. Seenipandian Ravi (sravi@iitg.ac.in)
+
+--- Presenter ---
+Dr. Rimpi Chakravarty, rimpi2024@iitg.ac.in, Institute Post Doctoral Fellow, Department of Physics, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:54:29

@@ -1,0 +1,19 @@
+Application ID: RIC7a28c66c
+Title: Through-Bond Charge Transfer/Delocalisation In Modulating the Thermal Reactivity toward Bergman Cyclization in Designer Triazolyl Scaffolded Enediyne-Amino Acid Hybrids
+Abstract: The present work illustrates the synthesis of a series of triazole-scaffolded enediynyl unnatural amino acids with remote para substitution at the benzene ring. Differential scanning calorimetry (DSC) has been used to study the solid phase thermal reactivity of the enediynes, having reactivity order: Neutral > D-A >D-D > A-A. Rigorous NBO calculations demonstrate the role of through-bond charge transfer in stabilizing the D-A substituted enediynes. 
+Keywords: enediynes, through-bond charge transfer delocalization, coulombic repulsion
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Subhendu Sekhar Bag, ssbag75@iitg.ac.in, Professor, IIT Guwahati
+Author 2: Suravi Paul, suravi.paul@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Corresponding Author: Subhendu Sekhar Bag (ssbag75@iitg.ac.in)
+
+--- Presenter ---
+Suravi Paul, suravi.paul@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 12:03:35

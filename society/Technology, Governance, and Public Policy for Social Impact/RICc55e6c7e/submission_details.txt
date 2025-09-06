@@ -1,0 +1,20 @@
+Application ID: RICc55e6c7e
+Title: Elliptic curves and Appell series over finite fields
+Abstract: We study finite field and $p$-adic analogues of Appell series and their connections to elliptic curves and a certain family of algebraic curves. We first express special values of ${F}_2^*$, the finite field analogue of the classical Appell series $F_2$, in terms of traces of Frobenius endomorphisms of certain families of elliptic curves. To obtain this, we establish a finite field analogue of a classical identity relating $F_2$ and the hypergeometric series $_2F_1$. We then examine analogues of the Appell series $F_3$ and prove a transformation formula relating the $p$-adic series $H_3[\cdots]$ to McCarthy’s $p$-adic hypergeometric function.
+Keywords: Hypergeometric series, Character sum, Appell series, Elliptic curves
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.jmaa.2025.129911
+
+--- Authors ---
+Author 1: Sipra Maity, m.sipra@iitg.ac.in, Research scholar, Indian Institute of Technology Guwahati
+Author 2: Rupam Barman, rupam@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Sipra Maity (m.sipra@iitg.ac.in)
+
+--- Presenter ---
+Sipra Maity, m.sipra@iitg.ac.in, Research scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:04:23

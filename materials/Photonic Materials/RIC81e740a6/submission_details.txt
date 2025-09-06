@@ -1,0 +1,18 @@
+Application ID: RIC81e740a6
+Title: Fabrication and Characterization of Triple-Cation halide perovskite solar cell device
+Abstract: Perovskite solar cells (PSCs) have rapidly emerged as efficient and low-cost alternatives to conventional photovoltaics. In this work, we fabricated triple-cation PSCs (Cs⁺/MA⁺/FA⁺) with an FTO/NiOx/perovskite/PCBM/Rhodamine/Al architecture. Careful substrate cleaning, UV-ozone treatment, and optimized spin-coating yielded uniform, crystalline films, confirmed by FESEM, AFM, and XRD analyses. Device characterization under simulated AM 1.5G illumination demonstrated a short-circuit current density of 21.6 mA/cm², open-circuit voltage of 1.07 V, fill factor of 0.77, and power conversion efficiency of 18%. These results highlight the role of multi-cation engineering and interfacial modification in improving PSC performance and advancing sustainable energy technologies.
+Keywords: Perovskite solar cells, triple-cation engineering, photovoltaics, charge transport, renewable energy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Fidha P, fidhapoonthottathil@gmail.com, Ms, Student 
+
+Corresponding Author: Fidha P (fidhapoonthottathil@gmail.com)
+
+--- Presenter ---
+Fidha P, fidhapoonthottathil@gmail.com, Ms, Student 
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 12:26:59

@@ -1,0 +1,25 @@
+Application ID: RIC38f7c233
+Title: Autoencoders- Driven Predictive Analysis of Heart Rhythm Abnormalities for early detection of Sudden Cardiac Arrest
+Abstract: Sudden cardiac arrest (SCA), which is frequently associated with inherited risk and undiagnosed cardiovascular illness, is a serious worldwide issue that affects populations. Survival rates are low for non-shockable rhythms. By reconstructing ECG data, building models to minimize mistakes, and extracting nonlinear properties, advances in artificial intelligence in particular, autoencoders that allow for the early diagnosis of sudden cardiac arrest. The system effectively recognizes QRS and R-R intervals, filters artifacts, and learns sequential cardiac rhythm patterns when combined with recurrent neural networks. This AI-based approach can support wearable and healthcare systems for early prevention with 99% accuracy.
+Keywords: Cardiac Arrest, Autoencoders, Artificial intelligence, ECG signals
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Monideepa Dey, deymonideepa173@gmail.com, Student, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science
+Author 2: Deepika Khatiwara, deepika@ngiguwahati.in, Assistant Professor, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science
+Author 3: Dr. Bhargab Jyoti Sahariah, bhargabjyoti@gmail.com, Principal, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science
+
+Corresponding Author: Monideepa Dey (deymonideepa173@gmail.com)
+
+--- Presenter ---
+Monideepa Dey, deymonideepa173@gmail.com, Student, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:50:03

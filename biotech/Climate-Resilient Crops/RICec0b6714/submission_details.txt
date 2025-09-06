@@ -1,0 +1,23 @@
+Application ID: RICec0b6714
+Title: Drought alleviation and Yield Stabilisation in Tea by hydrogel application
+Abstract: Drought alleviation and Yield Stabilization in Tea by hydrogel application Mohd Asif Idrishi¹, Neha Paul¹, Upasana Devi Roy¹, Madhav Dwivedi², Prajna Banerjee¹, Tasuku Miyachi¹,⁵, Uttam Manna², Sreedep Sekharran³, Pradeep Patel⁴, Lingaraj Sahoo¹* ¹Department of Biosciences and Bioengineering, Indian Institute of technology Guwahati (IITG), Assam, India-781039 ²Department of Chemistry, Indian Institute of technology Guwahati (IITG), Assam, India-781039 ³Department of Civil Engineering, Indian Institute of technology Guwahati (IITG), Assam, India-781039 ⁴Department of Plant Physiology and Breeding, Tocklai Tea Research Institute (T.R.A.), Jorhat, Assam, India-785 008 ⁵Faculty of Applied Biological Sciences Gifu University Gifu Japan Corresponding author’s e-mail: ls@iitg.ac.in Tea plantations in India are the major livelihood option for millions of people. Assam is the single largest tea-growing region in the world which produce some of the finest orthodox leaf teas. Rain deficit in last decades is unusual, causing prolonged drought-like situation, which are becoming more and more intensive, impairing growth, and reducing yield and quality of tea. Innovative solutions, including the use of new technologies such as bio-based eco-friendly functional superabsorbent hydrogels (SAH), could mitigate drought by lowering the frequency of irrigation and stabilizing growth and yield. We evaluated the impact of fly-ash based water absorbing polymers (WAPs) on soil water availability to tea grown in pots under drought conditions. The WAPs hydrogel was applied at 0.2 % (by weight) in pots subjected to water deficit or sufficiency, and compared to pots without hydrogel. The WAPs hydrogel exhibited enhanced water absorption and retention capabilities compared to the S-AA hydrogel. Tea plants were taller, had more number of leaves, greater leaf area and more biomass when grown in soil with WAPs hydrogel than without hydrogel. Under drought stress conditions, the WAPs hydrogel effectively increased the relative water content of tea leaves, improved the stomatal status of tea leaves, significantly enhanced the photosynthetic capacity,
+Keywords: Tea plantation, Drought stress, Fly-ash based water absorbing polymers (WAPs), Superabsorbent hydrogel (SAH), Soil water availability, Photosynthetic capacity, Reactive oxygen species (ROS), Antioxidant enzymes, Biomass accumulation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mohd Asif Idrisi, m.idrisi@iitg.ac.in, Research Scholar, IIT GUWAHATI
+
+Corresponding Author: Mohd Asif Idrisi (m.idrisi@iitg.ac.in)
+
+--- Presenter ---
+Mohd Asif Idrisi, m.idrisi@iitg.ac.in, Research Scholar, IIT GUWAHATI
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:22:59

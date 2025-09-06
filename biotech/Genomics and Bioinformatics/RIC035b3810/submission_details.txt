@@ -1,0 +1,19 @@
+Application ID: RIC035b3810
+Title: Structural insights and biochemical properties of chimera of  β-glucosidase, β-1,4-endoglucanase AtGH1-L1-AtGH8 from Acetivibrio thermocellus
+Abstract: In the present study genes encoding β-glucosidase, AtGH1 and β-1,4-endoglucanase, AtGH8 were fused via natural linker (L1) from cellulosomal gene celH from Acetivibrio thermocellus to construct cellulolytic chimera, AtGH1-L1-AtGH8.  Chimera showed maximum endoglucanase activity (5900 µmol min-1/µmol of protein) using 1%, w/v CMC-Na at 72ºC and pH 5.8 (50 mM citrate phosphate buffer) and β-glucosidase activity (4800 µmol min-1/µmol of protein) using 1 mM p-Nitrophenyl glucopyranoside at 68ºC, pH 5.8 (50 mM citrate phosphate buffer).  Chimera displayed melting temperature 75°C and half-life (t1/2) of 56 days at 4°C and 36h at 50°C. The pretreated Sugarcane bagasse (SCB) gave 84.5 mg/g ptd RS glucose on hydrolysis by chimera. The overall modelled protein showed a two-domain fusion displaying a classic (α/β)-TIM barrel fold for the β-glucosidase module linked to an (α/α)6 barrel catalytic endoglucanase module. The surface view of chimera shows the active-site residues for both β-glucosidase (Glu189 and Glu378) and endoglucanase (Glu 553 and Asp 610). The secondary structure composition of chimera deduced by circular dichroism showed 49% α-helices and 18% β-strands, while Psi-Pred web server showed 42% of α-helix, 12% of β-sheets. Molecular docking revealed that β-glucosidase module shows binding with pNPG, glucose, cellobiose, cellotriose, cellotetraose, cellopentaose, cellohexaose and celloheptaose with free energy binding energy (ΔG) of -7.6, -6.71, -6.8, -7.0, -7.3, -7.5, -7.8 and -7.9 kcal/mol respectively. The endoglucanase module showed binding with cellobiose, cellotriose, cellotetraose, cellopentaose, cellohexaose and celloheptaose with free energy binding energy (ΔG) of -6.5, -6.6, -6.9, -7.0, -7.2 and -8.5 kcal/mol, respectively. Molecular dynamic simulation of both unbound and docked AtGH1-L1-AtGH8-cellobiose and AtGH1-L1-AtGH8-cellotetroase was compared which revealed stability and compactness of docked complexes. Dynamic light scattering analysis of chimera at 1mg/mL showed a hydrodynamic diameter of 25 nm confirming its monomeric and stable state. 
+Keywords: Glycoside Hydrolases; (α/β)-TIM barrel, (α/α)6 barrel, Circular dichroism
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Akshita Kanwar, akshita.kanwar@iitg.ac.in, Research Scholar, Centre for Environment, IIT Guwahati
+Author 2: Prof. Arun Goyal, arungoyl@iitg.ac.in, Professor, 1Centre for Environment, Department of Biosciences and Bioengineering, 
+
+Corresponding Author: Akshita Kanwar (akshita.kanwar@iitg.ac.in)
+
+--- Presenter ---
+Akshita Kanwar, akshita.kanwar@iitg.ac.in, Research Scholar, Centre for Environment, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 17:59:47

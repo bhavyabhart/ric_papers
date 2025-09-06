@@ -1,0 +1,19 @@
+Application ID: RIC86f7d73e
+Title: Multi-voltage Reconfigurable Multi-port AC-DC PFC Converter for EV Charging Applications
+Abstract: The rapid adoption of electric vehicles (EVs) promises reduced emissions, cleaner air, and energy security, but charging infrastructure lags behind. With two- and three-wheelers typically below 100 V and cars ranging from 250-450 V (some up to 800 V), existing chargers remain fragmented and vehicle-specific, inflating costs and limiting scalability. We propose a multi-voltage reconfigurable multi-port EV charger that can serve both low- and high-voltage classes using modular single-phase building blocks. Featuring galvanic isolation via a multiwinding transformer, soft-switching for efficiency, and independent charging protocols, the system enables universal, safe, and scalable EV charging, accelerating global sustainable mobility.
+Keywords: AC-DC conversion, Electric vehicles, Multi-port charger, Reconfigurable, Soft switching
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Himanshu Bhusan Sandhibigraha, himanshubs@iisc.ac.in, Ph.D. Candidate, Department of Electrical Engineering, Indian Institute of Science
+Author 2: Vishnu Mahadeva Iyer, vishnumi@iisc.ac.in, Assistant Professor, Department of Electrical Engineering, Indian Institute of Science
+
+Corresponding Author: Himanshu Bhusan Sandhibigraha (himanshubs@iisc.ac.in)
+
+--- Presenter ---
+Himanshu Bhusan Sandhibigraha, himanshubs@iisc.ac.in, Ph.D. Candidate, Department of Electrical Engineering, Indian Institute of Science
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 16:28:00

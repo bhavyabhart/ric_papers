@@ -1,0 +1,31 @@
+Application ID: RICaa5a69c4
+Title: Artificial Intelligence and its effects on Design Education: How AI could ameliorate design education in India.
+Abstract: Artificial Intelligence also known as AI has rapidly developed from Turing’s first proposed concept of machine intelligence, into a force that is transformative across various disciplines like science, arts and more, including design. It plays an important role in education, learning, creativity, innovation and efficiency. While its application and usage has been studied at a global level, its impact on design education in India still remains underexplored. India being a country which ranks 39th in technology in the Global Innovation Index 2024, is witnessing advancements when it comes to AI infrastructure and the government is also taking initiatives providing access to computing power and research at affordable rates. Design education in India is growing, with an increasing demand for approaches merging technological aspects along with creativity. 
+
+This research investigates the potential Artificial Intelligence has to enhance design education by focusing on creativity, efficiency and pedagogy. Tests were conducted among students from the Unitedworld Institute of Design across different departments in classroom and home environments to understand patterns of AI usage. Tests such as creating a character, thinking of different uses of a product and identifying keywords, all under stipulated time frames were carried out. 3 groups with 5 members each were asked to carry out the tests. The different exercises evaluated how AI helps in managing both time and creativity. 
+
+This study contributes to original value by talking about AI within the design education system of India, accentuating its role in efficiency along with reshaping creative thinking and avoiding being overly dependent on it. While there is a limitation of a small sample size, the research explores the scope for further studies. It aims at the potential of AI as a tool to bridge creativity and technology, preparing students for a future where innovation, and design will be inevitably interconnected. 
+
+
+Keywords: Artificial Intelligence, Design Education, Innovation, Efficiency, Creative Thinking 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Trisha Chakravarty, ku2403u694@karnavatiuniversity.edu.in, Student, Karnavati University
+Author 2: Shatabhisha Ray, shatabhisha@karnavatiuniversity.edu.in, Assistant Professor, Karnavati University
+Author 3: Sandipan Bhattacharjee, sandipan@karnavatiuniversity.edu.in, Assistant Professor , Karnavati University
+
+Corresponding Author: Trisha Chakravarty (ku2403u694@karnavatiuniversity.edu.in)
+
+--- Presenter ---
+Trisha Chakravarty, ku2403u694@karnavatiuniversity.edu.in, Student, Karnavati University
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:51:10

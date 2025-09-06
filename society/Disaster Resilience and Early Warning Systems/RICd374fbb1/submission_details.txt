@@ -1,0 +1,29 @@
+Application ID: RICd374fbb1
+Title: Challenges in Predicting Cloudburst: Reviewing Forecasting Limitations, Monitoring Tools, and Early Warning Approaches.
+Abstract: Cloudbursts are sudden, highly localized downpours that pose a major challenge to meteorological science because of their rapid onset and severe impacts. Despite notable advances in forecasting, prediction remains unreliable due to the fast pace of convective development, the complexity of atmospheric processes, and the scarcity of fine-scale observational data in vulnerable regions.
+This review examines the persistent scientific and infrastructural barriers that contribute to the failure of current forecasting systems. It critically evaluates key monitoring and diagnostic technologies, including Doppler weather radar networks, satellite-based observation platforms, high-resolution numerical weather prediction (NWP) models, nowcasting techniques, lightning detection systems, and GNSS-derived estimates of precipitable water vapour. Their respective strengths and limitations in identifying precursors and tracking storm evolution are discussed in detail.
+Beyond technological constraints, the review highlights broader challenges such as limited understanding of storm microphysics, gaps in risk communication, and infrastructural deficiencies in high-risk terrain. These systemic issues frequently result in delayed or ineffective warnings, undermining the utility of available forecasting tools.
+The paper concludes by identifying pathways for improvement through hybrid monitoring networks, better integration of multi-source data, refinement of predictive models, and the development of more reliable Early Warning Systems (EWS). Strengthening these capacities is essential to enhance forecasting reliability, support disaster preparedness, and reduce the socio-economic damage associated with future cloudburst events.
+Keywords: Cloudburst prediction, Numerical Weather Prediction (NWP), Early Warning System (EWS), Atmospheric Monitoring Technologies 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: SREE KESAV S, sreekesav265@gmail.com, STUDENT, ANNA UNIVERSITY 
+Author 2: SOWBARANI S, sowbarani446@gmail.com, STUDENT, ANNA UNIVERSITY
+Author 3: SOWMIYA JANAKI K, sowmiyajanaki2356@gmail.com, STUDENT, ANNA UNIVERSITY 
+Author 4: DHANU S P, dhanuparthiban2005@gmail.com, STUDENT, ANNA UNIVERSITY
+
+Corresponding Author: SREE KESAV S (sreekesav265@gmail.com)
+
+--- Presenter ---
+SREE KESAV S, sreekesav265@gmail.com, STUDENT, ANNA UNIVERSITY 
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 12:29:10

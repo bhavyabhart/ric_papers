@@ -1,0 +1,25 @@
+Application ID: RIC8b05f3a4
+Title:  Design and Development of a Teaching aid for Visually Impaired Children in a Low-Resource Setting
+Abstract: The World Health Organization estimates the number of visually impaired people globally to be 285 million [1]. Visually impaired people are those who suffer from a severe reduction in vision that cannot be corrected with conventional means such as refractive correction or medication and reduce a person’s ability to function at certain or all tasks. In India alone it is estimated that there are 4.95 million blind individuals out of which 0.24 million are blind children [2]. However, less than 3% of the blind people living in developing countries are literate [3]. A good education is a fundamental right as per Indian constitution and inherent to being educated is being literate. For the blind, literacy in braille is often the key to independence and equal opportunity in modern society, and in tunr, a means to unlock the potential within to become a contributing member of the community. Despite the positive impacts of braille, the ratio of Braille literacy to the population of visually challenged people is alarmingly low, and while numerous innovations in assistive devices for visually impaired individuals have been developed over the years, very few cater to low-resource communities. This paper presents the leveraging of a ‘Multi-User Centric Codesign approach’, ‘mCoDe’, [4], to design and develop an affordable, interactive teaching aid, Welly, for improving the learning of Braille. mCoDe process supports design of assistive devices and advocates collaboration with multiple stakeholders and user, such as, special educators, throughout the collaborative design process as partners and as proxy for primary users or beneficiaries, who have special needs and may not be able to provide adequate feedback [5]  
+Keywords: Visually impaired, learning tool, co-design, low-resource setting
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Nani Rila, nanieriela123@gmail.com, Student, IITG
+Author 2: Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+Author 3: Dr  Shakuntala Acharya, shakuntala.a@iitg.ac.in, Asst Professor, IITG
+
+Corresponding Author: Kavyashree Venkatesh (v.kavyashree@iitg.ac.in)
+
+--- Presenter ---
+Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 14:32:34

@@ -1,0 +1,38 @@
+Application ID: RICd7aa927c
+Title: Unveiling the socio-political anatomy of workplace digitalization and the journey to digital saturation: an outlook from an emerging economy 
+Abstract: Abstract
+Purpose
+This paper proposes an integrative framework to investigate how workplace digitalization in India will potentially lead to a phase of digital saturation in the backdrop of several emerging socio-political constructs. The study propositions to support the argument that digitalization is not just a technologically mediated event but a socially interwoven metamorphosis, shaped by inequality in access to technology, resources and education. 
+Methodology
+Using a conceptual approach, the study synthesizes contemporary literature laying impetus on Indian and worldwide economies. A multi-theoretical lens facilitates to integrate technology adoption proneness, socio-technical exchanges, and asset based vulnerabilities into a theoretical model, thus suggesting workplace digitalization as a socio-political event and not a mere technological overhaul.
+Findings
+The framework highlights four interlinked constructs digital affluence, digital stratification, digital policing and digital circles which mutually reinforces each other to propel the society toward digital saturation. This phase is characterized by extensive scope for innovation but with a fear of exclusion of a particular segment, hyper-regulation and socio-political instabilities.
+Research Limitations/Implications
+The framework proposed through a conceptual approach lacks empirical quotient. The study, therefore advocates for  mixed-methods research to validate the findings in diverse workplace and social settings.
+Practical Implications
+The model will enable all the contributing actors and indirect stakeholders to gauge workplace digitalization as a socio-political phenomenon. The findings will further allow the practitioners to mitigate diversity, equality and inclusion related crisis through interventions that harbor a sense of comprehensive digital prosperity.
+Originality/Value
+The study attempts to link workplace digitalization in India to socio-political constructs leading to digital saturation, offering ensuing research in this domain to flourish and help policy formulation and nurture workplace learning.
+
+Keywords: Workplace digitalization, Digital divide, Socio-political, Digital saturation, India
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Subrajit Nath, n.subrajit@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Grahadish Sharma, grsa255@gmail.com, Research Scholar, NIT Silchar
+Author 3: Chiranjib Sur, chiranjib@iitg.ac.in, Assistant Professor, Mehta Family School of Data Science and Artificial Intelligence, Associate Faculty, School of Business, IIT Guwahati
+
+Corresponding Author: Subrajit Nath (n.subrajit@iitg.ac.in)
+
+--- Presenter ---
+Subrajit Nath, n.subrajit@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-19 15:06:08

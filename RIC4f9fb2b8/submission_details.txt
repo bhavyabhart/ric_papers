@@ -1,0 +1,24 @@
+Application ID: RIC4f9fb2b8
+Title: An Injectable Cyclodextrin-Extended Polyurethane/Carboxymethyl Cellulose Hydrogel for Controlled Release of Insulin
+Abstract: Diabetes mellitus is a chronic metabolic disorder characterized by impaired insulin secretion or insulin resistance, leading to disrupted glucose homeostasis and elevated blood glucose levels[1]. Conventional management typically relies on frequent subcutaneous insulin injections to maintain normoglycemia; however, this approach often suffers from low patient compliance, localized insulin amyloidosis, and limited therapeutic duration. Several alternative routes of insulin administration, such as oral, inhalation, buccal, and transdermal delivery, have been extensively explored to overcome the limitations and patient discomfort associated with frequent subcutaneous insulin injections[2, 3]. In our study, we have developed an injectable cyclodextrin-extended polyurethane/carboxymethyl cellulose (PU-co-CD/CMC) hydrogel for sustained insulin delivery[4]. The unique structural design of the PU-co-CD copolymer, combined with carboxymethyl cellulose, enables the formation of an injectable hydrogel matrix suitable for controlled drug release. The synthesis and structural properties of the copolymer were confirmed through spectroscopic, chromatographic, and rheological analysis. In vivo studies using diabetic Swiss albino mice demonstrated that subcutaneous administration of insulin-loaded PU-co-CD/CMC hydrogel achieved prolonged and steady insulin release for up to 72 hours, significantly outperforming conventional insulin injections (<12 hours). Histopathological evaluations confirmed the biocompatibility and biodegradability of the hydrogel, with no observed adverse effects on major organs. These findings suggest that the PU-co-CD/CMC hydrogel is a promising platform for sustained insulin delivery, offering an effective strategy for improved diabetes management.
+          The gel depot formation in mice model and the in vivo insulin release profile were evaluated by monitoring blood glucose levels after subcutaneous administration of PU-co-CD hydrogel, PU-co-CD-insulin (PU-co-CD-INS) hydrogel, and pure soluble insulin. The PU-co-CD-INS hydrogel exhibited sustained insulin release with prolonged glucose regulation compared to the rapid decline observed with soluble insulin, as shown in Figure 1. More results will be presented in the full-length paper. 
+
+Keywords: Diabetes, Insulin delivery, Chain extended copolymer, Sustained release, Injectable hydrogel
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.carbpol.2025.123396
+
+--- Authors ---
+Author 1: Subham Sekhar Mandal, subhamsekharmandal.rs.mst21@itbhu.ac.in, PhD, IIT(BHU)
+Author 2:   Avishek Mallick Choudhury, avishekmchoudhury.rs.mst21@itbhu.ac.in, PhD, IIT(BHU)
+Author 3: Anuradha Gupta, anuradhagupta01@gmail.com, PhD, IIT(BHU)
+Author 4: Pralay Maiti, pmaiti.mst@itbhu.ac.in, Professor, IIT(BHU)
+
+Corresponding Author: Pralay Maiti (pmaiti.mst@itbhu.ac.in)
+
+--- Presenter ---
+Subham Sekhar Mandal, subhamsekharmandal.rs.mst21@itbhu.ac.in, PhD, IIT(BHU)
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 13:25:17

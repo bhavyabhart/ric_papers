@@ -1,0 +1,20 @@
+Application ID: RIC2f9f9fed
+Title: Porous Carbon Soot Electrodes for Effective Capacitive Deionization Process
+Abstract: Capacitive deionization (CDI) process has emerged as an energy-efficient and environmentally friendly approach for water purification [1,2]. Carbon nanostructures, owing to their high surface area and conductivity, and have been widely studied for CDI applications [3,4].  Herein, we explore porous carbon soot derived from vegetable oil via flame synthesis process as a low-cost and sustainable electrode material. Electrochemical performance and ion removal efficiency were evaluated at applied potentials of 1.0 and 1.2V using Arsenic-model solutions. Ion’s removal was quantified by electrosorption capacity through TDS and conductivity measurements, showing optimal performance at 1.0V, highlighting carbon soot potential in CDI applications.
+Keywords: Carbon Soot, Capacitive Deionization, Arsenic, Electrosorption Capacity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rajesh Kumar, rajeshkumar.rs.mst24@itbhu.ac.in, Research Scholar, School of Materials Science and Technology, IIT (BHU), Varanasi
+Author 2: Antima Pandey, antimapandey.rs.mst21@itbhu.ac.in, Research Scholar, School of Materials Science and Technology, IIT (BHU), Varanasi
+Author 3: Dr. Ashish Kumar Mishra, akmishra.mst@iitbhu.ac.in, Associate Professor, School of Materials Science and Technology, IIT (BHU), Varanasi
+
+Corresponding Author: Dr. Ashish Kumar Mishra (akmishra.mst@iitbhu.ac.in)
+
+--- Presenter ---
+Rajesh Kumar, rajeshkumar.rs.mst24@itbhu.ac.in, Research Scholar, School of Materials Science and Technology, IIT (BHU), Varanasi
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 16:29:06

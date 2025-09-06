@@ -1,0 +1,20 @@
+Application ID: RIC6706baea
+Title: Effect of patterns on Polyacrylamide hydrogel surface towards enhancement of water retention
+Abstract: Polyacrylamide hydrogel was investigated to improve its water retention capacity. Among the several hydrogel samples prepared, a sample with ~ 0.55 % cross-linker was found sufficiently rigid with high water content. The drying and rehydration cycles induced the appearance and disappearance of cracks respectively within the hydrogel and were confirmed by FESEM analysis. The effect of mili-patterns on hydrogel surface was studied and was found that the patterns enhanced the duration of water retention by ~ 60 %. Even after 100 h of drying of a swelled hydrogel, the one with the pattern retained sufficient water so that its length remained ~ 35 % longer compared to a non-patterned flat hydrogel. These findings were discussed in light of the Kelvin equation and were supported by the time-resolved Raman spectra that ensured the presence of the bound water for a longer duration. Based on the intensity of O―H stretching, it was inferred that patterned hydrogel exhibited water retention efficiency (RE) of ~ 97 %, whereas, a flat non-patterned hydrogel had RE merely of ~ 70 % after 3 cycles of drying and rehydration.
+Keywords: PAAm hydrogel, Water content, Hydrogel swelling, Water retention, Rehydration efficiency, Drying stages
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: 10.1016/j.polymer.2024.127362
+
+--- Authors ---
+Author 1: Gobinda Chhetry, g.chhetry@iitg.ac.in, Technical Officer, IIT Guwahati
+Author 2: Partho Sarathi Gooh Pattader, psgp@iitg.ac.in, Associate Professor, IIT Guwahati
+
+Corresponding Author: Partho Sarathi Gooh Pattader (psgp@iitg.ac.in)
+
+--- Presenter ---
+Gobinda Chhetry, g.chhetry@iitg.ac.in, Technical Officer, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-04T04:04:44.188560

@@ -1,0 +1,31 @@
+Application ID: RICb5ec7f45
+Title: Partial Dewetting and Labyrinthine Pattern Formation on Polystyrene Films Immersed in Ternary Solvent Mixtures
+Abstract: This study examines the phenomenology of partial dewetting and the labyrinthine surface morphologies formed in polystyrene (PS) thin films that have been immersed in a ternary solvent solution of water, acetone, and methyl ethyl ketone (MEK) (a volumetric ratio of 15:3:7). Such PS films were glassy as deposited but are partially destabilized by the solvent mixture and therefore exhibit complex morphologies that appear diffused and do not evolve into attachments or droplet formations. Rather, the dewetting morphologies are a combination of labyrinth-like motifs and isolated holes.
+
+The morphological transitions depend on the solvent and nonsolvent interactions. The MEK, which is a good solvent for PS, swells the film from above. This lowers the glass transition temperature and thus increases the chain mobility of the polystyrene film. Acetone acts as a cosolvent and aids the mixing by allowing more uniform solvent penetration into the thickness of the polystyrene film in the solution. Water is a nonsolvent and reduces affinity to the substrate by allowing for favorable spreading mechanisms, which allows for dewetting to manifest. The interactions produce gradients in viscoelastic properties across the film thickness, which give rise to effects such as heterogeneous nucleation, hole growth, and partial coalescence.
+However, the dewetting process terminates before equilibrium is reached due to rapid evaporation of the volatile solvents and subsequent increase in viscosity of the partially plasticized PS matrix. This leads to the kinetic trapping of an intermediate structure, notably the labyrinthine patterns. Our analysis is well supported by thermodynamic calculations using spreading coefficients and dynamic hole growth studies.(Verma and Sharma, 2010; Xu et al., 2007) This work sheds light on non-equilibrium states on a surface in morphology in polymer films and illustrates a methodology to achieve control over surface patterns through solvent mixture engineering.
+
+Keywords: Partial de-wetting; Labyrinthine morphology; Polystyrene thin films; Ternary solvent mixtures; Methyl ethyl ketone (MEK); Viscoelastic gradient; non-equilibrium patterns; Spreading coefficient; Solvent–nonsolvent interaction; Hole nucleation dynamics
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sachin Kumar Sharma, sachin.ks@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+Author 5: None, None, None, None
+Author 6: None, None, None, None
+Author 7: None, None, None, None
+
+--- Presenter ---
+Sachin Kumar Sharma, sachin.ks@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:08:40

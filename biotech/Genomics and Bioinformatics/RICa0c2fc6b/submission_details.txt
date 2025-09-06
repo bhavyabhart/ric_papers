@@ -1,0 +1,19 @@
+Application ID: RICa0c2fc6b
+Title: Biomolecular Recognition Induced Conformational Reorganization in an Intrinsically Disordered Protein: Atomistic Insights from Molecular Simulations
+Abstract: Intrinsically disordered proteins (IDPs), despite lacking stable tertiary structures, are crucial regulators of diverse cellular processes. HIF-1α is one such IDP, acting as a master regulator of oxygen homeostasis. The interaction of HIF-1α with Factor Inhibiting HIF1 (FIH) is central to its regulation, yet the underlying structural and energetic principles remain unclear. In this study, umbrella sampling combined with MD simulations was used to investigate the HIF-1α–FIH complex. The potential of mean force (PMF) revealed a minimum at 17 Å with a dissociation energy of 55 kcal/mol. Unbound HIF-1α displayed high flexibility, limited secondary structure, and substantial dihedral angle variations.
+Keywords: potential of mean force, molecular dynamics, disordered proteins
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Babli Sharma, bablisharmangn@gmail.com, Research Scholar, Tezpur University
+Author 2: Venkata Satish Kumar Mattaparthi, mvenkatasatishkumar@gmail.com, Assistant Professor, Tezpur University
+
+Corresponding Author: Venkata Satish Kumar Mattaparthi (mvenkatasatishkumar@gmail.com)
+
+--- Presenter ---
+Babli Sharma, bablisharmangn@gmail.com, Research Scholar, Tezpur University
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 12:49:03

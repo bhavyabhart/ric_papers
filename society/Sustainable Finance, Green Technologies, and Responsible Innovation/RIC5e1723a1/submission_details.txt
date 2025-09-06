@@ -1,0 +1,25 @@
+Application ID: RIC5e1723a1
+Title: Optimization of solar surface tilt angle for maximum utilization of solar energy resources: a case study for Itanagar city, India
+Abstract: This investigation examines the aspect of the selection of optimum tilt angle for solar panel and eventually provides recommendations for the enhanced energy collection through the scheduled of tilt angle adjustment on a monthly, seasonal, and annual basis. For the optimal sizing and subsequent cost reduction, solar radiation received at optimally tilted panels do have a major influence. In the conducted study, the meteorological data of Itanagar city (27.10oN, 93.62oE) was acquired from National Solar Radiation Data Base (NSRDB) based Typical Meteorological Year (TMY) data [1] and the simulation model has been built in MATLAB software environment. Accordingly monthly, seasonal, and annual optimum tilt angles were determined for the south facing flat solar surfaces. The monthly average global (Hg) and diffuse (Hd) radiation values on a horizontal surface were found to be in the range of 3.3471 to 5.1076 kWh/m2/day and 1.5593 to 2.8572 kWh/m2/day respectively. For the studied location, monthly optimum tilt angle varied from 0o (May, June, and July) to 55o (December). The monthly average clearness index (KT) was also assessed and was found to vary in range of 0.4069 to 0.5678. To calculate seasonal optimal tilt angles, climatological seasons [2] have been considered. The range of optimal seasonal tilt angle values varied from 6o to 48.67o in the entire year for the Itanagar city. Also, the annual optimal tilt angle was found to be close to the latitude of location. For various adjustment schemes, the percentage gain in annual average insolation was determined and was compared with the horizontal positioning sub-case (β=0o). A significant improvement of 14.41% (monthly), 13.38% (seasonal) and 8.13% (annual) were obtained in comparison to the horizontal surface sub-case. These findings infer and recommend upon the seasonal tilt angle adjustment for the appropriate reduction in the operational costs and maximum utilization of solar resources.
+Keywords: Solar energy, renewable energy, global irradiation, optimum tilt angle, solar collectors
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Nuruzzaman Choudhury, nuruzzam@iitg.ac.in, Research scholar, School of Agro and Rural Technology, Indian Institute of Technology Guwahati, Guwahati - 781039, Assam, India
+Author 2: Sudip Mitra, sudipmitra@iitg.ac.in, Professor, School of Agro and Rural Technology, Indian Institute of Technology Guwahati, Guwahati - 781039, Assam, India
+Author 3: Ramagopal V. S. Uppaluri, ramgopalu@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Guwahati - 781039, Assam, India
+
+Corresponding Author: Ramagopal V. S. Uppaluri (ramgopalu@iitg.ac.in)
+
+--- Presenter ---
+Nuruzzaman Choudhury, nuruzzam@iitg.ac.in, Research scholar, School of Agro and Rural Technology, Indian Institute of Technology Guwahati, Guwahati - 781039, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:37:29

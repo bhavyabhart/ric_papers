@@ -1,0 +1,19 @@
+Application ID: RIC59c6e575
+Title: Numerical investigation of convection with heterogeneous  porous media: implication for geothermal reservoirs
+Abstract: This study examines convection in heterogeneous geothermal reservoirs through data-enabled numerical simulations with the Dedalus spectral solver. Classical Rayleigh–Bénard models assume homogeneous porous media, but real reservoirs such as Wairakei (New Zealand) and Cerro Prieto (Mexico) exhibit heterogeneity from layering and permeability contrasts. After developing and validating a benchmark homogeneous model, the work will introduce vertical and lateral porosity variations to study their influence on the Critical Rayleigh Number, plume localisation, and Nusselt–Rayleigh scaling. The aim is to construct regime maps linking heterogeneity with heat transfer efficiency, providing a framework for predictive geothermal reservoir modelling that directly supports renewable energy.
+Keywords: Geothermal reservoirs, Data-enabled modelling, Renewable energy integration, Heterogeneous porous media, Rayleigh–Bénard convection, Critical Rayleigh Number, Nusselt–Rayleigh scaling
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Aman Sharma, 23mc0007@iitism.ac.in, Student, IIT(ISM) Dhanbad
+Author 2: Prof. Swarandeep Sahoo, swarandeep@iitism.ac.in, Assistant Professor, IIT(ISM) Dhanbad
+
+Corresponding Author: Prof. Swarandeep Sahoo (swarandeep@iitism.ac.in)
+
+--- Presenter ---
+Aman Sharma, 23mc0007@iitism.ac.in, Student, IIT(ISM) Dhanbad
+
+Mode of Presentation: oral
+Submitted At: 2025-08-31 08:58:38

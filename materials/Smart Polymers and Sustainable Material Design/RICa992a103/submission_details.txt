@@ -1,0 +1,19 @@
+Application ID: RICa992a103
+Title: Study on the anti-corrosion performance of halloysite nanoclay-based superhydrophobic coating
+Abstract: A reactive coating was fabricated on aluminium using halloysite nanoclay, 3-(2-aminoethylamino)propyl]trimethoxysilane and dipentaerythritol pentaacrylate, providing residual amine and acrylate groups. The surface was modified with octadecyl acrylate (ODAc) via 1,4-conjugate addition, producing a superhydrophobic interface. Further functionalization with 2-mercaptobenzothiazole imparted corrosion resistance while retaining superhydrophobicity. Electrochemical studies revealed significant improvement: the corrosion potential shifted from –0.79 V (bare Al) to –0.03 V (ODAc-coated) and 0.06 V (mercapto-ODAc-coated), while current density decreased from 1.65 × 10⁻⁷ to 1.54 × 10⁻¹⁰ and 7.76 × 10⁻¹³ A cm⁻², demonstrating excellent anticorrosion performance of the dual-modified coating.
+Keywords: Anti-corrosion, superhydrophobicity, corrosion resistance
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Tushar, l.tushar@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+Author 2: Dr. Uttam Manna, umanna@iitg.ac.in, Professor, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Dr. Uttam Manna (umanna@iitg.ac.in)
+
+--- Presenter ---
+Tushar, l.tushar@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 12:32:23

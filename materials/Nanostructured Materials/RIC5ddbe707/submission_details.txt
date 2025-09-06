@@ -1,0 +1,24 @@
+Application ID: RIC5ddbe707
+Title: Carbon Dioxide Conversion Processes for Value-added Chemicals
+Abstract: The rapid increase in atmospheric CO2 from fossil fuel use and industrial emissions has intensified climate change, ocean acidification, and biodiversity loss [1]. Conventional mitigation strategies, such as carbon capture and storage, reduce emissions but remain economically unfeasible for large-scale adop-tion [2]. Carbon capture and utilization offers an alternative by converting CO2 into value-added fuels and chemicals, including carbon monoxide, formic acid, methanol, methane, and higher hydrocarbons, supporting a circular carbon economy and renewable energy integration [3]. CO2 conversion is challenging due to its thermodynamic stability and kinetic inertness, requiring cat-alysts that are active, stable, and selective. This review outlines thermochemical, electrochemical, pho-tocatalytic, photoelectrocatalytic, biological, and hybrid approaches. Thermochemical routes like methanation and methanol synthesis are industrially established but limited by high energy demands and catalyst deactivation [4]. Electrochemical reduction, driven by renewable electricity, offers controllable selectivity under mild conditions, with copper-based catalysts uniquely producing multi-carbon products [5]. Photocatalysis uses solar energy but suffers from low quantum efficiency and selectivity [6], while photoelectrocatalysis enhances efficiency but faces slow kinetics and electrode instability [7]. Biological systems achieve high selectivity under mild conditions but struggle with scalability. Recent advances in catalyst engineering, heterostructures, quantum dots, defect modulation, and bio-inspired systems improve charge separation, CO2 adsorption, and product selectivity [6,8–10]. Hybrid strategies such as photoelectrochemical reduction, plasma-assisted catalysis, and artificial photosynthe-sis integrate multiple energy inputs to overcome limitations of individual routes. Coupling CO2 capture with in-situ conversion further improves efficiency by avoiding energy-intensive separation steps [7]. Techno-economic and life-cycle studies emphasize that renewable electricity, cost-effective hydrogen, scalable catalysts, and supportive policies are critical for deployment. Advances in reactor design and hybrid processes could accelerate progress from lab-scale demonstrations to industry. Ultimately, CO2 conversion is a cornerstone of the circular carbon economy, transforming waste carbon into sustainable fuels and chemicals while supporting global energy
+Keywords: CO2 conversion; Carbon capture and utilization, Electrochemical reduction, Photocatalytic reduction, Circular carbon economy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pramod Gawal, g.pramod@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Animes K Golder, animes@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Animes K Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Pramod Gawal, g.pramod@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 13:38:58

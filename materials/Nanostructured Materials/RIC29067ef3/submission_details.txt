@@ -1,0 +1,27 @@
+Application ID: RIC29067ef3
+Title: Controlled Chemical-Patterning of Textile to Accelerate Anti-Gravity Water Flow
+Abstract: Bio-inspired unidirectional flow of tiny aqueous droplets across the fibrous substrate paved the way for the emergence of various advanced materials. In the past, textiles decorated with noncontact-based wettability patterns enabled unidirectional water flow without flooding the top surface with the transferred water. However, such approaches mostly suffer from a low (< 0.2 μL mm-2 s-1) flow rate and are likely to delay the overall liquid ejection process.1-5 Here, a chemically reactive coating capable of tailoring water wettability (121.3° ± 2.4° to 153.3° ± 1.8°) is introduced on commercially available textiles to develop chemically modulated wettability-pattern for achieving a rapid (2.57 ± 0.28 μL mm-2 s-1) flow rate of water against the gravity with an ability to roll the accumulated liquids on the top surface, as shown in Figure 1. The spatially selected and controlled chemical modification with hydrophilic and hydrophobic small molecules through a 1,4-conjugate addition reaction yielded a 3D channel with a customized wettability gradient. The pinning and depinning of invaded water through such chemically decorated channels enabled unidirectional and fast penetration of liquid, where the water penetration resistance largely depends on the water penetration direction and dimension of the chemically modulated channels.
+Keywords: 1,4-conjugate addition reaction, Anti-gravity transport, Moisture management, Patterned textile, Superhydrophobicity
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI:  https://doi.org/10.1002/adfm.202410955
+
+--- Authors ---
+Author 1: Saurav Kumar, sauravkumar@iitg.ac.in, Student, IIT Guwahati
+Author 2: Angana Borbora, borboraangana@gmail.com, Student, IIT Guwahati
+Author 3: Pritha Chakraborty, chakrabortypritha00@gmail.com, Student, IIT Guwahati
+Author 4: Hrisikesh Sarma, s.hrisikesh@iitg.ac.in, Student, IIT Guwahati
+Author 5: Ashutosh Bandyopadhyay, ashutoshasb@gmail.com, Student, IIT Guwahati
+Author 6: Akash Bose, akashtsk1@gmail.com, Student, IIT Guwahati
+Author 7:  Biman B. Mandal, biman.mandal@iitg.ac.in, Professor, IIT Guwahati
+Author 8: Mizuki Tenjimbayashi, tenjimbayashi.mizuki@nims.go.jp, Professor, National Institute for Materials Science (NIMS) Japan
+Author 9: Uttam Manna, umanna@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Saurav Kumar (sauravkumar@iitg.ac.in)
+
+--- Presenter ---
+Saurav Kumar, sauravkumar@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-12T15:30:24.350305

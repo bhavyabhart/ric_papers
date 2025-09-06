@@ -1,0 +1,26 @@
+Application ID: RIC1f593e0a
+Title: Experimental and Analytical Studies of a Compression Ignition Engine Run on Waste Cooking Oil-Diesel Blends
+Abstract: The modern world is steadily heading toward an energy crisis, with the gap between energy supply and demand widening rapidly. Fossil fuels, which have long been the primary energy source driving industrialization and development, are being depleted at an unsustainable rate. As a result, the exploration of alternative fuels has become essential to ensure long-term energy sustainability. However, evaluating the viability of these alternative fuels requires accurate and efficient analytical techniques. Traditional methods for testing and optimizing compression ignition (CI) engine performance are often complex, time-intensive, and costly. This has encouraged researchers to adopt advanced approaches such as soft computing, which offer faster and more accurate predictions of engine behavior.
+
+
+In this study, waste cooking oil (WCO) biodiesel has been investigated as a potential alternative fuel. Its influence on engine performance, combustion, emission, and vibration characteristics has been evaluated using mathematical modelling techniques. In this study, a single-cylinder, four-stroke CI engine fuelled with WCO-diesel blends was tested by varying blend ratio, load, and CRS. It was found that CR 17.5 provided same or better results than diesel, with B10 showing a 1.95% higher brake thermal efficiency (BTE) and same brake power (BP) as diesel, despite WCO's lower calorific value. Fixing CR at 17.5 and varying IP revealed that at 400 bar, B10 outperformed diesel with 6.8% higher BP and lower emissions, except for NOx. An artificial neural network (ANN) model with three hidden layers gave better prediction accuracy, with an R-value of 0.9836 for BP. However, emission predictions were less accurate due to limited data, and genetic algorithm optimization improved combustion prediction, achieving an R-value of 0.85 for combustion duration.
+Keywords: waste cooking oil, compression ignition engine, performance, emissions, combustion, vibration, ANN, ANN-GA 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Hemendra Singh, s.hemendra@iitg.ac.in, Project Engineer in bureau of energy efficiency, student
+
+Corresponding Author: Hemendra Singh (s.hemendra@iitg.ac.in)
+
+--- Presenter ---
+Hemendra Singh, s.hemendra@iitg.ac.in, Project Engineer in bureau of energy efficiency, student
+
+Mode of Presentation: oral
+Submitted At: 2025-08-12T12:24:08.743450

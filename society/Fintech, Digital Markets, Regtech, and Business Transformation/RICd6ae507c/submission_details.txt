@@ -1,0 +1,18 @@
+Application ID: RICd6ae507c
+Title: Test 2
+Abstract: This is a test file.
+Keywords: Checking multiple submissions.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: tester, psunya101@gmail.com, test, iitg
+
+Corresponding Author: tester (psunya101@gmail.com)
+
+--- Presenter ---
+tester, psunya101@gmail.com, test, iitg
+
+Mode of Presentation: model
+Submitted At: 2025-08-15T07:07:27.987345

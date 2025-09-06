@@ -1,0 +1,19 @@
+Application ID: RIC9d3c65a8
+Title: Centrality-Based Analysis of SSRIs: A Computational Approach for Profiling and Enhancing Antidepressants
+Abstract: Selective Serotonin Reuptake Inhibitors (SSRIs) are commonly prescribed for major depressive disorder, though their molecular mechanisms and variable patient responses are not fully understood. This study uses network-based analysis and centrality metrics—such as Degree, Betweenness, Closeness, Eigenvector, Katz, and Subgraph centrality—to investigate the structural and functional roles of FDA-approved SSRIs. By modeling drug molecules as networks, we assess their potential interactions and therapeutic significance. Analyzing SSRIs like Citalopram, Escitalopram, Fluoxetine, Fluvoxamine, Paroxetine, Sertraline, and Vilazodone, we aim to provide computational insights that support drug optimization and the identification of novel applications for existing treatments.
+Keywords: Molecular Graphs, Graph Theory, Degree, Betweenness, Closeness, Depression
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Khyati Goswami, khimjalee@gmail.com, Research Scholar, Department of Molecular Biology and Biotechnology, Tezpur University, Napaam, Tezpur, Assam
+Author 2: Venkata Satish Kumar Mattaparthi, mvenkatasatishkumar@gmail.com, Professor, Department of Molecular Biology and Biotechnology, Tezpur University, Napaam, Tezpur, Assam
+
+Corresponding Author: Venkata Satish Kumar Mattaparthi (mvenkatasatishkumar@gmail.com)
+
+--- Presenter ---
+Khyati Goswami, khimjalee@gmail.com, Research Scholar, Department of Molecular Biology and Biotechnology, Tezpur University, Napaam, Tezpur, Assam
+
+Mode of Presentation: poster
+Submitted At: 2025-08-21 12:42:46

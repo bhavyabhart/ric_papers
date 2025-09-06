@@ -1,0 +1,25 @@
+Application ID: RIC037ad8bc
+Title: "Reinforcement Learning Model for Early Diabetes Detection"
+Abstract: Early and accurate prediction of diabetes is crucial for timely medical intervention and effective disease management. In this work, we propose a reinforcement learning–based approach to classify patients as diabetic or non-diabetic using clinical features such as glucose level, blood pressure, insulin, body mass index (BMI), and age. Unlike conventional supervised learning methods, our approach leverages the REINFORCE algorithm to train a stochastic policy network, which is optimized through interaction with the data environment by maximizing cumulative rewards based on prediction accuracy. The model employs an entropy regularization strategy to encourage exploration and reduce premature convergence. Experimental results on the diabetes dataset demonstrate that the proposed reinforcement learning model achieves a remarkable 98.91% accuracy on the test set, significantly outperforming many traditional classification approaches. These findings highlight the potential of reinforcement learning as a powerful alternative to supervised learning methods in medical diagnosis tasks, offering both robustness and adaptability to complex healthcare datasets.
+Keywords: Machine Learning, Reinforcement Learning, Diabetes Prediction, Medical Diagnosis
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Subungshri Basumatary, subungshribasumatary92@gmail.com, Assistant Professor, Girijananda Chowdhury University
+Author 2: Karmabir Brahma, karmabir36@gmail.com, Student, Central Institute of Technology Kokrajhar
+Author 3: Sauranga Das, dsauranga@iitg.ac.in, Research Scholar, IITG
+
+Corresponding Author: Subungshri Basumatary (subungshribasumatary92@gmail.com)
+
+--- Presenter ---
+Karmabir Brahma, karmabir36@gmail.com, Student, Central Institute of Technology Kokrajhar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 04:52:57

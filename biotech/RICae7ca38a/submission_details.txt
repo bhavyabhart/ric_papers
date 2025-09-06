@@ -1,0 +1,18 @@
+Application ID: RICae7ca38a
+Title: “Engineering NDV to Express African Swine Fever Virus (ASFV) p30 and p54 Proteins: Toward a Viral Vector Vaccine for ASF"
+Abstract: African swine fever virus (ASFV) is the causative agent of a highly infectious and fatal hemorrhagic disease in pigs. ASF was detected in domestic pigs in India for the first time in 2020, following outbreaks in two northeastern states, Arunachal Pradesh and Assam. Currently, there is no treatment or vaccine available against this disease. To address this bottleneck, the present study focused on developing an Newcastle disease virus (NDV)-based vaccine candidate with potential efficacy against ASFV.
+Keywords: ASFV, NDV, Vaccine
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dr. Sachin Kumar, sachinku@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Dr. Sachin Kumar (sachinku@iitg.ac.in)
+
+--- Presenter ---
+Dr. Sachin Kumar, sachinku@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-05T09:45:03.294501

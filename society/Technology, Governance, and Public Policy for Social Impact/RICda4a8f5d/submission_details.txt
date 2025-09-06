@@ -1,0 +1,33 @@
+Application ID: RICda4a8f5d
+Title: Evaluating the Role of Transparency in Algorithmic Design: Impacts on Trust, User Autonomy, and Content Diversity in Social Media Platforms
+Abstract: Social media platforms increasingly depend on algorithms to organize and recommend content, shaping what users see and how they engage online. While these systems improve personalization and efficiency, their hidden nature raises concerns about trust, fairness, and user control. Lack of transparency often leaves users uncertain about why certain posts appear in their feeds, which can reduce confidence in the platform and limit their ability to make informed choices. At the same time, algorithmic design can influence the diversity of content exposure, potentially narrowing viewpoints and reinforcing filter bubbles.
+
+This study examines the role of transparency in algorithmic design, focusing on its impact on three critical areas: user trust, autonomy, and content diversity. It evaluates how different approaches to transparency—such as simple explanations, interactive tools, and user controls—affect perceptions of fairness and control, as well as the actual variety of information encountered. Using a combination of experimental methods and user feedback, the research highlights both the opportunities and challenges of making algorithms more understandable and adjustable.
+
+The findings aim to contribute practical insights for platform developers and policymakers. By identifying transparency practices that strengthen trust and autonomy without sacrificing diversity, the study supports the creation of more ethical, accountable, and user-centred social media environments. Ultimately, enhancing transparency in algorithmic design can play a key role in building healthier online spaces that respect users’ rights while maintaining a balanced flow of information.References : Gebru, T., Morgenstern, J., Vecchione, B., Wortman Vaughan, J., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86–92. 
+Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., ... & Gebru, T. (2019). Model cards for model reporting. Proceedings of the Conference on Fairness, Accountability, and Transparency, https://share.google/zqjT0uxsQ1RiIpRtg, https://share.google/rsFQPSfrDyrM0w6Os 
+
+
+
+ 
+Keywords: Algorithmic Transparency, Algorithmic Design, User Autonomy, Content Diversity 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: RUCHEERA TAMASKAR , rucheera.tamaskar2025@vitstudent.ac.in, STUDENT, Vellore Institute of Technology Chennai, Chennai, India 
+Author 2: HIMANSHI CHANDRAKANT BOBDE, himanshi.chandraka2025@vitstudent.ac.in, STUDENT, Vellore Institute of Technology Chennai, Chennai, India 
+
+Corresponding Author: RUCHEERA TAMASKAR  (rucheera.tamaskar2025@vitstudent.ac.in)
+
+--- Presenter ---
+RUCHEERA TAMASKAR , rucheera.tamaskar2025@vitstudent.ac.in, STUDENT, Vellore Institute of Technology Chennai, Chennai, India 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:42:40

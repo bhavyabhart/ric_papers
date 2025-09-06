@@ -1,0 +1,35 @@
+Application ID: RIC28ef0e37
+Title: Photocatalytic and biological degradation of PhACs with catalyst recovery
+Abstract: The occurrence of pharmaceutically active compounds (PhACs) in aquatic environments
+poses critical environmental threats because of its environmental persistency, toxicity, and
+resistance to conventional treatments. To address these challenges, oxygen-deficient and Ti3+
+defect-rich bio-based Pt-doped TiO2 and Au-doped TiO2 photocatalysts were synthesized
+using bio-analytes present in an aqueous extract and utilized them for pilot-scale
+photocatalytic degradation of PhACs. A cross-flow ultrafiltration membrane system was
+employed, targeting complete recovery of photocatalysts, while retaining their photocatalytic
+functionalities. Furthermore, an integrated photocatalytic-biological reactor coupled with
+membrane separation was developed for efficient PhACs degradation. The integrated
+photocatalytic system was tested for solar-assisted degradation of PhACs, while residual
+PhACs and intermediates escaping photocatalytic treatment were subsequently mineralized
+in the biological process by Pseudomonas sp. This indigenous integrated system
+outperformed standalone processes, achieving >99% degradation of multiple PhACs spiked
+in hospital wastewater, along with almost complete photocatalyst recovery. Hence, an
+integrated photocatalytic-biological system coupled with a membrane-based catalyst
+recovery process shows enormous potential for industrial scale treatment of emerging
+contaminants. 
+Keywords: Pharmaceutical wastewater, Photocatalytic degradation, Photocatalyst recovery, Membrane separation, Biological degradation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ravi, r.vashist@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Animes Kumar Golder, animes@iitg.ac.in, Professor, IITG
+
+Corresponding Author: Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Ravi, r.vashist@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 06:43:51

@@ -1,0 +1,20 @@
+Application ID: RICa5e1c948
+Title: Indigenous Development of Diamond Turning Machine 
+Abstract: This work presents indigenous development of a diamond turning machine (fig. 1) to achieve superior surface quality. In housed DTM, a ceramic ball bearing spindle in place of costly aerostatic used (Model: HT 45 S 140) is used and in this, bearing possesses significant damping capability that provides dynamic stability. Additionally, ultra precision linear stages with linear motor are used. Preliminary experiment was conducted on cylindrical rod of lead free brass. Single point diamond turning insert (DCGT11T3, Halnn made) with sharp cutting edge of 0.05 µm used and measured roughness was 7nm.
+Keywords: Diamond turning machine, single point diamond tool, surface quality, conventional CNC machine
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: PRINCE ANAND, 22dr0316@iitism.ac.in, PHD /SRF, IIT ISM DHANBAD
+Author 2: VIVEK BAJPAI, vivek@iitism.ac.in, Associate Prof., IIT ISM DHANBAD
+Author 3: Rakesh G Mote, rakesh.mote@iitb.ac.in, Prof., IIT BOMBAY
+
+Corresponding Author: PRINCE ANAND (22dr0316@iitism.ac.in)
+
+--- Presenter ---
+PRINCE ANAND, 22dr0316@iitism.ac.in, PHD /SRF, IIT ISM DHANBAD
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 18:26:57

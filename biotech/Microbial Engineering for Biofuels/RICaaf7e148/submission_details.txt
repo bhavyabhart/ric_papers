@@ -1,0 +1,25 @@
+Application ID: RICaaf7e148
+Title: Elephant Grass biomass valorization by extraction of pure lignin displaying antioxidative properties
+Abstract: Lignin utilization can add to the value addition as co-product release that can benefit lignocellulosic biomass based biorefinery economics. This study investigated extraction and recovery of lignin from lignin-rich elephant grass. The lignin extracted from alkaline hydrogen peroxide pretreated elephant grass (AEL) hydrolysate extracted by sulfuric acid precipitation method exhibited recovery yield of 62.5% with 88% purity. UV spectral analysis of AEL confirmed characteristic aromatic phenolic absorption, while FTIR analysis revealed guaiacyl and syringyl subunits alongside hydroxyl, carbonyl and methoxyl functionalities. XRD profile indicated an amorphous structure with lower CrI, 7.01%, consistent with commercial lignin. The AEL exhibited strong antioxidant potential with a radical scavenging index (RSI) of 5 and EC₅₀ of 0.2 mg/mL attributable to abundant phenolic moieties and methoxyl substituents. Thermal analysis of AEL demonstrated high-temperature stability with ~35% residue at 750 °C and FESEM revealed granular surface morphology. MALDI-TOF MS and ESI-HRMS of AEL detected oligomeric distributions and a dominant guaiacyl–guaiacyl dimer (m/z 338 Da), alongside β–O–4 and α→5 linkages. These findings highlight the potential of AEL as a renewable feedstock for bioenergy via pyrolysis/gasification, natural antioxidants in food, pharmaceutical and cosmetic formulations and as a precursor for aromatic chemicals such as vanillin.
+Keywords: alkaline lignin; hydrogen peroxide, EC₅₀, Crystallinity index, radical scavenging index
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Aishwarya Aishwarya , aishwarya.en@iitg.ac.in, PhD scholar, IIT Guwahati
+Author 2: Kaustubh Chandrakant Khaire, kaustubhkhaire8@gmail.com, PhD, Department of Chemical Engineering,  University of Manchester,  Oxford Road, Manchester M13 9PL, UK
+Author 3: Arun Goyal, arungoyl@iitg.ac.in, PhD, IIT Guwahati
+
+Corresponding Author: Aishwarya Aishwarya  (aishwarya.en@iitg.ac.in)
+
+--- Presenter ---
+Aishwarya Aishwarya , aishwarya.en@iitg.ac.in, PhD scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-27 10:39:42

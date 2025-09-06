@@ -1,0 +1,19 @@
+Application ID: RIC3ab7e5b8
+Title: Understanding the Role of Secretagogin in Proteinopathies
+Abstract: Human secretagogin (hSCGN) is a hexa-EF-hand calcium-binding protein involved in insulin secretion and neuronal signaling , expressed in pancreatic β-cells, brain, and neuroendocrine tissues. The clumping of α-synuclein is a major factor driving Parkinson’s disease, multiple system atrophy, and Lewy body dementia. Because calcium (Ca²⁺) can accelerate this clumping process, unravelling how brain cells manage to stay protected under changing calcium levels was important. We will focus on using biophysical methods, we will study how SCGN binds to α-synuclein, uncover the structural details of this interaction, and explore how SCGN might prevent harmful aggregation to support healthy neuron survival.
+Keywords: Secretagonin, α-Synuclein, protein aggregation, biophysical analysis
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Piyali Ghatak , p.ghatak@iitg.ac.in, Research scholar , Indian Institute of Technology 
+Author 2: Himanshu Singh, singh@iitg.ac.in, Assistant Professor , Indian Institute of Technology 
+
+Corresponding Author: Himanshu Singh (singh@iitg.ac.in)
+
+--- Presenter ---
+Piyali Ghatak , p.ghatak@iitg.ac.in, Research scholar , Indian Institute of Technology 
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 17:07:04

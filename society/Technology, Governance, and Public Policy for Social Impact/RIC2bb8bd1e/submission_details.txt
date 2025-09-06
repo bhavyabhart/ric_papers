@@ -1,0 +1,20 @@
+Application ID: RIC2bb8bd1e
+Title: Periodicity and perfect state transfer of Grover walks on quadratic unitary Cayley graphs
+Abstract: The quadratic unitary Cayley graph $\mathcal{G}_{\mathbb{Z}_n}$ has vertex set $\mathbb{Z}_n: =\{0,1, \hdots ,n-1\}$, where two vertices  $u$ and $v$ are adjacent if and only if $u - v$ or $v-u$ is a square of some units in $\mathbb{Z}_n$. This paper explores the periodicity and perfect state transfer of Grover walks on quadratic unitary Cayley graphs. We determine all periodic quadratic unitary Cayley graphs. From our results, it follows there are infinitely many integral as well as nonintegral graphs that are periodic. Additionally, we determine the values of $n$ for which the quadratic unitary Cayley graph $\Gn$ exhibits perfect state transfer.
+Keywords: Grover walk, quadratic unitary Cayley graph, periodicity, perfect state transfer
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1007/s11128-025-04877-5
+
+--- Authors ---
+Author 1: Koushik Bhakta, b.koushik@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+Author 2: Bikash Bhattacharjya, b.bikash@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Bikash Bhattacharjya (b.bikash@iitg.ac.in)
+
+--- Presenter ---
+Koushik Bhakta, b.koushik@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 14:17:45

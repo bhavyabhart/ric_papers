@@ -1,0 +1,18 @@
+Application ID: RIC275b3e14
+Title: Prediction of a novel vaccination strategy against Newcastle Disease Virus infection  by introducing point mutations in the viral phosphoprotein
+Abstract: Newcastle disease virus (NDV) belonging to Paramyxoviridae family is a highly contagious and fatal avian pathogen which causes widespread outbreaks and significant poultry mortality across the globe each year. NDV encapsulates a negative-sense single-stranded RNA which codes for six structural proteins and two co-transcriptionally modified non-structural proteins. The virulence of NDV is primarily determined by the fusion (F) protein and hemagglutinin-neuraminidase (HN) protein of the virus. The HN protein takes part in receptor binding and fusion of the virus with the host cell, whereas the F protein facilitates the internalisation of the viral genome into the host cell. The cleavage site of F protein which contains multiple basic amino acids determines the virulence of NDV. One of the most prevalent and effective vaccine development strategy involves the modification of the fusion protein cleavage site or replacing the F and HN genes with those from a genotypically matched virus. In this study, a novel vaccine development strategy is computationally explored by the mutagenic modification of another structural protein, NDV phosphoprotein (P). The phosphoprotein of NDV is involved in the formation of ribonucleoprotein (RNP) complex which takes part in viral RNA synthesis, thereby making it crucial for the replication of the virus post-infection. In a functional RNP complex, the phosphoprotein P is present in its tetrameric form, suggesting the importance of its oligomerisation in viral replication. Sequence analysis of NDV-P protein identified a single Cysteine residue in the 286th position and a Threonine residue at the 111th position, which is a part of its oligomerisation domain (OD), likely contributing to the protein’s oligomerisation. Substituting the aforementioned residues can inhibit the phosphoprotein oligomerisation which in turn can prevent virus replicating post infection. This method of mutating the NDV-P protein can be used as a potentially novel vaccination strategy against NDV infections.
+Keywords: Mutagenic modification, Cysteine, Threonine, oligomerisation domain (OD)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sushruta Bhadra, b.sushruta@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+
+Corresponding Author: Sushruta Bhadra (b.sushruta@iitg.ac.in)
+
+--- Presenter ---
+Sushruta Bhadra, b.sushruta@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 10:13:09

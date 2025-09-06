@@ -1,0 +1,18 @@
+Application ID: RIC23a87e03
+Title: Testing By Sunya
+Abstract: This is a test submission for checking if functions working.
+Keywords: Test, Checking
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sunya, psunya101@gmail.com, Student, IITG
+
+Corresponding Author: Sunya (psunya101@gmail.com)
+
+--- Presenter ---
+Sunya, psunya101@gmail.com, Student, IITG
+
+Mode of Presentation: model
+Submitted At: 2025-08-15T07:01:23.192547

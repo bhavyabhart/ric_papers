@@ -1,0 +1,27 @@
+Application ID: RIC1824f670
+Title: Effect of carbonization conditions on char property and kinetic study of sludge carbonization
+Abstract: Sludge generated from wastewater treatment poses significant environmental and disposal challenges, but its conversion into value-added products through pyrolysis offers a sustainable pathway. This study investigates the effect of carbonization conditions on char properties and the pyrolysis kinetics of sludge obtained from a wastewater treatment plant. Comprehensive characterization, including proximate and ultimate analyses and calorific value determination, revealed a high volatile content (62.42%) and a calorific value of 19.56 MJ/kg, comparable to brown coal, making sludge a promising pyrolysis feedstock. Thermogravimetric analysis (TGA) was conducted between 30-600 °C under nitrogen at heating rates of 10-40 °C/min. Activation energy was calculated using model-free methods viz Kissinger-Akahira-Sunose (KAS), Ozawa-Flynn-Wall (OFW), and Starink-yielding values in the range of 94–155 kJ/mol. The results showed an increasing trend of activation energy with conversion, attributed to the breakdown of heavier hydrocarbons at higher stages. Reaction mechanism analysis using the Criado master plot indicated that pyrolysis followed F2 kinetics (second-order reaction) in the initial stages (α = 0.15–0.35), shifting to F3 kinetics (random nucleation and growth) at higher conversions (α = 0.35–0.75). Carbonization experiments at 400 °C and 600 °C for residence times of 15, 30, and 60 minutes demonstrated that higher carbonization temperatures enhanced char surface area, though carbon content remained relatively unchanged. The study provides critical insights into sludge pyrolysis kinetics, reaction pathways, and char property evolution, highlighting its potential for energy recovery and resource utilization. These findings contribute to advancing sludge valorization strategies for sustainable waste management and clean energy production.
+Keywords: sludge, pyrolysis, reaction mechanism, char property, Kinetic study
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rishiraj Purkayastha, p.rishiraj@iitg.ac.in, Assistant Professor, The LNM Institute of Information Technology
+Author 2: Akira Suami, suami.akira.j9@f.gifu-u.ac.jp, Assistant Professor, Gifu University
+Author 3: Nobusuke KOBAYASHI, kobayashi.nobusuke.m6@f.gifu-u.ac.jp, Professor, Gifu University
+Author 4: Pinakeswar Mahanta, pinak@iitg.ac.in, Professor, School of Energy Science and Engineering, IIT Guwahati
+Author 5: V S Moholkar, vmoholkar@iitg.ac.in, Professor, School of Energy Science and Engineering, IIT Guwahati
+
+Corresponding Author: Rishiraj Purkayastha (p.rishiraj@iitg.ac.in)
+
+--- Presenter ---
+Rishiraj Purkayastha, p.rishiraj@iitg.ac.in, Assistant Professor, The LNM Institute of Information Technology
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:23:24

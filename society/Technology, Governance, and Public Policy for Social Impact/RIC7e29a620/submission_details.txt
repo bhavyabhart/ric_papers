@@ -1,0 +1,22 @@
+Application ID: RIC7e29a620
+Title: AI-Driven Traffic Optimization for Sustainable Smart Cities 
+Abstract: Traffic congestion is a persistent challenge in rapidly urbanizing cities, leading to longer travel times, increased fuel consumption, and elevated greenhouse gas emissions. Currently existing traffic management systems rely on fixed-timed signals or manual control, which cannot adapt to real-time fluctuations in traffic density. This gap highlights the need for intelligent, adaptive, and data-driven approaches to urban mobility management. 
+
+This study proposes an AI-based framework that leverages real-time data to minimize congestion, improve vehicular flow, and contribute to sustainable urban transport systems.
+
+Keywords: Keywords: AI, Traffic Optimization, Smart Cities, Machine Learning, Reinforcement Learning, Sustainable Mobility, Route guidance, digital twin environment
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Shreya Katariya, shreyakatariya31@gmail.com, Student, VIT Chennai
+Author 2: Krishdeep Singh, krishdeep1305@gmail.com, Student, VIT Chennai
+
+Corresponding Author: Shreya Katariya (shreyakatariya31@gmail.com)
+
+--- Presenter ---
+Krishdeep Singh, krishdeep1305@gmail.com, Student, VIT Chennai
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-02 16:26:13

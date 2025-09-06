@@ -1,0 +1,30 @@
+Application ID: RIC3b1dbba5
+Title: Multipurpose Blended wing UAV design and development
+Abstract: To design, analyze and develop the Blended Wing Body UAV for a low-speed regime:
+                       - to find the dimensions of the UAV
+                       -to draw the CAD model 
+                       - to find its  Aerodynamic performance 
+                       - to do the  electronic design
+                       -Develop the model using  3d printing
+
+Keywords: BWB, UAV
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Reni Varghese, vreni@iitg.ac.in, PhD Student, IITG
+Author 2: Santosha Kumar Dwivedy, dwivedy@iitg.ac.in, Professor, IITG
+
+Corresponding Author: Santosha Kumar Dwivedy (dwivedy@iitg.ac.in)
+
+--- Presenter ---
+Reni Varghese, vreni@iitg.ac.in, PhD Student, IITG
+
+Mode of Presentation: thesis
+Submitted At: 2025-08-20 15:09:21

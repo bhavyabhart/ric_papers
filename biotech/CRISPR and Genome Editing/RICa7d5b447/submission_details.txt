@@ -1,0 +1,24 @@
+Application ID: RICa7d5b447
+Title: Design and Validation of CRISPR-Cas9 Mediated Knockout of the ZSCAN4 Gene in Mammalian Cells
+Abstract: The CRISPR-Cas9 system has emerged as one of the most powerful and precise tools for targeted genome editing across diverse organisms. Compared to other genome editing technologies, CRISPR-Cas9 offers higher efficiency and lower off-target activity. However, several biological factors can influence its effectiveness. In particular, the chromatin state of target loci (euchromatin vs. heterochromatin) and the strategy used for clonal selection play a critical role in determining the success of genome editing. This study aimed to assess the impact of chromatin accessibility and viral transduction parameters on the knockout efficiency of ZSCAN4 in mammalian cells, using a CRISPR-Cas9 system delivered via lentiviral transduction. A dual gRNA construct and Cas9 were co-delivered into cells, and the effect of increasing the viral transduction (single vs double transduction) on editing efficiency was first evaluated. The results demonstrated that increasing the viral transduction (double) did not enhance knockout efficiency, indicating that viral load was not a limiting factor in our system. Next, we investigated the role of chromatin structure by using cells with different chromatin states, euchromatin (open) and heterochromatin (condensed). The editing efficiency was found to correlate with chromatin accessibility. Furthermore, treatment with a chromatin-modifying compound, referred to as 5-Aza-dC, which facilitates chromatin relaxation, significantly improved the knockout efficiency of ZSCAN4 gene. This confirmed that chromatin openness is a key determinant of CRISPR-Cas9 activity. We further performed single-cell expansion of ZSCAN4 gene knockout cells to obtain genetically uniform populations, enabling the isolation of stable and homogeneous knockout lines. In summary, this study highlights the pivotal role of chromatin state and clonal selection in optimizing CRISPR-Cas9–mediated gene editing and provides a framework for improving knockout strategies in mammalian cells.
+Keywords: CRISPR-Cas9, Knockout, ZSCAN4, guide RNA
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rajkumar P Thummer, rthu@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+Author 2: Pradeep Kumar Sundaravadivelu, p.sundaravadivelu@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+
+Corresponding Author: Rajkumar P Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Pradeep Kumar Sundaravadivelu, p.sundaravadivelu@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:54:16

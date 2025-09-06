@@ -1,0 +1,19 @@
+Application ID: RIC22cb3b8d
+Title: Design and Synthesis of aliphatic and aromatic triazolyl unnatural amino acid dimers and their application for ethanol sensing 
+Abstract: In this work we have synthesized aliphatic and aromatic triazolyl unnatural amino acid dimers and shown their application for sensing of alcohols. Both the molecules are very sensitive towards trace amount of ethanol in a mixture of solvents. Drastic increase in fluorescence intensity was observed in presence of ethanol. These was supported by TRPL data, which showed life time increases in presence of ethanol. We have confirmed molecular structure by NMR, HRMS and molecular conformation by CD spectroscopy.
+Keywords: Ethanol sensor, unnatural amino acid,TRPL, fluorescence, Trizolyl amino acid, aliphatic, aromatic, lifetime
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: SAMIR ROY, samir18@iitg.ac.in, PhD student, IIT Guwahati
+Author 2: SUBHENDU SEKHAR BAG, ssbag75@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: SUBHENDU SEKHAR BAG (ssbag75@iitg.ac.in)
+
+--- Presenter ---
+SAMIR ROY, samir18@iitg.ac.in, PhD student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-27 20:53:57

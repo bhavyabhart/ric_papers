@@ -1,0 +1,28 @@
+Application ID: RICba61016f
+Title: Real-Time Traffic Data Analysis through Time Headway Distributions in Mixed Traffic Conditions
+Abstract: Time headway is a critical microscopic traffic parameter affecting transportation systems' capacity, safety, and driver behavior. This study uses video-based data collection methodology to analyze time headway distributions for mixed traffic conditions on two-lane bidirectional roads in Kanpur, India. Traffic data were collected from three urban locations with varying geometric and traffic characteristics over six hours, covering peak and off-peak periods. Statistical analysis revealed that the Log-Pearson Type 3 distribution best fits headway data for low traffic flows (0-600 PCU/h), while lognormal and log-logistic distributions are appropriate for higher flows (600-1200 PCU/h). Vehicle-type specific analysis demonstrated that cars maintain larger headways when following trucks (2.43s) compared to other cars (2.14s), indicating safety-conscious behavior around larger vehicles. The study provides practical statistical models for traffic simulation and capacity analysis in heterogeneous traffic environments typical of developing countries.
+Keywords: Time Headway, Mixed Traffic, Statistical Distributions, Vehicle Interactions, Traffic Analysis
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dr. Deepesh Singh, dsingh@hbtu.ac.in, Professor, Harcourt Butler Technical University, Kanpur
+Author 2: Shashi Raj, shashi.raj@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 3: Utkarsh Kushwaha, utkarshkshwh@gmail.com, Bachelor Student, Harcourt Butler Technical University, Kanpur
+Author 4: Mohd. Nazim, nazim62233@gmail.com, Bachelor Student, Harcourt Butler Technical University, Kanpur
+Author 5: Deepanshu Sharma, krjdeepanshusharma@gmail.com, Bachelor Student, Harcourt Butler Technical University, Kanpur
+Author 6: Manu Verma, vmanu7381@gmail.com, Bachelor Student, Harcourt Butler Technical University, Kanpur
+
+Corresponding Author: Shashi Raj (shashi.raj@iitg.ac.in)
+
+--- Presenter ---
+Shashi Raj, shashi.raj@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 09:07:40

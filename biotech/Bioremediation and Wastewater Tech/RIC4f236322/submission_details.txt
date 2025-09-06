@@ -1,0 +1,24 @@
+Application ID: RIC4f236322
+Title: Critical Assessment of Dairy Wastewater: Generation, Environmental Impact, Challenges, Treatment Technologies, and resource valorisation
+Abstract: Sustainable treatment of dairy industry effluent is necessary for the protection of environment. Biological treatment remains as a preferable option for proper remediation, however integration with other technologies, parameter optimization, water minimization and the feasibility of resource recovery can significantly improve the sustainability and cost-effectiveness of the treatment. Therefore, in the current study authors have made an effort to critically assess the dairy wastewater generation, its impact on the environment, challenges in its treatment, possible treatment technologies, emerging technologies for the effective treatment and resource valorization has been presented in details. This paper helps to understand the challenges of dairy wastewater and develop a suitable treatment unit for effective removal and recovery of valuable products.
+Keywords: Dairy wastewater, Treatment, Nutrient removal, Phosphorous removal
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sreekanth Yadav Golla, sreekant@iitg.ac.in, Research Scholar, IIT Guwahati 
+Author 2: Pranab Kumar Ghosh , pkghosh@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Sreekanth Yadav Golla (sreekant@iitg.ac.in)
+
+--- Presenter ---
+Sreekanth Yadav Golla, sreekant@iitg.ac.in, Research Scholar, IIT Guwahati 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 16:28:01

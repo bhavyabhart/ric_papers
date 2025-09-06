@@ -1,0 +1,28 @@
+Application ID: RICc1a3e9bb
+Title: Aerodynamic Analysis of Bio-Inspired Corrugated Airfoil for Micro Air Vehicles
+Abstract: The aerodynamic efficiency of conventional airfoils at low Reynolds numbers (Re < 10⁵) has been a challenge for long in aeronautics, particularly for applications such as Micro Air Vehicles (MAVs) and other small-scale aerial systems. Under these flow conditions, conventional airfoils often encounter lift reduction, increased drag, and premature flow separation, leading to significant performance degradation. To address these limitations, various flow control strategies have been explored, broadly categorized into active and passive techniques. Among passive methods, corrugated airfoils have gained attention owing to their simplicity, cost-effectiveness, and promising aerodynamic benefits. Unlike smooth conventional profiles, corrugated geometries feature a sequence of peaks and valleys along the chord line. These corrugations act as natural flow control elements that trap and stabilize vortices within the valleys, promoting boundary layer attachment, delaying separation, and improving stall characteristics. Such mechanisms are observed in the wings of dragonflies, which exhibit remarkable aerodynamic efficiency and maneuverability at low Reynolds numbers.
+
+Inspired by this biological insight, the present study investigates a corrugated airfoil designed directly from the forewing of Aeshna cyanea. Its aerodynamic performance is systematically evaluated against a flat plate, enabling a comparative assessment under MAV-relevant flow regimes. Two-dimensional transient CFD simulations are carried out in ANSYS Fluent for both models over a range of angles of attack (0°–30°) and Reynolds numbers between 50,000 and 200,000. The study presents a detailed discussion of the flow-field structures around the flat plate and analyzes its aerodynamic behavior across varying Reynolds numbers. Comparative analysis of the corrugated airfoil focuses on the role of trapped vortex structures in boundary layer interactions and their influence on stall delay and lift enhancement. This investigation demonstrates the potential of bio-inspired corrugations to overcome the limitations of conventional airfoils in low-Reynolds-number regimes, offering valuable design insights for MAVs and related flight vehicles.
+
+Keywords: Bio-inspired aerodynamics, Dragonfly wing, Corrugated airfoil, Computational Fluid Dynamics (CFD), ANSYS Fluent, Aerodynamic coefficients.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Debadatta Dey, d.debadatta@iitg.ac.in, Student, IIT Guwahati
+Author 2: Anand Verma, anandme0012@gmail.com, PhD, IIT Guwahati
+Author 3: Niranjan Sahoo, shock@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Debadatta Dey (d.debadatta@iitg.ac.in)
+
+--- Presenter ---
+Debadatta Dey, d.debadatta@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 14:46:57

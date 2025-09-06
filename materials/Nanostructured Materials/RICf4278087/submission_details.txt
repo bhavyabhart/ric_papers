@@ -1,0 +1,27 @@
+Application ID: RICf4278087
+Title: Green Synthesis of Z-scheme SnO2/CdS Heterostructures for Photocatalytic CO2 Reduction to Methanol and Hydrogen
+Abstract: The rising global energy demand is closely associated with increasing greenhouse gas emissions. To tackle this challenge, the world is actively engaged towards the development of sustainable energy technologies to mitigate their emissions and promote cleaner alternatives 1. Photocatalytic CO2 reduction offers a promising solution by converting CO2 and water into valuable fuels such as ethanol, methanol, formic acid, and methane 2,3.
+Bio-based methods for synthesizing semiconductor nanoparticles (NPs) and quantum dots (QDs) offer several advantages over conventional chemical approaches, including environmental sustainability, cost-effectiveness, and biomaterial abundance 2,4. An integrated approach of green synthesis for NPs for CO2 photo-reduction presents a promising strategy for mitigating industrial CO2 emissions 3,5. The rich diversity of tropical and subtropical plants in Northeastern states of India could serve as a hub for of eco-friendly phytochemicals, which can act as efficient capping and reducing agents for the synthesis of semiconductor photocatalysts 6.
+In this study, we synthesize CdS QDs (Fig.1a) and SnO2 NPs (Fig.1b) using phytochemicals extracted from Aegle marmelos via microwave irradiation (MR) method. To enhance their stability, charge carrier separation, charge transport, and photocatalytic CO2 reduction efficiency while mitigating charge recombination and photo-corrosion, we further employed a bio-based approach to incorporate SnO2 onto CdS QDs, forming heterostructures (Fig.1c). The resulting catalyst was evaluated for CO2 reduction under visible light, producing methanol and hydrogen as the primary products. Additionally, its stability and reusability were investigated.
+
+Keywords: Bio-based route of heterostructures, Photocatalytic CO2 reduction, Methanol formation, Hydrogen formation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pramod Gawal, g.pramod@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 2: Animes K Golder, animes@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Animes K Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Pramod Gawal, g.pramod@iitg.ac.in, PhD Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-21 07:20:18

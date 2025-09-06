@@ -1,0 +1,19 @@
+Application ID: RICdd435666
+Title: Broad-spectrum efficiency of optimized NaOH pretreatment across diverse  mixed lignocellulosic biomass combination 
+Abstract: Use of lignocellulosic agro-waste biomass not only enables biofuel production (bioethanol) but also mitigates global warming, providing additional income for farmers. Pretreatment of lignocellulose is important step for overcoming its recalcitrant nature, improving cellulose and hemicellulose accessibility for enzymatic saccharification. In this study, rice straw, napier grass and kans grass were combined in equal proportions(1:1:1) as mixed lignocellulosic biomass(MLB). Various pretreatment methods, organic acids, dilute acids, alkali, deep eutectic solvents and physico-chemical were applied on MLB and compared. The alkali, NaOH treatment showed highest efficiency, 90% delignification, 84% holocellulose recovery and 42% crystallinity index. Optimization using RSM-CCD(NaOH concentration, time and temperature-variables) predicted optimal conditions, 3.5% NaOH, 67 min and 119°C, yielding 1% lignin and 798 mg/g total carbohydrate content(TCC). Experimental validation gave matching values, 1.4% lignin, 807 mg/g TCC with predicted. Characterization of alkali pretreated MLB by XRD, FTIR, FESEM, TGA and CHNS confirmed effective pretreatment through increased crystallinity, removal of functional groups, structural disruption, enhanced thermal degradation and altered elemental composition. Optimized NaOH pretreatment process was applied to different MLB systems comprising, rice straw(R), wheat straw(W), sugarcane bagasse(S), corn cob(C), napier grass(N), and kans grass(K). This evaluation demonstrated transferability and potential generalizability of pretreatment method across diverse biomass combinations. 10 different combinations in equal ratio(1:1:1), R:K:S, R:N:S, R:K:C, R:N:C, R:K:W, R:N:W, W:K:S, W:N:S, C:N:S and C:K:S were pretreated under alkali optimized conditions. Composition analysis performed using TAPPI and NREL protocols revealed, all combinations exhibited high holocellulose content and substantial delignification. Among them, R:K:S and R:N:S yielded the maximum holocellulose content of 964 mg/g of pretreated biomass, while the lowest lignin content (0.97% w/w) was observed in R:K:S. Furthermore, optimized pretreatment demonstrated consistent and significant improvements in enriched-carbogydrate and lignin removal across different biomass combinations. These findings highlight broad-spectrum efficiency and versatility of the optimized NaOH pretreatment method for MLB.
+Keywords: Pretreatment, MLB, saccharification, bioethanol, TCC, lignin
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Akshay Kumar, akshayk.1002@iitg.ac.in, PhD Scholar, SESE Department, IIT Guwahati
+Author 2: Arun Goyal, arungoyl@iitg.ac.in, Professor,  IIT Guwahati
+
+Corresponding Author: Akshay Kumar (akshayk.1002@iitg.ac.in)
+
+--- Presenter ---
+Akshay Kumar, akshayk.1002@iitg.ac.in, PhD Scholar, SESE Department, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 07:27:58

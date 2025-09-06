@@ -1,0 +1,18 @@
+Application ID: RIC01794699
+Title: Synthesis of Nature-Inspired BiVO4 for Photocatalytic Degradation of Antibiotics
+Abstract: In the present study, a green synthesis route was developed for the preparation of BiVO4 nanostructures using the aqueous extract of Phyllanthus Emblica leaves. The extract contains phytochemicals such as gallic acid, ascorbic acid, and smaller amounts of flavonoids, alkaloids, tannins, and saponins, which act as reducing and stabilizing agents during the formation of BiVO4 nanostructures. The morphological characteristics of the as-synthesized nanoparticles were examined using Field Emission Scanning Electron Microscopy (FESEM) and Field Emission Transmission Electron Microscopy (FETEM). Furthermore, the photocatalytic activity of BiVO4 nanostructures was evaluated for the degradation of antibiotic traces present in wastewater.
+Keywords: Bio-inspired synthesis; Water pollution; Pharmaceutical waste; Sustainable environment; Photocatalytic degradation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Prof. Animes Kumar Golder, animes@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Prof. Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Prof. Animes Kumar Golder, animes@iitg.ac.in, Professor, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 06:50:10

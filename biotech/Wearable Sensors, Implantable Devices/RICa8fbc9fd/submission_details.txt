@@ -1,0 +1,19 @@
+Application ID: RICa8fbc9fd
+Title: Paper-Based Electrochemical Aptasensor Functionalized with Zinc Oxide Nanorods for Rapid and Sensitive Detection of Newcastle Disease Virus
+Abstract: Newcastle disease virus (NDV) causes severe economic losses in poultry, with current diagnostic tools like PCR and ELISA being costly, prone to false positives, and less user-friendly. To overcome these challenges, we developed an aptamer-based paper analytical device (ePAD) for NDV detection. A specific aptamer targeting the NDV HN protein was identified after 10 SELEX rounds and validated for binding affinity and stability. Incorporation of ZnO nanorods enhanced the device’s conductivity and sensitivity. This low-cost, rapid, and user-friendly ePAD offers a promising alternative for on-site NDV detection, addressing limitations of conventional diagnostic methods effectively.
+
+Keywords: Newcastle disease virus, Aptasensor, Zinc oxide nanorods, ePAD
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dr. Sachin kumar, sachinku@iitg.ac.in, Professor, Department of Bioscience & Bioengineering - IIT Guwahati
+
+Corresponding Author: Dr. Sachin kumar (sachinku@iitg.ac.in)
+
+--- Presenter ---
+Dr. Sachin kumar, sachinku@iitg.ac.in, Professor, Department of Bioscience & Bioengineering - IIT Guwahati
+
+Mode of Presentation: model
+Submitted At: 2025-08-20 07:12:43

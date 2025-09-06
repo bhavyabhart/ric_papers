@@ -1,0 +1,19 @@
+Application ID: RICe6437a01
+Title: Testing by Kamal
+Abstract: This is only for testing purpose, please ignore this submission.
+Keywords: RIC-2025
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: 123
+
+--- Authors ---
+Author 1: RIC-Test, ric@gmail.com, Research Conclave, IITG
+
+Corresponding Author: RIC-Test (ric@gmail.com)
+
+--- Presenter ---
+RIC-Test, ric@gmail.com, Research Conclave, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-08-09T15:42:52.622558

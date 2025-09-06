@@ -1,0 +1,29 @@
+Application ID: RIC82cdb87c
+Title: Techno-Economic Analysis of a Hybrid PV/T–PTC Heat Pump System with Thermal Energy Storage for meeting Hospital Hot Water Demand
+Abstract: Solar photovoltaic (PV) systems are economically viable and environmentally benign; however, their electrical efficiency is around 14.5% which significantly decreases with increasing module temperature, necessitating effective cooling mechanisms. PV/T is one such technologies which mitigates this issue. Concentrating solar thermal technologies, such as cylindrical parabolic trough collectors (CPTCs), are capable of delivering operating temperatures up to 400 °C and are therefore suitable for integration into advanced energy conversion systems . A critical challenge in solar thermal utilization lies in the temporal mismatch between thermal energy generation and demand, cost disparities between peak and off-peak hours and geographical separation of source and consumption points.
+
+In this paper, the conventional evaporator is replaced with a parabolic trough collector, while a reciprocating compressor elevates the working fluid temperature, enabling efficient heat delivery for space heating and process applications. The system is designed to supply super-heated steam at 110-130 °C for sterilization and hot water at 45–70 °C for low- to medium-temperature hospital applications.Three space filling curves of the PV/T are designed independently and different important values are computed and compared . Finally, the system’s techno-economic feasibility is evaluated through a payback period analysis.
+Keywords: PV, PV/T, CPTC, TES, heat pump, hot water, hospital, payback period
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Subham Nath Laskar, subham.laskar.@iitg.ac.in, PhD scholar, IIT Guwahati , Dept of Mechanical engineering
+Author 2: Akash Dilip Kamble, a.kamble@iitg.ac.in, PhD scholar, IIT Guwahati, School of Energy Science and Engineering
+Author 3: Dr.Pushpendra Singh, pushpendra1992@rnd.iitg.ac.in, Post Doctoral Fellow, IIT Guwahati,School of Energy Science and Engineering
+Author 4: Urbashi Bordoloi, urbashi@iitg.ac.in, PMRF scholar, IIT Guwahati, School of Agro and Rural technology
+Author 5: Dr. Pankaj Kalita, pankajk@iitg.ac.in, Associate professor, IIT Guwahati, School of Energy Science and Engineering
+
+Corresponding Author: Dr. Pankaj Kalita (pankajk@iitg.ac.in)
+
+--- Presenter ---
+Subham Nath Laskar, subham.laskar.@iitg.ac.in, PhD scholar, IIT Guwahati , Dept of Mechanical engineering
+
+Mode of Presentation: oral
+Submitted At: 2025-08-31 05:56:52

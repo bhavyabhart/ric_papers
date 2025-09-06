@@ -1,0 +1,24 @@
+Application ID: RICbe71f89b
+Title: Predictive Modeling of Bus Stop Safety Perception: A Machine Learning Approach to Bus Stop Infrastructure Assessment
+Abstract: Public transportation safety extends beyond crash statistics to include how safe passengers feel at transit stops. This study applies machine learning to predict bus stop safety perceptions using survey data from 286 respondents across 35 locations in Guwahati, India. Eighteen Likert-scale items captured infrastructure quality (sidewalks, crossings, lighting), perceived safety while waiting and crossing, behavioral adaptations, and demographics. After data preprocessing, a composite safety score was created and classified into “High” and “Low” safety perception. Four models - Random Forest, Logistic Regression, Gradient Boosting, and Support Vector Machine - were evaluated with 5-fold cross-validation and an 80:20 train-test split. Logistic Regression achieved the highest accuracy (96.0% CV, 98.3% test), indicating largely linear feature relationships. Avoidance behavior, waiting and crossing safety perceptions, and signage visibility emerged as the strongest predictors. Cluster analysis revealed four demographic groups with distinct safety concerns, while spatial analysis showed location-specific variations, ranging from full safety perception at ABC to none at Chandmari and Ulubari-Apsara. Infrastructure assessments highlighted deficiencies in accessibility (3.21/5), sidewalks (2.95/5), and crossings (2.77/5). The study introduces an understandable, perception-based safety assessment framework and recommends targeted improvements in signage, lighting, and pedestrian crossings.
+Keywords: Bus stop safety perception, machine learning, urban transportation, infrastructure assessment, predictive modeling.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rajesh Kumar Chaudhary, r.chaudhary@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 2: Dr R. B. Sharmila, rb.sharmila@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Rajesh Kumar Chaudhary (r.chaudhary@iitg.ac.in)
+
+--- Presenter ---
+Rajesh Kumar Chaudhary, r.chaudhary@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:27:35

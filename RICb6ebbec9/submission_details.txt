@@ -1,0 +1,25 @@
+Application ID: RICb6ebbec9
+Title: Glycaemic index prediction through in vitro digestibility assessment
+Abstract: An important nutritional metric that shows how the blood glucose reacts to carbohydrate-rich diets after meals is the glycaemic index (GI).  Even if they are precise, traditional in vivo techniques for GI assessment are time-consuming, expensive, and subject to individual physiological variability.  In this regard, in vitro starch digestibility models have become dependable and repeatable substitutes for GI value prediction.  By simulating gastrointestinal circumstances through enzymatic starch hydrolysis, these models allow for the determination of glucose release over time.  Parameters like Rapidly digestible starch (RDS), Slowly digestible starch (SDS), and Resistant starch (RS) are frequently used to express the degree and rate of starch hydrolysis.  A reliable metric for measuring GI is the hydrolysis index (HI), which is calculated by comparing the area under the test sample's hydrolysis curve with that of a reference food (generally white bread or glucose). Numerous investigations have shown the method's suitability for use in nutritional research and food product development by showcasing robust correlations between in-vitro derived GI predictions and in vivo measurements.  Additionally, controlled evaluation of processing effects on starch digestibility and glycaemic response, including gelatinization, retrogradation, particle size modification, and dietary fibre incorporation, is made possible by in vitro methods.  Adopting standardized procedures suggested by international organizations has increased the precision of these models and improved laboratory reproducibility. When creating low-GI functional foods to treat metabolic diseases like diabetes and obesity, this prediction method has important ramifications.  Despite ongoing limitations brought on by the lack of physiological modulators, including gut hormones, variability in gastric emptying, and interactions across microbiota, in vitro digestibility experiments continue to be a scientifically proven stand-in for initial GI assessment.  Thus, combining enzymatic digestibility with computer modelling provides a quick, moral, and economical way to estimate GI and enhance the nutritional profile of meals high in carbohydrates.
+Keywords: Glycaemic index, in-vitro digestibility, digestible starch, resistant starch, retrogradation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Surachita Das, d.surachita@iitg.ac.in, PhD scholar, IIT Guwahati
+Author 2: Dr. Siddhartha Singha, siddharthafp@iitg.ac.in, Asst. Professor , IIT Guwahati
+Author 3: Dr. Sandip Kumar Sinha, sinha_sandip@mail.vidyasagar.ac.in, Asso. Professor, Vidyasagar University, Midnapore
+
+Corresponding Author: Dr. Siddhartha Singha (siddharthafp@iitg.ac.in)
+
+--- Presenter ---
+Surachita Das, d.surachita@iitg.ac.in, PhD scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:40:59

@@ -1,0 +1,23 @@
+Application ID: RIC60efea28
+Title: Growing Hope: Harnessing Nicotiana benthamiana for the sustainable production of Human TIMP-3 protein in Osteoarthritis Therapy 
+Abstract: Osteoarthritis represents one of the most prevalent degenerative joint disorders, characterized by progressive cartilage breakdown, chronic inflammation, and reduced mobility. Conventional therapeutic strategies largely manage symptoms without reversing or halting the underlying molecular pathology. A promising approach lies in the targeted regulation of extracellular matrix degradation, where Tissue Inhibitor of Metalloproteinases-3 (TIMP-3) plays a central role by inhibiting matrix metalloproteinases (MMPs) and aggrecanases that accelerate cartilage erosion. In this study, we designed a plant-based bio-factory model to achieve sustainable production of human TIMP-3 using transgenic meristematic plant cells. To enhance protein stability and counteract post-transcriptional silencing, the viral suppressor P19.
+Keywords: Osteoarthritis, TIMP 3, P19 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ayushi Pramanik , pramanikayushi48@gmail.com, Student , J.N.M.S school 
+
+Corresponding Author: Ayushi Pramanik  (pramanikayushi48@gmail.com)
+
+--- Presenter ---
+Ayushi Pramanik , pramanikayushi48@gmail.com, Student , J.N.M.S school 
+
+Mode of Presentation: poster
+Submitted At: 2025-08-16T06:03:44.036657

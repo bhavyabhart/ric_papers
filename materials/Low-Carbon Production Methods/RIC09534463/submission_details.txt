@@ -1,0 +1,18 @@
+Application ID: RIC09534463
+Title: Thermochemical Conversion of Macroalgae: Unlocking Pathways for Sustainable Energy and Material Applications
+Abstract: The increasing global demand for renewable energy and sustainable materials has accelerated the exploration of alternative biomass resources beyond terrestrial crops. Macroalgae, or seaweeds, represent a promising feedstock due to their rapid growth rates, high photosynthetic efficiency, and abundant availability in marine environments without competing for arable land or freshwater. Rich in carbohydrates, proteins, and minerals, macroalgae are particularly suitable for thermochemical conversion routes such as pyrolysis, hydrothermal liquefaction, and gasification. These processes enable the transformation of macroalgal biomass into energy-rich fuels and functional carbon materials with wide-ranging applications in soil improvement, carbon sequestration, environmental remediation, and advanced material development. This review synthesizes recent progress in thermochemical processing of macroalgae, emphasizing the influence of biomass composition, process parameters, and catalytic modifications on product yield and quality. Comparative insights with terrestrial biomass highlight the distinct advantages and challenges of marine feedstocks, particularly regarding high ash content and nitrogen-rich components. Furthermore, the review discusses techno-economic considerations, integration into biorefinery concepts, and future research opportunities to enhance process efficiency, product stability, and large-scale feasibility. By unlocking the full potential of macroalgae through thermochemical routes, sustainable pathways can be developed to address both energy security and material innovation in the transition toward a circular bioeconomy.
+Keywords: Circular bioeconomy, Macroalgae, Renewable energy, Thermochemical conversion, Sustainable materials
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Suchetna Kushwah , k.suchetna@iitg.ac.in, PhD Scholar, IITG
+
+Corresponding Author: Suchetna Kushwah  (k.suchetna@iitg.ac.in)
+
+--- Presenter ---
+Suchetna Kushwah , k.suchetna@iitg.ac.in, PhD Scholar, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 10:34:09

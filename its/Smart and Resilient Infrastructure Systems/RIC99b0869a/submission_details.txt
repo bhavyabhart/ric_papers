@@ -1,0 +1,25 @@
+Application ID: RIC99b0869a
+Title: Plate Damage Detection Based on Soft-Coupled PZT Sensors and Probabilistic Imaging
+Abstract: Piezoelectric wafer active sensors (PZTs) are widely used for generating and sensing Lamb waves in structural health monitoring (SHM) of plate-like structures. Traditionally, PZTs are hard bonded to the structure, which ensures strong coupling but introduces limitations such as permanent installation, non-reusability, and signal variability due to uneven bonding layer thickness. Soft bonding of PZTs provides a reusable and flexible alternative; however, it introduces significant coupling variations that affect the reliability of Lamb wave measurements. This work proposes a novel methodology that applies multiple signal processing techniques to overcome bonding layer variations in soft-mounted PZT networks. The approach is designed to make the acquired signals less sensitive to coupling inconsistencies, thereby enabling reliable baseline comparison, defect detection, and subsequent localization through the RAPID (Reconstruction Algorithm for Probabilistic Inspection of Damage) algorithm.
+Experiments are being conducted on flat aluminum plates to evaluate the effectiveness of the proposed methodology, and the results will be compared with state-of-the-art techniques.
+Keywords: Lamb waves, Peizoelectric sensors, Structural Health Monitoring, RAPID
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Khushboo Kanwar Rathore, 2025RCE1021@iitjammu.ac.in, Research Scholar , Indian Institute of Technology Jammu
+Author 2: Surendra Beniwal , surendra.beniwal@iitjammu.ac.in, Assistant Professor , Indian Institute of Technology Jammu
+
+Corresponding Author: Khushboo Kanwar Rathore (2025RCE1021@iitjammu.ac.in)
+
+--- Presenter ---
+Khushboo Kanwar Rathore, 2025RCE1021@iitjammu.ac.in, Research Scholar , Indian Institute of Technology Jammu
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:20:13

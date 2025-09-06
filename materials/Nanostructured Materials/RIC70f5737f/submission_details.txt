@@ -1,0 +1,27 @@
+Application ID: RIC70f5737f
+Title: Nanostructured and Metal-Doped Carbon Nanotubes for Dioxin and Furan Sensing: A DFT Study
+Abstract: Carbon nanotubes (CNTs) are promising nanoscale sensing materials owing to their high surface reactivity and π-electron cloud, enabling interactions with aromatic pollutants. In this study, pristine CNTs, silicon carbide nanotubes (SiCNTs), and boron nitride nanotubes (BNNTs) are examined for sensing dioxins and furans, highly toxic and carcinogenic compounds. Three congeners—2,3,7,8-tetrachlorodibenzo-p-dioxin, 1,2,3,7,8-pentachlorodibenzo-p-dioxin, and 2,3,4,7,8-pentachlorodibenzofuran—are evaluated using density functional theory. Results show that π–π interactions between nanotube lattices and benzene rings in dioxins govern adsorption strength, highlighting CNT-based materials as potential sensors for halogenated aromatics.
+Keywords: Carbon Nanotubes, Sensors, Dioxins, DFT, Nano-Materials, Toxicity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+Author 2: Hassan Mahmood Akhtar, rgb.amu@gmail.com, Research Scholar, Department of Interdisciplinary Biotechnology Unit, Aligarh Muslim University, Aligarh, 202002 – India
+Author 3: Sk. Musharaf Ali, musharaf@barc.gov.in, Professor, Chemical Engineering Division, Bhabha Atomic Research Centre Mumbai - 400085, INDIA
+Author 4: Gopal Pugazhenthi, pugal@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+Author 5: Tamal Banerjee, tamalb@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+
+Corresponding Author: Tamal Banerjee (tamalb@iitg.ac.in)
+
+--- Presenter ---
+Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:18:58

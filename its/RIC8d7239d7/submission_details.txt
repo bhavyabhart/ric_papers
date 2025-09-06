@@ -1,0 +1,26 @@
+Application ID: RIC8d7239d7
+Title: Human-Centric Computing and Language Technologies: Bridging the Gap Between Humans and Machines
+Abstract: The focus of Human-Centric Computing (HCC), is to understand how people think, act, and experience life and then, go ahead to design and build computing systems around that. It seeks to build devices that humans don’t have to adapt to, but rather, technology will adapt to them. This is where all the technologies of the human language come in: NLP, speech recognition, translation systems, dialogue systems, etc. They focus on assisting and making the interaction between people and computers more seamless and less complex. With the advancement in AI and machine learning, such technologies have greatly improved, making the computing experience more contextually relevant and personalized.
+The importance of language technology revolves around machine learning model developments, especially the frameworks of BERT (Bidirectional Encoder Representations from Transformers) and GPT (Generative Pre-trained Transformers). They have changed the paradigm of machine understanding, generation, and response to human language through advanced contextual understanding of the underlining text. Models aiding these processes have given rise to virtual assistants, automated customer support, sentiment detection, language learning and translation, and personalized learning systems. These tools exemplify the technology’s ability to improve the ease of access to information for people with disabilities and those who communicate speechlessly or in different languages.
+
+Keywords: Human-Centric Computing (HCC),Natural Language Processing (NLP),Artificial Intelligence (AI),BERT & GPT, Personalization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Addicharla Deekshita , deekshitaaddicharla@gmail.com, Computer science and engineering , Vellore Institution of Technology, Chennai 
+Author 2: Redeem manyatha reddy, manyathareddy@gmail.com, Computer science and engineering , Vellore Institution of Technology,Chennai 
+
+Corresponding Author: Addicharla Deekshita  (deekshitaaddicharla@gmail.com)
+
+--- Presenter ---
+Addicharla Deekshita , deekshitaaddicharla@gmail.com, Computer science and engineering , Vellore Institution of Technology, Chennai 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:05:45

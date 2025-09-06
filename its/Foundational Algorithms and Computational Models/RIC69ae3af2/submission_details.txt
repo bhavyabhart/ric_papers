@@ -1,0 +1,18 @@
+Application ID: RIC69ae3af2
+Title: NUMERICAL INVESTIGATION OF ROTATING  MAGNETOCONVECTION WITH  HETEROGENEOUS THERMAL BOUNDARY  AND STABLE STRATIFIED LAYER .
+Abstract: In the present investigation, the back reaction of magnetic fields on the onset of convective instability within the Earth’s inner core tangent cylinder is studied. We adopt a plane layer convection model with laterally varying thermal structures top layer and a thermal stably stratification near it. Simulations with different magnetic field orientations, strengths, and rotation rates reveal that lateral heterogeneity induces localized convective clusters, enhanced where heat flux exceeds the mean. Stable stratification suppresses convection and steepens local gradients. Rapid rotation favors small columnar rolls, whereas strong horizontal magnetic fields promote large-scale rolls and further delay instability.
+Keywords: Earth's core, Core convection, Geomagnetism.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sk Abu Samad, 23mc0090@iitism.ac.in, Student, Applied Geophysics, M.Sc.Tech, IIT(ISM)DHANBAD
+
+Corresponding Author: Sk Abu Samad (23mc0090@iitism.ac.in)
+
+--- Presenter ---
+Sk Abu Samad, 23mc0090@iitism.ac.in, Student, Applied Geophysics, M.Sc.Tech, IIT(ISM)DHANBAD
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 16:01:05

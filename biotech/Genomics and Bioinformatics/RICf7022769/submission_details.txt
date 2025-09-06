@@ -1,0 +1,24 @@
+Application ID: RICf7022769
+Title: The Gut-Brain-Heart Axis in Rheumatoid Arthritis: Exploring Triggers and Pathways
+Abstract: Rheumatoid arthritis (RA) is a long-term autoimmune condition marked by varying inflammation, joint pain, stiffness, and progressive bone damage. Past studies mainly centered on immune system issues and joint problems. New data suggests that RA's start and development may be linked to interactions between the gut, brain, and heart, known as the gut-brain-heart axis. This study seeks to see how problems in this axis add to RA development and symptom changes. We think that RA is started and changed not just by standard immune processes but also by problems in gut bacteria, brain-immune signaling, and heart function. Using brain, gut, and heart health data, we want to find connections that support these interactions before and after RA appears. Changes in gut bacteria and intestinal leaking may affect brain inflammation and immune responses through the gut-brain axis. Heart problems may worsen inflammation through heart-brain signaling. This study will use data analysis, machine learning, and systems biology to spot signs and pathways linking these axes to RA activity and intensity. Our aim is to see if handling mental, gut, and heart health together can lower RA symptoms, change the disease's path, and possibly cause improvement or remission. By studying RA beyond joints and immune cells to include brain-heart-metabolic systems, this method plans to create new prevention and treatment options. If successful, managing mental, gut, and heart health could be key in personalized RA care. This study is a step toward understanding RA’s causes and offers hope for better disease handling.
+Keywords: Rheumatoid arthritis, gut-brain axis, heart-brain axis, gut-brain-heart axis, systemic inflammation, autoimmune disease, gut microbiome, neuroimmune signaling, cardiovascular health, disease modulation, biomarkers, personalized medicine, multi-system interactions, chronic pain, vagus nerve
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: SHIVANGANI KUMARI, shivangani_2521cb08@iitp.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY PATNA
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-06 04:02:01

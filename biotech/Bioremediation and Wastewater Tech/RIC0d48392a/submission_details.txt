@@ -1,0 +1,24 @@
+Application ID: RIC0d48392a
+Title: Hydrogel-Based Strategies for Microplastic Remediation
+Abstract:  Pastics pollution is rising alarmingly owing to their non-biodegradable nature posing as a global environmental concern. Under environmental stressors such as ultraviolet radiation, mechanical abrasion, and microbial activity, plastics undergo progressive fragmentation into mesoplastics (5–20 mm), microplastics (0.1–5 mm), and nanoplastic (<0.1 mm). Ample of strategies have demonstrated potential in mitigating plastic pollution. Despite their promise, these approaches face limitations of selective polymer affinity, slow microbial or enzymatic degradation, reduced efficiency for nanoscale plastics (<1 μm), high energy demand, and size-exclusion constraints. Hydrogel-based systems have emerged as a promising alternative, offering a three-dimensional network
+Keywords: Microplastics; Hydrogels; Adsorption; Bioremediation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Nisha Bhadana, nishab.bt.25@nitj.ac.in, PHD SCHOLAR, NIT JALANDHAR
+Author 2: Chandi Charan Patra, patracc@nitj.ac.in, Assistant Professor, NIT JALANDHAR
+
+Corresponding Author: Nisha Bhadana (nishab.bt.25@nitj.ac.in)
+
+--- Presenter ---
+Nisha Bhadana, nishab.bt.25@nitj.ac.in, PHD SCHOLAR, NIT JALANDHAR
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 11:57:13

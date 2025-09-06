@@ -1,0 +1,19 @@
+Application ID: RICbb393da8
+Title: Treatment of dairy wastewater using Monoraphidium sp. KMC4 and subsequent thermochemical conversion of the biomass to biofuels
+Abstract: The increasing demand for renewable energy and the need for sustainable waste management strategies have stimulated significant interest in the use of microalgae for a dual-purpose approach. The integra-tion of wastewater treatment with microalgal cultures presents an attractive path for concurrently ad-dressing wastewater management and energy generation. Microalgae absorb nutrients from wastewater, capture CO2 and reducing carbon footprints. The work investigates the treatment of dairy wastewater using Monoraphidium sp. KMC4 and the subsequent utilization of the generated biomass in diverse thermochemical processes like hydrothermal liquefaction (HTL) and pyrolysis to produce bio-oil and other renewable fuel intermediates.
+Keywords: microalgae, liquefaction, biofuel, energy, thermochemical
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: POOJA SINGH, pooja.s@iitg.ac.in, Research Scholar, Department of Chemical Engineering, IIT Guwahati
+Author 2: Kaustubha Mohanty, kmohanty@iitg.ac.in, Professor, Department of Chemical Engineering, IIT Guwahati
+
+Corresponding Author: Kaustubha Mohanty (kmohanty@iitg.ac.in)
+
+--- Presenter ---
+POOJA SINGH, pooja.s@iitg.ac.in, Research Scholar, Department of Chemical Engineering, IIT Guwahati
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 08:39:01

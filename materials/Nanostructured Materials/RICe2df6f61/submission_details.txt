@@ -1,0 +1,19 @@
+Application ID: RICe2df6f61
+Title: Bioinspired Vertically Aligned 2D ZnO Surface Nanostructures Functionalized with Carbon Quantum Dots for Electrocatalytic Monitoring of Norfloxacin
+Abstract: This study reports bioinspired synthesis of 2D vertically aligned ZnO nanostructures onto fluorine-doped tin oxide glass using Sechium edule fruit extract and its functionalization with carbon quantum dots (CQDs-ZnOVANs(bio)/FTO) fabricated using carbon-rich remnant peel. The functionalized platform was tested for electrocatalytic monitoring of norfloxacin (NFX) in environmental matrices. ZnOVANs(bio)/FTO modified with CQDs at immersion time of 1.5 min (CQDs1.5-ZnOVANs(bio)/FTO) oriented vertically with an average length of 965.3 nm and a thickness of 46.3 nm with high crystallinity. CQDs1.5-ZnOVANs(bio)/FTO exhibited a detection limit of 0.0066 µM and sensitivity of 0.1903 μA.μM-1 cm-2 within a linear concentration range of 0.25-40 µM. 
+Keywords: Bioinspired synthesis; 2D ZnO nanostructures; Carbon quantum dots; Electrocatalytic norfloxacin monitoring; Square wave voltammetry
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Chandra Bhan, bchandra@iitg.ac.in, PhD Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Animes Kumar Golder, animes@iitg.ac.in, Professor, Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Chandra Bhan, bchandra@iitg.ac.in, PhD Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 13:19:04

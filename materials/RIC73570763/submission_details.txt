@@ -1,0 +1,24 @@
+Application ID: RIC73570763
+Title: Bio-Based Polyurethanes Reinforced with Natural Fillers: Synthesis Methods, Theoretical Approaches, Characterization, and Emerging Applications
+Abstract: The growing demand for sustainable materials has accelerated research on bio-based polyurethanes (Bio-PUs), particularly those synthesized from vegetable oils like castor oil (CO), linseed oil (LO) etc., and reinforced with naturally derived fillers. These materials offer promising eco-friendly alternatives to conventional petrochemical-based systems while maintaining desirable mechanical, thermal, and functional properties. This review highlights recent advances in the design and development of Bio-PUs reinforced with renewable fillers such as lignin, starch and cellulose nanofibers (CNF) etc. Special emphasis is given to the integration of theoretical approaches, including molecular dynamics simulations, density functional theory (DFT) calculations, and predictive structure–property models, which provide valuable insights into polymer–filler interactions, phase morphology, and property optimization. To assess the performance and structure of reinforced Bio-PUs, a wide range of characterization techniques can be employed. Fourier Transform Infrared Spectroscopy (FTIR) enables identification of functional groups and monitoring of urethane linkages, while Thermogravimetric Analysis (TGA) and Differential Scanning Calorimetry (DSC) provide thermal stability and transition behavior insights. X-ray Diffraction (XRD) and X-ray Photoelectron Spectroscopy (XPS) facilitate structural and surface chemistry analysis, particularly in detecting filler dispersion and interfacial bonding. Furthermore, Gel Permeation Chromatography (GPC) provides critical information on molecular weight distribution. The combined application of these techniques ensures a comprehensive evaluation of chemical, thermal, and physicochemical characteristics. Finally, the article discusses emerging applications of reinforced Bio-PUs in coatings, adhesives, biomedical devices, packaging, and flexible foams, underlining their potential to replace conventional counterparts in various industrial sectors. 
+Keywords: Bio-based polyurethane (PUs),  Vegetable oils , Natural fillers, Sustainable materials
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mangal, m.mangal@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Tamal Banerjee, tamalb@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Tamal Banerjee (tamalb@iitg.ac.in)
+
+--- Presenter ---
+Mangal, m.mangal@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 06:43:21

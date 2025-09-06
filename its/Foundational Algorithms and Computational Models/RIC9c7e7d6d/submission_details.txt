@@ -1,0 +1,19 @@
+Application ID: RIC9c7e7d6d
+Title: Boundary Layer Adaptive Physics Informed Neural Network Algorithms for Strongly Couples Systems
+Abstract: I shall start this talk with the basic knowledge of neural networks and how can it be used to solve a general differential equation. The approximate solutions are updated by loss functions based on the physics informed neural networks. In addition, in order to show the effectiveness of the present neural network based adaptive algorithm, a strongly coupled system of MHD flow would be considered where the numerical approaches do not perform well, but neural network algorithms perform well.
+Keywords: Numerical algorithms, Neural Networks, Differential Models
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1007/s11831-025-10343-3
+
+--- Authors ---
+Author 1: Pratibha Das, pratibhamoy@iitp.ac.in, Assistant Professor, Indian Institute of Technology Patna
+
+Corresponding Author: Pratibha Das (pratibhamoy@iitp.ac.in)
+
+--- Presenter ---
+Pratibha Das, pratibhamoy@iitp.ac.in, Assistant Professor, Indian Institute of Technology Patna
+
+Mode of Presentation: oral
+Submitted At: 2025-08-23 09:09:55

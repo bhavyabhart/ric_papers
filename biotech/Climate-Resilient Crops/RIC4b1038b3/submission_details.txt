@@ -1,0 +1,24 @@
+Application ID: RIC4b1038b3
+Title: Study of Secondary Metabolite Production and Bio functional Traits of Fungal Endophytes Isolated from Rice Genotypes for Sustainable Crop Enhancement 
+Abstract: Fungal endophytes play an important role in sustainable crop production by promoting plant growth and acting as biofertilizers and biocontrol agents. This study investigates four fungal endophytes previously isolated from different rice genotypes, focusing on secondary metabolite production and bioactivities using standard assays. In addition, extracellular enzyme characterization was done to assess the functional traits of the isolates to promote plant growth and biocontrol capabilities. Preliminary data shows variability in metabolite production among the isolates, suggesting they are sources of bioactive compounds. These findings form the basis for further characterization and subsequent applications of endophytes to sustainable crop production.
+Keywords: fungal endophytes, sustainable crop production, secondary metabolites, Bioactivities
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ranjan Tamuli, ranjantamuli@iitg.ac.in, Professor, IIT-G
+Author 2: Mohana Priya M K, k.mohana@iitg.ac.in, Student, IIT-G
+
+Corresponding Author: Ranjan Tamuli (ranjantamuli@iitg.ac.in)
+
+--- Presenter ---
+Mohana Priya M K, k.mohana@iitg.ac.in, Student, IIT-G
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 15:15:13

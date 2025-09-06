@@ -1,0 +1,19 @@
+Application ID: RIC7bec00d0
+Title: Harnessing FA-Based Perovskite Memristors for Next-Generation Resistive Memory and Neuromorphic Applications
+Abstract: Perovskite memristors offer exciting opportunities for next-generation memory and neuromorphic computing, enabled by ultralow switching voltage, simple solution processability, and scalable architecture. Here, we present an ITO/Cs0.1FA0.9PbI₃/Ag memristor that achieves low-voltage operation with a clear distinction between high and low resistance states. Detailed experiments confirm that resistive switching arises from filamentary conduction, while pulsed measurements reveal the stochastic nature of filament formation and rupture. This intrinsic randomness can be exploited for true random number generation, further broadening the device’s functionality. Together, these features highlight the potential of CsFAPbI₃-based memristors as efficient platforms for brain-inspired computing and future intelligent electronics.
+Keywords: memristor, resistive swtching, filamentary swtching,neuromorphic computing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Mizanur Alam, mizanur@iitg.ac.in, PhD scholar , Indian Institute of Technology Guwahati
+Author 2: Prof. Pararmeswar K. Iyer, pki@iitg.ac.in, Professor , Indian Institute of Technology Guwahati
+
+Corresponding Author: Mizanur Alam (mizanur@iitg.ac.in)
+
+--- Presenter ---
+Mizanur Alam, mizanur@iitg.ac.in, PhD scholar , Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-03 11:06:29

@@ -1,0 +1,24 @@
+Application ID: RICe1f890ac
+Title: The Heart and Rheumatoid Arthritis (RA)
+Abstract: Rheumatoid arthritis (RA) is a long-term autoimmune illness that causes joint inflammation, damage, and body-wide problems. Heart disease is a major issue that comes with RA, making the illness worse and increasing the risk of death. This study aims to explain how heart health and RA disease are related by checking heart function and markers with tools like electrocardiograms (ECG), echocardiography, stress tests, cardiac magnetic resonance imaging (MRI), and real-time smartwatch ECG tracking. The goals are to spot heart changes tied to RA, describe heart markers in the illness's progress, and link heart health with RA symptoms like pain and stiffness. The results should include a clear link between RA and poor heart function, find inflammatory and heart markers related to RA, and give ideas on how to treat both issues at once. This study shows that heart checks are important in RA care. Managing heart and joint health together could improve patient results. Future studies should look at how heart treatments affect RA symptoms and how to create custom treatment plans. Knowing the heart-RA link will help improve how RA is treated, addressing body-wide inflammation and using preventive heart care as a key part of RA treatment.
+Keywords: Rheumatoid arthritis, cardiovascular disease, heart health, electrocardiogram, echocardiography, cardiac MRI, inflammation, biomarkers, disease activity, smartwatch ECG, systemic inflammation, autoimmune disease, holistic management, personalized therapy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: SHIVANGANI KUMARI, shivangani_2521cb08@iitp.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY PATNA
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-06 04:36:26

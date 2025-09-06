@@ -1,0 +1,25 @@
+Application ID: RIC641ec252
+Title: Waste paper utilization for bioethanol production: Alkali mediated  pretreatment process optimization
+Abstract: The aim of this work is to recycle waste paper, newspaper for producing bioethanol. The production process includes three main stages: the pretreatment, followed by the conversion of polysaccharides into simple monosaccharides and the fermentation of these monosaccharides into ethanol. In order to minimize total sugar loss during the pretreatment process, three significant parameters, NaOH concentration, time, and temperature for thermochemical pretreatment, were optimized by using the response surface methodology combined with central composite design. The untreated paper waste (Times of India, Newspaper) contained 89 ±1.5% (w/w) holocellulose, 67 (w/w) cellulose, 22% (w/w) hemicellulose and 9.4 (w/w) lignin with 1.28%
+Keywords: reducing sugar, thermochemical, Central composite design, Total reducing sugar 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Shruti Chaubey, shruti.chaubey@iitg.ac.in, Student, IITG
+Author 2: Aishwarya Aishwarya, aishwarya.en@iitg.ac.in, PhD scholar, IITG
+Author 3: Arun Goyal, arungoyl@iitg.ac.in, Professor, IITG
+
+Corresponding Author: Shruti Chaubey (shruti.chaubey@iitg.ac.in)
+
+--- Presenter ---
+Shruti Chaubey, shruti.chaubey@iitg.ac.in, Student, IITG
+
+Mode of Presentation: poster
+Submitted At: 2025-08-21 09:31:47

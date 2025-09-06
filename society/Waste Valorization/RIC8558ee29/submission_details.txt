@@ -1,0 +1,20 @@
+Application ID: RIC8558ee29
+Title: Sustainable bioconversion of potato into prebiotic  galactooligosaccharides using a thermophilic endo-β1,4-galactanase  from Acetivibrio thermocellus 
+Abstract: The growing demand for sustainable and health-promoting food ingredients underscores the need for innovative strategies to valorize food-processing waste. This study reports the enzymatic conversion of potato-derived pectic galactan -a major fruit-processing by-product into galacto-oligosaccharides (GaOS) using a recombinant thermophilic endo-β-1,4-galactanase (AtGH53) from Acetivibrio thermocellus. AtGH53 demonstrated exceptional catalytic properties, including high specific activity (1337.3 U/mg), broad substrate specificity, and operational stability, with optimum performance at 70°C and pH 7.5 and thermal half-life (t₁/₂) of 18h at 50°C, making it suitable for large-scale processing. Within 1 h of hydrolysis, AtGH53 produced a mixture of GaOS and minor galactose, confirming its endo-activity with limited exo-cleavage. The structural stability of GaOS of DP>3 under simulated gastrointestinal conditions was remarkable, retaining >90% integrity across pH 1-5, and resistance to α-amylase digestion exceeded 70%, outperforming inulin. Thermal resilience of GaOS was verified through Maillard browning assays, which showed <10% colour development at 80°C in the presence of glycine, whereas glucose-treated controls showed 35% browning. The antioxidant analysis revealed significant activity of 54% DPPH radical scavenging and 42% inhibition of ascorbate autooxidation at 2% (w/v) GaOS concentration. The prebiotic potential of GaOS was evaluated through growth-simulation of Bifidobacterium, Lactobacillus and Bacillus spp., demonstrating superior and sustained growth (OD₆₀₀ > 1.2 at 48 h) compared with inulin (0.9 - 1.1). A gradual pH decrease from 6.8 to 5.1 indicated controlled fermentation and short-chain fatty acid (SCFA) production, which is essential for colon-targeted gut health benefits. Overall, this work highlights GaOS as a thermally stable, antioxidant-rich and gut-friendly prebiotic ingredient derived from fruit-waste, aligning with future trends in functional foods and circular bioeconomy.
+Keywords: Food waste valorization, Galacto-oligosaccharides, Enzyme technology, Gut health, Functional bioingredients
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Shreya Biswas, shreya.biswas@iitg.ac.in, PhD scholar, BSBE, IIT Guwahati
+Author 2: Mitali Vaish, mitali11042003@gmail.com, B.Tech, Department of Food Science and Technology, Govind Ballabh Pant University of Agriculture and Technology, Uttarakhand
+Author 3: Prof Arun Goyal, arungoyl@iitg.ac.in, Professor, BSBE, IIT Guwahati
+
+Corresponding Author: Prof Arun Goyal (arungoyl@iitg.ac.in)
+
+--- Presenter ---
+Shreya Biswas, shreya.biswas@iitg.ac.in, PhD scholar, BSBE, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 05:48:35

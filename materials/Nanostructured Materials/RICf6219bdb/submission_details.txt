@@ -1,0 +1,25 @@
+Application ID: RICf6219bdb
+Title: Electrically Tunable Selective Light Absorber using Epsilon-Near-Zero InSb and High-k Dielectrics
+Abstract: This study numerically explores an electrically tunable selective light absorber based on a Fabry-Perot nanocavity incorporating n-doped Indium Antimonide (InSb) as an Epsilon-Near-Zero (ENZ) active layer. Electrical gating modulates carrier concentration, dynamically shifting the ENZ wavelength to control optical reflectance. A multiphysics approach couples electrostatic simulations with transfer matrix method (TMM) modeling. Comparative analysis of TiO₂, HfO₂, and ZrO₂ high-k dielectrics reveals optimized spectral tuning and enhanced absorption. Thickness variation extends resonance from visible to near-infrared. This device demonstrates potential for compact, CMOS-compatible, dynamically tunable photonic applications.
+Keywords: Epsilon-Near-Zero, Indium Antimonide, Tunable Absorber, Fabry-Perot Nanocavity, High-k Dielectrics, CMOS-Compatible
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Soham Chatterjee, c.soham@iitg.ac.in, B.Tech Student, Department of Physics, IIT Guwahati
+Author 2: Rajib Lochan Ghadei, rajib.ghadei@iitg.ac.in, PHD Scholar, Department of Physics, IIT Guwahati
+Author 3: Rishi Maiti, rmaiti@iitg.ac.in, Assistant Professor, Department of Physics, IIT Guwahati
+
+Corresponding Author: Soham Chatterjee (c.soham@iitg.ac.in)
+
+--- Presenter ---
+Soham Chatterjee, c.soham@iitg.ac.in, B.Tech Student, Department of Physics, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 23:25:09

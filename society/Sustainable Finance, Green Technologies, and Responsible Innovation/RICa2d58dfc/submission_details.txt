@@ -1,0 +1,19 @@
+Application ID: RICa2d58dfc
+Title: Influence of Processing Methods on the Quality of Tapioca-Based Chips: Air-Frying and Frying
+Abstract: This study investigates the effect of different processing methods, particularly frying and air-frying, on the development of healthier snack foods. The focus lies in examining the sensory, structural, and physical attributes of chips formulated from a blend of flours. Field emission scanning electron microscopy (FESEM) revealed that fried chips exhibited a dense microstructure with pore development, leading to higher hardness, brittleness, and stiffness. Air-fried chips, on the other hand, demonstrated reduced oil absorption and improved nutritional quality, including higher protein and fiber content. These findings were further confirmed through confocal microscopy, which showed lower oil entrapment in air-fried samples.
+Keywords: Healthy snack, lower oil absorption, crispy, air-fried chips
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Eketa Devi, d.eketa@iitg.ac.in, Research scholar, IIT GUWAHATI
+Author 2: Dr. Omkar S. Deshmukh, o.deshmukh@iitg.ac.in, Assistant Professor, IIT GUWAHATI
+
+Corresponding Author: Dr. Omkar S. Deshmukh (o.deshmukh@iitg.ac.in)
+
+--- Presenter ---
+Eketa Devi, d.eketa@iitg.ac.in, Research scholar, IIT GUWAHATI
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 14:31:04

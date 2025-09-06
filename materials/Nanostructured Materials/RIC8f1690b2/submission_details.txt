@@ -1,0 +1,24 @@
+Application ID: RIC8f1690b2
+Title: Graphene-Enhanced Concrete: A Sustainable Approach to High-Performance Construction Materials
+Abstract: Concrete is the most basic of all of the building materials in the modern world. It has become necessary to make concrete able to withstand harsh environment and temperature. This research focuses on the practical application of adding graphite and graphene to concrete during the mixing process to introduce graphene nanoparticles into the cement and increase its strength and reduce the cement usage. A control concrete mix was prepared as per standard guidelines, alongside mixes containing 0.02%, 0.04%, and 0.06% graphene by weight of cement. Graphene was uniformly dispersed in water before being added into the cement mixture. The cement was then used to create small scale structures and their tensile strength was measured periodically. At low graphene added (<0.1 wt.% of cement), graphene helps in increasing hydration, refining pore structure, mends the microcracks, and improves compressive strength by up to 40%. Additionally, graphene enhanced concrete shows improved resistance to chloride penetration, reduced water absorption, extended service life, lowered maintenance costs and reduced carbon footprint. This work presents a comprehensive review of material properties, reinforcing mechanisms, performance improvements, and sustainability benefits. The results of the tests conducted on the structures and using simulation tools, it was found that - a) The strength of the concrete increased by 10%, b) Flexural strength increased by 16.8%, c) Water penetration depth decreases by 80%, d) Chloride diffusion/migration coefficients decrease by 80% and 37%, respectively. The full length paper will display the in depth findings of all the experiments - Addition of small amount of graphene has graphite particles filling the micropores, leading to a denser and less permeable cement structure but adding it in large amounts or adding coarser particles has negative effects. Adding small amount of graphene to cement would make building sustainable structures in challenging environment easier.
+Keywords: Graphene Concrete, Graphite, Sustainable Construction, High-Performance Concrete, Water Resistance
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Garvit Dalakoti, garvitd123@gmail.com, Student, Vellore Institute of Technology
+Author 2: Amudapuram Rishi, amudapuramrishi@gmail.com, Student, Vellore Institute of Technology
+
+Corresponding Author: Amudapuram Rishi (amudapuramrishi@gmail.com)
+
+--- Presenter ---
+Amudapuram Rishi, amudapuramrishi@gmail.com, Student, Vellore Institute of Technology
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:58:31

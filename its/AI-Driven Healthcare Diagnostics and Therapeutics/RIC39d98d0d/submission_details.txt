@@ -1,0 +1,18 @@
+Application ID: RIC39d98d0d
+Title: Graphene Wrinkles and Noise: A Healing Joy
+Abstract: Early diagnosis of cancers and traumatic brain injuries demands rapid, reliable tools. Graphene field-effect transistor (FET) biosensors enable label-free, ultra-sensitive detection of exosomes and biomarkers directly in plasma without pre-processing. Advances in materials (graphene, MXene), nanostructures (wrinkled/crumpled graphene), and molecularly imprinted polymers (MIPs) overcome Debye screening, enhance selectivity, and exploit noise spectra as electronic signatures. Machine learning further extracts nonlinear features from noisy data, enabling sub-femtomolar detection. Hybrid FET platforms integrating dielectrophoresis achieve accurate tumor stratification. Together, these innovations establish graphene-FET biosensors as scalable, clinically viable point-of-care systems for oncology, neurology, and infectious disease monitoring.
+Keywords: FET biosensor, wrinkled graphene, Debye screening, scalable, clinically viable
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Piyali Mukherjee, 2021etp001.piyaliu@students.iiests.ac.in, Research Scholar, IIEST Shibpur
+
+Corresponding Author: Piyali Mukherjee (2021etp001.piyaliu@students.iiests.ac.in)
+
+--- Presenter ---
+Piyali Mukherjee, 2021etp001.piyaliu@students.iiests.ac.in, Research Scholar, IIEST Shibpur
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 08:33:39

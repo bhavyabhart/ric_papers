@@ -1,0 +1,29 @@
+Application ID: RICefc5e064
+Title: Antibacterial Potential of Biogenic Synthesized Silver Nanoparticles from Leaf Extracts of Four Ipomoea species against E. coli causing UTI
+Abstract: Ipomoea sp.  Mostly of weedious and invasive nature, possess ethnomedicinal properties. Present study aimed scientific validation of ethnomedicinal properties of Ipomoea sp. against Urinary Tract Infection (UTI) by synthesizing silver nanoparticles from aqueous leaf extract of four species of Ipomoea (I. aquatica Forks, I batata(L)Poir, I carnea Jacq and Ipalmata Forsk). Synthesized silver nanoparticles (IAgNPs) were characterized by The AgNPs synthesized from Ipomoea spp. were confirmed by UV-Vis (SPR peaks at 471, 500, 433, and 439 nm), FTIR (phenols, flavonoids, and other biomolecules), FESEM (spherical particles 12–75 nm), EDS (30–73% silver), and XRD (crystalline FCC structure, 10–16 nm). Quantitative analysis showed maximum phenol in I. palmata (79.23 mg/g) and highest flavonoids in I. carnea (32.39 mg/g), validating their role in reduction, stabilization, and antibacterial activity.
+Crude aqueous leaf extract of I. spp. showed moderate antibacterial efficacy against UTI-causing E. coli with maximum zones of inhibition up to 10.44 mm (I. palmata at 100 mg/ml), while other species exhibited weaker or no activity. Biosynthesized AgNPs displayed significantly higher efficacy, producing inhibition zones up to 14.88 mm (I. palmata at 100 µl/ml), confirming their superior antibacterial potential over crude extracts. Synthesized Nanoparticles showed 100 to 400 times more antibacterial activity compared to standard antibiotics Gentamicin, Ofloxacin, and Ceftriaxone.
+synthesized nanoparticles showed significant  zone of inhibition compared to crude extract surpassing the standard antibiotics. Thus, Biogenic synthesized silver nanoparticles acted synergistically with phytochemicals showing effective antibacterial activity for E. coli strains causing UTI. The study provides chemical free cheap synthesis method to produce silver nanoparticles and provides a better approach to produce nanoparticles which can be used for effective medicine for curing UTI.
+
+Keywords: Ipomoea sp, silver nanoparticles, Biogenic, Characterization, E. coli, Antibacterial efficacy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Shweta Kashyap, shwetakashyap041@gmail.com, Research Scholar , Ranchi University
+Author 2: Shilpi Kachhap, kachhapshilpi03@gmail.com, Research Scholar , Ranchi University
+Author 3: Vishal Kumar Singh, vsevishal67@gmail.com, Research Scholar, Ranchi University
+Author 4: Dr. Ladly Rani , ladlyrani@gmail.com, HOD University Department of Botany & Director M.Sc. Biotechnology Ranchi University, Ranchi , Ranchi University
+
+Corresponding Author: Dr. Ladly Rani  (ladlyrani@gmail.com)
+
+--- Presenter ---
+Shilpi Kachhap, kachhapshilpi03@gmail.com, Research Scholar , Ranchi University
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 12:51:00

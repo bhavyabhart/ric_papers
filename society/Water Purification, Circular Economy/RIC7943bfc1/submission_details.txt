@@ -1,0 +1,26 @@
+Application ID: RIC7943bfc1
+Title: Treatment of simulated textile wastewater in continuous electrocoagulation using bipolar electrode configuration
+Abstract: Water is abundant on Earth; however, nearly two-thirds of the global population experiences water scarcity for at least one month annually, mainly due to limited availability & accessibility of freshwater, and continuous contamination of surface and groundwater due to domestic, agricultural, and industrial activities. The textile industry is the second-largest consumer of freshwater after agriculture, generating 17–20% of global industrial wastewater. Approximately 10–50% of dye is lost due to poor fixation on fabric during dyeing, and the textile effluents contain high COD, BOD, salts, heavy metals, and synthetic dyes. Synthetic dyes are stable, resistant to degradation, and often carcinogenic, posing significant risks even at low concentrations. Hence, effective treatment of textile wastewater before discharge is essential. Various treatment processes, such as adsorption, advanced oxidation, biological treatment, coagulation–flocculation, electrochemical, ion exchange, and membrane filtration, have been explored. Among these, electrocoagulation (EC) has gained attention due to its versatility, high efficiency, low chemical consumption, and reduced sludge generation.
+In this study, simulated and real textile wastewater were treated using continuous-mode EC with four aluminum electrodes in bipolar configuration. The synthetic effluent was prepared by dissolving sodium chloride, sodium carbonate, sodium sulfate, sodium bicarbonate, formaldehyde, and dyes in distilled water. Response surface methodology with Box–Behnken design was employed to study the interactive effects of applied current (0.4–1.2 A), flow rate (5–15 mL/min), and treatment time (60–180 min). Experiments were conducted in a cylindrical acrylic reactor (12 cm diameter, 15 cm height, 1200 mL working volume). Process performance was assessed in terms of color and COD removal, electrical energy consumption (EEC), and operating cost (OC). The results highlight the optimization potential of continuous EC and demonstrate its viability as an efficient and sustainable approach for textile wastewater treatment.
+Keywords: textile wastewater; continuous electrocoagulation; bipolar connection; response surface methodology; box Behnken design
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Manish Meena, ch1221035@iitd.ac.in, Student (B.Tech), IIT Delhi
+Author 2: Vinod Kumar Jaiswar, vinod.kumar.jaiswar@chemical.iitd.ac.in, PhD, IIT Delhi
+Author 3: Anil K Saroha, aksaroha@chemical.iitd.ac.in, Professor, IIT Delhi
+
+Corresponding Author: Anil K Saroha (aksaroha@chemical.iitd.ac.in)
+
+--- Presenter ---
+Manish Meena, ch1221035@iitd.ac.in, Student (B.Tech), IIT Delhi
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:58:18

@@ -1,0 +1,19 @@
+Application ID: RIC373becf4
+Title: Faradaic-Active Wrinkled Graphene Oxide as a Scalable Electrode for Energy-Efficient Brackish Water CDI
+Abstract: Capacitive deionization (CDI) is a new technology for removing salts from water using specialized electrode materials. In this study, a scalable CDI electrode system was engineered through the one-pot synthesis of iron nanoparticle-modified graphene oxide integrated with activated carbon, aiming to enhance electrochemical performance and ion removal efficiency. The electrode effectively captured ions, with a capacity of 109.8 mg of salt per gram of material in a 1000 mg/L salt solution at 1.2 V, and remained stable through 100 cycles of ion capture and release. The electrochemical characterization demonstrated a specific capacitance of 241 Fg⁻¹, which enhances charge storage capabilities and promotes swift ion transport. The modified electrode showed a low charge transfer resistance of 1.85 Ω, indicating effective electron conductivity and improved electrosorption kinetics. Analysis using X-ray diffraction (XRD), scanning electron microscopy (SEM), and transmission electron microscopy (TEM) confirmed the even distribution of iron nanoparticles and the presence of redox reactions that help store ions effectively. This study presents an efficient and scalable method for CDI electrodes, highlighting low energy consumption, cost-effectiveness, and long-term electrochemical stability, positioning it as a promising solution for future desalination applications.
+Keywords: Capacitive Deionization; Wrinkled Graphene Oxide; nanoparticles ; Faradaic–Capacitive Mechanism; Brackish Water Desalination
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Satish Kumar, satish.k@iitg.ac.in, PhD, Department of Chemical Engineering, IIT Guwahati
+Author 2: Mihir Kumar Purkait, mkumarpurkait@iitg.ac.in, Professor, Department of Chemical Engineering, IIT Guwahati
+
+Corresponding Author: Satish Kumar (satish.k@iitg.ac.in)
+
+--- Presenter ---
+Satish Kumar, satish.k@iitg.ac.in, PhD, Department of Chemical Engineering, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-02 18:51:57

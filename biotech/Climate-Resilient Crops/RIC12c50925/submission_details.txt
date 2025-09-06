@@ -1,0 +1,26 @@
+Application ID: RIC12c50925
+Title: LC-MS based quantification of azadirachtin in the in vitro produced androgenic haploid and doubled haploid plants of Azadirachta indica A. Juss.
+Abstract: Azadirachta indica A. Juss. , commonly known as neem, is a versatile tree species native to the Indian subcontinent and belongs to plant family Meliaceae. It is widely recognized for its potent antimicrobial, antifungal, and insect-repellent properties. Various parts of neem plant, like leaves, bark, seeds, and roots are rich in bioactive terpenoids, with azadirachtin being the most prominent and commercially valuable compound. Azadirachtin is extensively used in pharmaceutical formulations and as a biodegradable biofertilizer in sustainable agriculture due to its eco-friendly pest control capabilities. However, conventional extraction from neem seeds is labour-intensive, costly, and limited by seasonal availability and low yield, posing challenges to large-scale production. Addressing this issue, the current work explores an innovative approach by utilizing in vitro produced elite haploid and doubled haploid neem plants, which exhibit approximately 10-fold higher azadirachtin content as 10.97 ± 0.46 mg/g dry weight and 11.43 ±  0.24 mg/g dry weight, respectively.  Compared to this, the field grown control parent diploid plants contain 2.32 ± 0.61 mg/g dry weight azadirachtin. These genetically superior haploids and doubled haploid plants offer a promising alternative for consistent and enhanced metabolite production. The study employed High-Performance Liquid Chromatography (HPLC) for precise identification and quantification of azadirachtin, followed by mass spectrometry for compound confirmation, ensuring analytical accuracy. This methodology not only streamlines the extraction process but also contributes to a sustainable and scalable solution for meeting the growing global demand for azadirachtin in agriculture and pharmaceutical industries. By integrating plant biotechnology with advanced analytical techniques, the research paves the way for eco-conscious and economically viable production strategies, reinforcing neem’s role as a cornerstone in natural product-based innovations.
+Keywords: Azadirachta indica A. Juss., azadirachtin, elite, high-performance liquid chromatography, mass spectrometry
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: RAKHI CHATURVEDI, rakhi_chaturvedi@iitg.ac.in, Professor, Department of Biosciences and Bioengineering, IIT Guwahati, Guwahati, Assam India
+Author 2: CHETNA SHARMA, s.chetna@iitg.ac.in, PhD student, Department of Biosciences and Bioengineering, IIT Guwahati, Guwahati, Assam India
+Author 3: SANGITA TAMANG , t.sangita@iitg.ac.in, PhD student, Department of Biosciences and Bioengineering, IIT Guwahati, Guwahati, Assam India
+Author 4: ABHISHEK DWIVEDI , abhishek.dwivedi@iitg.ac.in, B.Tech student, Department of Biosciences and Bioengineering, IIT Guwahati, Guwahati, Assam India
+
+Corresponding Author: RAKHI CHATURVEDI (rakhi_chaturvedi@iitg.ac.in)
+
+--- Presenter ---
+CHETNA SHARMA, s.chetna@iitg.ac.in, PhD student, Department of Biosciences and Bioengineering, IIT Guwahati, Guwahati, Assam India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 17:48:28

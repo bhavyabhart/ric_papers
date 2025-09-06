@@ -1,0 +1,34 @@
+Application ID: RICe2feead8
+Title: MineGuard: Regulatory Guidance Chatbot and Incident Reporting System for the Indian Mining Industry
+Abstract: The Indian mining industry, a key contributor to the national economy, is governed by complex and evolving regulatory frameworks. Ensuring compliance with these regulations while maintaining operational efficiency remains a significant challenge, particularly in remote and high-risk environments. To address this gap, MineGuard is proposed as an AI-powered system that integrates a regulatory guidance chatbot with an incident reporting module for the Indian mining sector.
+The chatbot leverages Natural Language Processing (NLP) and semantic similarity search using FAISS and sentence embeddings to interpret user queries and retrieve context-aware legal responses based on mining acts and regulations, including the Coal Mines Act, 1952, Explosives Act, 1884, and Coal Mines Regulations, 2017. The incident reporting system complements this by enabling seamless digital reporting of safety hazards, thus facilitating timely interventions and fostering a culture of accountability.
+
+Results from experimental evaluations demonstrate the effectiveness of the approach:
+High similarity scores (0.82–0.91) were achieved for direct queries (e.g., “What safety rules apply in coal mines?”), indicating strong alignment with relevant legal provisions.
+Moderate similarity scores (0.55–0.68) were observed for broader queries (e.g., “What exemptions are allowed?”), reflecting weaker but still relevant matches.
+The system effectively distinguishes between strongly and weakly relevant passages, ensuring precise and context-aware responses.
+Embedding-based retrieval enhanced reliability by minimizing irrelevant outputs and improving query response accuracy.
+By combining regulatory support with proactive incident reporting, MineGuard enhances legal compliance, improves workplace safety, and provides a scalable framework for modernizing regulatory adherence in the Indian mining industry.
+
+Keywords:  Python,  Chatbot, Acts and Regulation, Natural Language Processing (NLP), Tokenization, Semantic Similarity, Incident Reporting System, Legal Assistance.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Gaurav Gupta, gaurav.2226cs1068@kiet.edu, Student, Department of Computer Science, KIET Group of Institutions, Delhi-NCR, India.
+Author 2: Lashmeet Kaur, lashmeet.2226cs1175@kiet.edu, Student, Department of Computer Science, KIET Group of Institutions, Delhi-NCR, India.
+Author 3: Gurbani Kaur, gurbani.2226cs1051@kiet.edu, Student, Department of Computer Science, KIET Group of Institutions, Delhi-NCR, India.
+
+Corresponding Author: Lashmeet Kaur (lashmeet.2226cs1175@kiet.edu)
+
+--- Presenter ---
+Lashmeet Kaur, lashmeet.2226cs1175@kiet.edu, Student, Department of Computer Science, KIET Group of Institutions, Delhi-NCR, India.
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 18:21:06

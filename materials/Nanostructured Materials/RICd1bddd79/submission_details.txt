@@ -1,0 +1,32 @@
+Application ID: RICd1bddd79
+Title: Impact of Thickness and UV–Ozone Treatment on Optical Properties of Molybdenum Oxide Thin Films
+Abstract: Transition metal oxides (TMOs) are a versatile class of materials with exceptional electronic, chemical, and optical functionalities, making them integral to modern optoelectronic devices. Among them, molybdenum oxide (MoO₃₋ₓ) has emerged as a promising candidate, owing to its tunable electronic structure governed by stoichiometry and oxygen vacancies. Pristine MoO₃ is a wide bandgap (3–3.5 eV) n-type semiconductor with high visible transparency, while oxygen deficiency introduces sub-gap states that strongly affect its work function, carrier transport, and optical absorption. These characteristics make MoO₃₋ₓ highly relevant as a hole-selective contact in heterojunction solar cells.
+
+The present study investigates the influence of both film thickness and oxidation state on the optical response of MoO₃₋ₓ thin films. Initially, films with thicknesses of 83 ± 5 nm and 94 ± 5 nm were deposited and characterized using UV–visible spectroscopy. Both exhibited strong transparency in the visible range (450–800 nm), with average transmittance values of ~83% and ~75%, respectively, confirming the sensitivity of optical behavior to thickness variation.
+
+To further optimize the material, ultraviolet–ozone (UVO) treatment was applied to 70 nm thick films. UVO exposure effectively reduces oxygen vacancies and restores higher Mo oxidation states. Compared to as-deposited films, the UVO-treated samples exhibited enhanced transparency, demonstrating the direct role of oxygen stoichiometry in tuning optical transmission. Oxygen vacancies decreased from 26.2% in the as-deposited state to 14.1% after 10 min of UVO treatment. Additionally, UVO-treated films exhibited larger grain boundaries than the as-deposited ones, while thinner films of 25 ± 5 nm displayed distinct surface morphology.
+
+Overall, the results establish that thickness control and UVO treatment are effective pathways to engineer the optical and electronic properties of MoO₃₋ₓ. Such strategies are crucial for advancing its application as transparent electrodes and hole-selective contacts in optoelectronic and photovoltaic devices.
+Keywords: Transparency, Molybdenum Oxide, Oxygen Vacancies, Oxidation state, UV-Ozone treatment
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Keerthana B K, k.keerthana@iitg.ac.in, Research Scholar, Department of Physics, IIT Guwahati
+Author 2: Rahul, rahul_1997@iitg.ac.in, Research Scholar, Department of Physics, IIT Guwahati
+Author 3: Juhi Kumari, juhi.khushi12@gmail.com, Graduated Research Scholar, School of Energy Science and Engineering, IIT Guwahati
+Author 4: Prof. Pratima Agarwal, pratima@iitg.ac.in, Professor, Department of Physics, School of Energy Science and Engineering, IIT Guwahati
+
+Corresponding Author: Prof. Pratima Agarwal (pratima@iitg.ac.in)
+
+--- Presenter ---
+Keerthana B K, k.keerthana@iitg.ac.in, Research Scholar, Department of Physics, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:25:56

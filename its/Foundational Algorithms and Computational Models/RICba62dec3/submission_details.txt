@@ -1,0 +1,19 @@
+Application ID: RICba62dec3
+Title: Molecular Structure-Property Correlations in FDA-Approved Anti-diabetic drugs: An Insight from Topological Descriptors and Entropy Measures
+Abstract: Type 2 Diabetes Mellitus (T2DM) is a rising global health concern, and computational QSPR modeling offers efficient drug discovery pathways. This study examined seven FDA-approved anti-diabetic drugs from distinct therapeutic classes—Acarbose, Bromocriptine, Canagliflozin, Linagliptin, Metformin, Miglitol, and Repaglinide. Molecular graphs were generated, and nine degree-based topological indices, along with entropy descriptors, were computed. Key physicochemical properties (e.g., boiling point, molar refraction, polar surface area) were obtained from databases. Linear regression revealed strong correlations between descriptors and drug characteristics, demonstrating that graph-theoretical and entropy-based methods provide cost-effective, accurate tools for rational early-stage design of novel T2DM therapeutics.
+Keywords: T2DM, QSPR, Shannon’s entropy, Graph Theory, Molecular Graph, Linear Regression
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Trishna Deka, dekatrishna60@gmail.com, Research Scholar, Department of Molecular Biology and Biotechnology, Tezpur University
+Author 2: Venkata Satish Kumar Mattaparthi, mvenkatasatishkumar@gmail.com, Professor, Department of Molecular Biology and Biotechnology, Tezpur University
+
+Corresponding Author: Venkata Satish Kumar Mattaparthi (mvenkatasatishkumar@gmail.com)
+
+--- Presenter ---
+Trishna Deka, dekatrishna60@gmail.com, Research Scholar, Department of Molecular Biology and Biotechnology, Tezpur University
+
+Mode of Presentation: poster
+Submitted At: 2025-08-21 12:35:37

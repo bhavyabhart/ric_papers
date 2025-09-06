@@ -1,0 +1,19 @@
+Application ID: RIC81e17a9a
+Title: Natural Sunlight-mediated Heterogeneous Photocatalysis by Covalent Organic Frameworks
+Abstract: Climate change, industrialization, and resource scarcity have an adverse effect on the environment and human life. The utilization of natural resources like sunlight for the synthesis of value-added chemicals is a greener method to mitigate environmental related issues. In this study, we report a natural sunlight-driven heterogenous photocatalysis by metal-free porphyrin-based Covalent Organic Frameworks (COFs) for the synthesis of value-added products. The COFs exhibit superior selectivity and conversion, fast kinetics, and good recyclability. The products were isolated and characterized using NMR, mass spectrometry, and gas chromatography. The detailed theoretical investigation was done to showcase the efficiency of the COFs.
+Keywords: Natural sunlight, photocatalysis, covalent organic frameworks
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dr. Sasanka Dalapati, sasanka@cutn.ac.in, Assistant Professor, Department of Materials Science, Central University of Tamil Nadu, Thiruvarur, Tamil Nadu
+Author 2: Amitha Agnes Fernandes, amithaagnes24@students.cutn.ac.in, PhD Scholar, Department of Materials Science, Central University of Tamil Nadu, Thiruvarur, Tamil Nadu
+
+Corresponding Author: Dr. Sasanka Dalapati (sasanka@cutn.ac.in)
+
+--- Presenter ---
+Amitha Agnes Fernandes, amithaagnes24@students.cutn.ac.in, PhD Scholar, Department of Materials Science, Central University of Tamil Nadu, Thiruvarur, Tamil Nadu
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 11:11:14

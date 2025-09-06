@@ -1,0 +1,24 @@
+Application ID: RICe448abeb
+Title: Year-Round Biomethane Production through Seasonal and Perennial Biomass Integration: Co-Digestion of Rice Straw, Saccharum spontaneum and Cow Dung 
+Abstract: Biogas generation from agricultural residues is often limited by the irregular supply of feedstocks (Singh et. Al 2021). Rice straw , though produced in large quantities, is available only during harvest seasons, which restricts its use for continuous digestion. As a result, plants either remain underutilized or must depend on storage, which brings additional costs and operational challenges (Blond et al. 2017). To address this gap, the present study examines the use of Saccharum Spontaneum (locally known as Kans grass), a perennial weed, rice straw alongside cow dung as co-substrates. The idea is during the harvesting months, rice straw with cow dung can be used, while in the lean season, Kans grass replaces rice straw without disrupting the process. Batch scale, biomethane potential (BMP) experiments were carried out to evaluate the performance of these combinations under mesophilic conditions. Both substrate mixes produced stable methane yields, with Kans grass providing a reliable off-season alternative. An additional advantage is that kans grass can be cultivated on marginal lands near the plant itself, and its growth can be supported by the digestate as fertilizer, thereby closing the nutrient loop. This approach provides a practical solution to the problem of seasonal feedstock supply by aligning crop residues with perennial biomass resources. The result from this study shows that the mixing ratio 40:60 (RS:KG) resulted in the highest methane yield of 202.5 mL/g-VSadded at C/N ratio 30. According to this research, co-digesting RS, KG and CD performed better than single substrate digestion and thus could potentially be applied to improve energy recovery from lignocellulosic biomass. A circular economy approach is essential for sustainable waste management, balancing environmental goals with revenue generation. Enhancing methane yield through pre-treatment can provide significant net energy gains. 
+Keywords: Bioenergy, lignocellulosic biomass, Biogas, Renewable energy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Nidhi Chhabra Talreja, n.chhabra@iitg.ac.in, PhD scholar, Indian institute of technology Guwahati
+Author 2: Ajay kalamdhad, kalamdhad1@gmail.com, Professor, Indian institute of technology Guwahati
+
+Corresponding Author: Nidhi Chhabra Talreja (n.chhabra@iitg.ac.in)
+
+--- Presenter ---
+Nidhi Chhabra Talreja, n.chhabra@iitg.ac.in, PhD scholar, Indian institute of technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 16:19:45

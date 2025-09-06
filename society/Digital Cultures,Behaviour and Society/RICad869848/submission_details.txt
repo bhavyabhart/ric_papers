@@ -1,0 +1,29 @@
+Application ID: RICad869848
+Title: Optimizing CO₂ Capture for Cement Plant Emissions Using Process Simulation
+Abstract: Title: Optimizing CO₂ Capture for Cement Plant Emissions Using Process Simulation
+
+Authors: Amit kharadi , Ashwani Malhotra , Anil Kumar Saroha
+Affiliation: Department of Chemical Engineering, Indian Institute of Technology Delhi, India
+
+Abstract:
+Cement production is among the largest industrial sources of CO₂ emissions worldwide, with flue gases containing significantly higher CO₂ concentrations (typically 20–30%) due to process emissions from limestone calcination (CaCO₃ → CaO + CO₂) and combustion of carbon-based fuels. This project focuses on improving the energy efficiency and economic viability of post-combustion CO₂ capture (PCC) specifically for cement industry applications.
+Using Aspen Hysys™, this study models and compares advanced PCC configurations—including Stripper Split Feed (SSF) and Lean Vapor Compression (LVC)—applied to cement flue gas with ~24 mol.% CO₂ content, representative of industry averages. A 30 wt.% MEA solvent (as it is an industry benchmark for amine-based capture) will be used with the Kent-Eisenberg thermodynamic model to simulate absorption-stripping dynamics. The approach includes validating a base case model and then testing modified configurations to assess both energy performance and techno-economic feasibility.
+The goal is to identify configurations that reduce regeneration energy demands and improve heat integration under cement-specific conditions while evaluating capital and operational expenditures. By adjusting parameters such as solvent split ratios, pressure levels, and feed locations, this work aims to provide practical insights for lowering both the energy and economic costs of carbon capture in cement manufacturing.
+
+Keywords: CO₂ capture, cement flue gas, process optimization, Aspen Hysys, energy efficiency, techno-economic analysis, absorption.
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Amit kharadi, ch7210469@iitd.ac.in, Dual degree, Department of Chemical Engineering, IIT Delhi
+Author 2: Ashwani Malhotra, ird600524@chemical.iitd.ac.in, Assistant Professor, Department of Chemical Engineering, IIT Delhi
+Author 3: Anil Kumar Saroha, Anil.Kumar.Saroha@chemical.iitd.ac.in, Professor, Department of Chemical Engineering, IIT Delhi
+
+Corresponding Author: Amit kharadi (ch7210469@iitd.ac.in)
+
+--- Presenter ---
+Amit kharadi, ch7210469@iitd.ac.in, Dual degree, Department of Chemical Engineering, IIT Delhi
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:28:11

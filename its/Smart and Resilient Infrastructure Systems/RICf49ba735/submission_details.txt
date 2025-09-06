@@ -1,0 +1,21 @@
+Application ID: RICf49ba735
+Title: Design of a Cost-Effective Home-Built Dry Transfer Platform for Reliable 2D Material Assembly
+Abstract: The pursuit of a deterministic and reliable dry transfer technique for two-dimensional (2D) materials has become central to advancing van der Waals heterostructures, which unlock a vast landscape of material combinations and novel functionalities. Yet, the prohibitive cost of commercial transfer systems remains a major bottleneck, limiting accessibility for many laboratories. While some low-budget solutions exist, they often compromise on portability or performance. In this work, we introduce a compact, cost-effective transfer platform that retains full functionality, offering high precision and reproducibility. Its capability is validated through the successful fabrication of heterostructure based optoelectronic devices.
+Keywords: two-dimensional (2D) material, van der Waals heterostructures
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Suman Dolai, suman.dolai@iitg.ac.in, Research Scholar, Indian Institute of Technology, Guwahati
+Author 2: Shibesh Pramanik, p.shibesh@iitg.ac.in, Research Scholar, Indian Institute of Technology, Guwahati
+Author 3: Ayub Sekh, s.ayub@iitg.ac.in, Project Intern, Indian Institute of Technology, Guwahati
+Author 4: Rishi Maiti, r.maiti@iitg.ac.in, Assistant professor, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Rishi Maiti (r.maiti@iitg.ac.in)
+
+--- Presenter ---
+Suman Dolai, suman.dolai@iitg.ac.in, Research Scholar, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:53:30

@@ -1,0 +1,24 @@
+Application ID: RICd74be4de
+Title: Microplastic removal from waste water using Functional Polymers/ Coatings
+Abstract: Microplastics in wastewater are execrable for the environment due to their recalcitrant, toxin absorbent and bioaccumulative nature. Traditional methods for treating wastewater, like sedimentation and filtration, are ineffective at getting rid of microplastics, which leads to an urgent need for adopting advanced techniques. The efficiency of microplastic removal has been demonstrated to be significantly improved by functional polymers and coatings, particularly when combined with membrane-based methods. In order to remove microplastics, this paper examines current developments in the utilization of functionalized polymeric coatings and membranes, emphasizing important procedures including membrane bioreactors, ultrafiltration, magnetic polymeric composites, and hybrid systems.
+Keywords: Microplastics, Wastewater treatment, Polymeric coatings, Surface modification, Membrane filtration, Coagulation, Biopolymer 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Bhavya Tiwari, bhavyat.ch.24@nitj.ac.in, Ph.D. Research Scholar, Dr B.R. Ambedkar National Institute of Technology
+Author 2: Dr Raj Kumar Arya, aryark@nitj.ac.in, Associate Professor, Dr B.R. Ambedkar National Institute of Technology
+
+Corresponding Author: Bhavya Tiwari (bhavyat.ch.24@nitj.ac.in)
+
+--- Presenter ---
+Bhavya Tiwari, bhavyat.ch.24@nitj.ac.in, Ph.D. Research Scholar, Dr B.R. Ambedkar National Institute of Technology
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 09:53:30

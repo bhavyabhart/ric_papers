@@ -1,0 +1,31 @@
+Application ID: RIC38046cba
+Title: Integration of ANN Modeling with Adsorption Studies for Pond Water Treatment Using Bambusa nutans Activated Carbon
+Abstract: Globally, water scarcity affects four billion people due to water demand exceeds the availability. In regions like Manipur, India, where people mostly depend on pond water for domestic purposes. However, these ponds, including Ningthem Pukhri, Sayang Pukhri, and Thangapat located in Imphal City, are increasingly due to human activities leading to high levels of turbidity, suspended solids, and nutrients. Conventional treatment methods are often insufficient, expensive and energy-intensive for  removal of pollutants. Activated carbon(AC) adsorption offers a low-cost, efficient, and sustainable alternative. In this study, AC was synthesized from Bambusa nutans, a fast-growing and renewable biomass source, by chemical impregnation with 85% phosphoric acid (1:2 w/v) followed by carbonization at 450 °C for 1 hour. Water samples were collected weekly over a three-month period, and physicochemical parameters such as turbidity, total suspended solids (TSS), nitrate, phosphate, and biological oxygen demand (BOD) were analyzed. Fixed-bed column experiments were conducted under gravity flow at bed depths of 5 cm, 10 cm, and 15 cm. Results indicated that Thangapat pond shows the highest turbidity (55.9 NTU), TSS (200.7 mg/L), nitrate (0.89 mg/L), and phosphate (1.02 mg/L). Breakthrough analysis indicated improved performance with greater bed depth, resulting in longer breakthrough times for both turbidity and TSS removal.. Similar results were observed for TSS removal. Additionally, Artificial Neural Network (ANN) modeling was employed to predict effluent quality and removal efficiencies. The dataset was divided into 70% training, 15% testing, and 15% validation, and performance was evaluated using mean square error, confirming the high predictive capability of ANN. This study highlights the potential of Bambusa nutans activated carbon as a sustainable adsorbent for pond water treatment and demonstrates the effectiveness of ANN in predicting adsorption efficiency.
+
+
+
+
+
+Keywords: Bambusa nutans, Activated carbon, adsorption, water treatment, Artificial Neural Network
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Boynaoton Konthoujam, boynaoton@nitmanipur.ac.in, Research Scholar, National Institute of Technology, Manipur
+Author 2: Jashobanta Heisnam, jashoheisnam@gmail.com, Student, National Institute of Technology, Manipur
+Author 3: Bintoo Rajkumar, bintooraj6@gmail.com, Student, National Institute of Technology, Manipur
+Author 4: Potsangbam Albino Kumar, albino@nitmanipur.ac.in, Professor, National Institute of Technology, Manipur
+
+Corresponding Author: Boynaoton Konthoujam (boynaoton@nitmanipur.ac.in)
+
+--- Presenter ---
+Boynaoton Konthoujam, boynaoton@nitmanipur.ac.in, Research Scholar, National Institute of Technology, Manipur
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 12:40:35

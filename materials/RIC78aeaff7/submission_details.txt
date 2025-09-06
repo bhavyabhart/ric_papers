@@ -1,0 +1,20 @@
+Application ID: RIC78aeaff7
+Title: Scalable, Flexible, Magnetic-Field-Guided rULGO Sponge-BN-Cobalt Oxide-Based Supercapacitors
+Abstract:      Our study achieved promising electrochemical energy storage performance by applying an external magnetic field. We utilize a commercial sponge template to functionalize ultra-large, reduced graphene oxide (rULGO) and integrated Co3O4:BN without using binders or conductive additives. The resulting electrodes, SPG-rULGO and SPG-rULGO-Co3O4:BN, demonstrated excellent performance with specific capacitances of 218 ± 5% Fg-1 and 312 ± 5% Fg-1 and retention rates of 80% and 88% over 5000 cycles. Fabricated device achieved a specific capacitance of 153 ± 5% Fg-1 and a high energy density of 103 ± 5% Whkg-1. This approach highlights the potential of magnetic fields to optimize flexible and robust supercapacitors.
+Keywords: Supercapacitor, MHD, Oxide, Sponge, DRT
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: 10.1021/acsami.4c06561
+
+--- Authors ---
+Author 1: Peeyush Pandey, p.peeyush@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+
+--- Presenter ---
+Peeyush Pandey, p.peeyush@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-27 13:02:08

@@ -1,0 +1,20 @@
+Application ID: RICda67edcd
+Title: Structural insights into Calmodulin and functional characterization of PKA-mediated growth and stress response pathways in Neurospora crassa
+Abstract: In Neurospora crassa, calmodulin (CaM) and cAMP-dependent protein kinase A (PKA) act as major regulators of various signaling pathways. CaM, a 17 KDa acidic Ca²⁺-binding protein with EF-hand motifs, undergoes conformational changes upon Ca²⁺ binding, enabling interactions with kinases, phosphatases, and ion channels that modulate growth, morphogenesis, and various environmental stress. PKA, a cAMP-activated serine/threonine kinase, regulates metabolism, conidiation, and environmental adaptation via phosphorylation of diverse targets. In this study using genetic, proteomic, and biochemical approaches, defines CaM- and PKA-dependent networks, identifies phosphorylation targets, and elucidates their coordinated roles in fungal development and stress adaptation, with implications for antifungal strategies.
+Keywords: CaM, PKA, EF-hand motifs, cAMP
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ambika Pati Deori, ambika.pati@iitg.ac.in, PhD scholar, IIT, Guwahati
+Author 2: Prince Kumar Tiwari, t.prince@iitg.ac.in, PhD scholar, IIT, Guwahati
+Author 3: Ranjan Tamuli, ranjantamuli@iitg.ac.in, Professor, IIT, Guwahati
+
+Corresponding Author: Ranjan Tamuli (ranjantamuli@iitg.ac.in)
+
+--- Presenter ---
+Ambika Pati Deori, ambika.pati@iitg.ac.in, PhD scholar, IIT, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 10:10:25

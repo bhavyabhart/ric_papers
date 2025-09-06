@@ -1,0 +1,28 @@
+Application ID: RIC3c4cda80
+Title:   Estimation of Bearing Capacity of Shallow Foundation Using Machine Learning          
+Abstract: Accurately determining the bearing capacity of shallow foundations is crucial for reliable and economical geotechnical design. Traditional analytical methods, such as those derived from Terzaghi’s theory and formalized in IS:6403-1981, are widely used but depend on simplifying assumptions that may not effectively represent the complexities of natural soil behaviour. To overcome these limitations, this study combines conventional theoretical frameworks with modern machine learning (ML) algorithms to develop predictive models capable of estimating the net ultimate bearing capacity of shallow foundations. The investigation uses critical soil and foundation parameters—cohesion (c), angle of internal friction (φ), unit weight (γ), depth (D), width (B), and length (L)—as model inputs. The dataset, sourced from real geotechnical site investigations such as the MLD Sewage Treatment Plant project in Raajmahal, Saheb Ganj, was used to calculate target values following IS:6403-1981 guidelines. The data were normalized using Min-Max scaling and divided into training (70%), validation (15%), and testing (15%) subsets. Four ML models—Artificial Neural Network (ANN), Support Vector Regression (SVR), Random Forest, and XGBoost—were developed and tested using MATLAB. Each model's performance was evaluated using statistical indicators: the coefficient of determination (R²), root mean square error (RMSE), mean absolute error (MAE), and mean squared error (MSE). The ANN model demonstrated the highest accuracy, with an R² of 0.9997 and an RMSE of 4.4770. XGBoost followed closely with an R² of 0.9993, while SVR and Random Forest achieved R² values of 0.9937 and 0.9928, respectively. Graphical outputs like regression plots and error histograms further validated the ANN model's generalization strength. The results confirm that integrating machine learning techniques with codal methods provides a robust and flexible framework for predicting foundation bearing capacity, enhancing both accuracy and adaptability across varying soil conditions. 
+Keywords: Bearing Capacity, Shallow Foundation, IS:6403-1981, Machine Learning, Artificial Neural Network (ANN)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sunish Kumar Singh, 22bce038@smvdu.ac.in, Undergraduate, Shri Mata Vaishno Devi University, Katra, India
+Author 2: Aditya Kumar Suman, 22bce002@smvdu.ac.in, Undergraduate, Shri Mata Vaishno Devi University, Katra, India.
+Author 3: Rishabh Kumar, 22bce029@smvdu.ac.in, Undergraduate, Shri Mata Vaishno Devi University, Katra, India.
+Author 4: Ayush Raj, ayushr4611@iitg.ac.in, Postgraduate, Indian Institute of Technology Guwahati, Assam, India
+Author 5: Dilip Kumar, dilipk.phd22.ce@nitp.ac.in, PhD. Research Scholar, National Institute of Technology, Patna, India.
+Author 6: Sunita Kumari, sunitafce@nitp.ac.in, Professor, National Institute of Technology, Patna, India
+
+Corresponding Author: Sunish Kumar Singh (22bce038@smvdu.ac.in)
+
+--- Presenter ---
+Ayush Raj, ayushr4611@iitg.ac.in, Postgraduate, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 06:13:46

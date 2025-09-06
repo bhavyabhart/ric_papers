@@ -1,0 +1,26 @@
+Application ID: RICca181326
+Title: Exploring the Impact of Green-Synthesized ZnONPs on Germination, Growth, and Biochemical Attributes of Pisum sativum Seedlings. 
+Abstract: Climate change and land degradation are posing a growing threat to global agricultural sustainability, necessitating the use of eco-friendly technology to increase crop yield. Nanotechnology has emerged as a promising tool to enhance plant productivity while minimizing environmental impact. This study conducted a comprehensive bioassay evaluation to investigate the impact of green-synthesized zinc oxide nanoparticles (ZnO NPs) on the growth, germination and biochemical properties, of Pisum sativum seedlings. Six concentrations of ZnO NPs were tested, ranging from 0 ppm to 32 ppm. The experimental setup included measurements of germination %, root and shoot morphology, biomass, and many biochemical parameters such as protein, proline, nitrogen, and carbon content, as well as antioxidant capacity. The germination percentage gradually increased from 66.67% in the control to 86.67% at 32 ppm concentration of ZnO NPs application, indicating concentration-dependent significant effects of ZnO NPs on plant growth. Significant increases were seen in root length, shoot length, and quantity of root hairs, particularly at moderate to high ZnO NP concentrations. The largest increases were observed at 32 ppm ZnO NP concentration. ZnO NP treatment of seedlings resulted in increased protein and proline content, increased nitrogen and carbon content, and increased antioxidant capacity (FRAP values), according to biochemical estimations. With increasing nanoparticle concentration, the root angle decreased and the shoot-root ratio showed a declining trend, which may indicate modifications to the root architecture and resource partitioning patterns. The efficacy of ZnO NPs to enhance plant growth was established by ANOVA (single factor), which revealed statistically significant differences (p < 0.05) in all parameters evaluated. This study underscores the critical importance of optimising the concentration levels of ZnONPs to achieve the maximum benefits with the least amount of adversity. These results offer valuable insights into nanotechnology for sustainable agriculture and establish a foundation for the creation of nanoparticle-based
+Keywords: Zinc oxide nanoparticles, Pisum sativum, green synthesized, plant growth, sustainable agriculture, biochemical parameters, statistically significant.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: SADIYA SAMAR, sadiyasamar37@gmail.com, Research Scholar, Chaudhary Charan Singh University, Meerut
+Author 2: Harsh Yadav, harshyadav7880@gmail.com, Student, Chaudhary Charan Singh University, Meerut (U.P.)
+Author 3: Aditi, aditisharma1044@gmail.com, Student, Chaudhary Charan Singh University, Meerut (U.P.)
+Author 4: Ashok Kumar, dr.ashokbotany@gmail.com, Professor, Chaudhary Charan Singh University, Meerut (U.P.)
+
+Corresponding Author: Ashok Kumar (dr.ashokbotany@gmail.com)
+
+--- Presenter ---
+SADIYA SAMAR, sadiyasamar37@gmail.com, Research Scholar, Chaudhary Charan Singh University, Meerut
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 06:20:08

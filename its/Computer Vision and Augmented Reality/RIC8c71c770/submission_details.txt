@@ -1,0 +1,23 @@
+Application ID: RIC8c71c770
+Title: Scalable, AI-Driven Workflow for Gamified AR in Indian Education
+Abstract: This research addresses barriers to AR adoption in Indian education by developing a scalable, AI-driven workflow using standard webcams and existing computer infrastructure. The system employs marker-based AR with color and object tracking methods, processing webcam feeds to enable interactive learning experiences. A prototype organic chemistry application was developed using MediaPipe Hands, allowing students to manipulate atomic elements through hand gestures to form molecular compounds. Cost analysis reveals the webcam-based solution requires only ₹750 per system compared to ₹38,500 for VR alternatives, enabling 1:1 student access ratios. The workflow successfully democratizes advanced learning technology, shifting pedagogy from memorization to interactive experimentation while providing curriculum-adaptable solutions for resource-constrained educational environments.
+Keywords: Interaction Design, Human Computer Interaction, Augmented Reality, User Experience, Gamification
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Akanksha Gupta, akankshag5003@iitg.ac.in, 2nd Year B.Des Student, Department of Design, IIT Guwahati
+
+Corresponding Author: Akanksha Gupta (akankshag5003@iitg.ac.in)
+
+--- Presenter ---
+Akanksha Gupta, akankshag5003@iitg.ac.in, 2nd Year B.Des Student, Department of Design, IIT Guwahati
+
+Mode of Presentation: model
+Submitted At: 2025-09-04 18:34:11

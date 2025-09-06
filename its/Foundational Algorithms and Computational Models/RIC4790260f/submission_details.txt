@@ -1,0 +1,19 @@
+Application ID: RIC4790260f
+Title: A modified cubic B-spline collocation approach for pricing American options under local volatility
+Abstract: In this study, we develop and analyze a second-order accurate numerical scheme for the valuation of American-style options. The proposed approach employs the Crank–Nicolson finite difference method to approximate the temporal derivative. For the spatial discretization, we adopt a modified cubic B-spline formulation. This combination yields a fully discrete scheme that achieves second-order convergence in both spatial and temporal directions. To establish the method's reliability, we perform a von Neumann stability analysis, which confirms that the scheme is unconditionally stable regardless of the choice of coefficients. Finally, two examples are considered to demonstrate the stability and convergence of the proposed
+Keywords: American option pricing, Linear complementarity problem, Cubic B-spline collocation, Stability analysis.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ramesh Ojha, o.ramesh@iitg.ac.in, PhD Research Scholar, IIT Guwahati
+Author 2: Dr. Natesan Srinivasan, natesan@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Ramesh Ojha (o.ramesh@iitg.ac.in)
+
+--- Presenter ---
+Ramesh Ojha, o.ramesh@iitg.ac.in, PhD Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-02 14:11:30

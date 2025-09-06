@@ -1,0 +1,30 @@
+Application ID: RIC99aae8b9
+Title: Fluid imbibition dynamics on a natural fiber-based porous substrate: implications in sanitary product
+Abstract: Sessile droplets of biological origin were drop casted on natural fiber-based porous substrates. The triad of spreading, imbibition and evaporation were investigated by tracking the growth of the droplet footprint using a DSLR camera. Subsequent image analysis was performed using in-house MATLAB code to map the fluid-fiber interaction in such fibrous deformable porous media. 
+These substrates will be further utilized as sanitary products and therefore the fluid absorption rate is a major concern. Deionized water droplets were employed as reference fluid, and we report its spreading-imbibition dynamics was found to be similar to that of plasma. This similarity was observed in terms of the typical two-stage regimes with distinctive spreading exponents, b_1  ~ 0.17±0.03  and b_2  ~ 0.04±0.01  respectively characterized by the scaling law, R ~ t^b where R is the radius of the droplet footprint and t is time in seconds. In later stages, comparison of the imbibition dynamics will be separately mapped for whole human blood and cell components.
+We believe this study has potential applications in developing eco-friendly sanitary products and also diagnostic devices.
+Keywords: Sessile droplets, Biological origin, Spreading, Imbibition, Sanitary products, Human blood, Blood cell components, Plasma, Diagnostic devices
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Aditya Tyagi, adityatyagi2003@gmail.com, Student, IIT BHU, Varanasi
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+Author 5: None, None, None, None
+Author 6: None, None, None, None
+
+Corresponding Author: Aditya Tyagi (adityatyagi2003@gmail.com)
+
+--- Presenter ---
+Aditya Tyagi, adityatyagi2003@gmail.com, Student, IIT BHU, Varanasi
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 17:46:29

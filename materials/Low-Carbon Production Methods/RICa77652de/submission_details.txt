@@ -1,0 +1,18 @@
+Application ID: RICa77652de
+Title: Test File
+Abstract: This is a test file.
+Keywords: Test, File Submission Error, Figuring
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sunya, psunya101@gmail.com, Student, IITG
+
+Corresponding Author: Sunya (psunya101@gmail.com)
+
+--- Presenter ---
+Sunya, psunya101@gmail.com, Student, IITG
+
+Mode of Presentation: model
+Submitted At: 2025-08-19 13:14:21

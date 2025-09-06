@@ -1,0 +1,23 @@
+Application ID: RICaaf9070a
+Title: Thiamine hydrochloride assisted one‑pot, multicomponent synthesis of 1,3- Diaryl-3-arylamino-Propan-1-one derivatives: a sustainable and greener approach
+Abstract: In this efficient approach, thiamine hydrochloride serves as an organocatalyst for the rapid synthesis of 1,3-diaryl-3-arylamino-propan-1-ones through a one-pot, multicomponent reaction (MCR). This protocol enables the production of β-amino carbonyl compounds using acetophenones with various substituted aromatic amines and aromatic aldehydes via a Mannich condensation reaction. The method offers several advantages, such as adhering to sustainable practices, following green chemistry principles, and providing an easy work-up process, yielding 1,3-diaryl-3-arylamino-propan-1-ones in moderate to excellent quantities.
+Keywords: Multicomponent reactions, Thiamine hydrochloride, β-amino carbonyl derivatives, Green synthesis
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: http://dx.doi.org/10.1002/slct.202405766
+
+--- Authors ---
+Author 1: Dhiraj Pawar, pmt22dd.pawar@stuiocb.ictmumbai.edu.in, Post-graduate Research Scholar, Institute of Chemical Technology, Mumbai-IndianOil Odisha Campus Bhubaneswar
+Author 2: Mayuri B. Thorat, pmt23mb.thorat@stuiocb.ictmumbai.edu.in, Post-graduate Research Scholar, Institute of Chemical Technology, Mumbai-IndianOil Odisha Campus Bhubaneswar
+Author 3: Krantisagar More, anishanikets121@gmail.com, Research Scholar, Institute of Chemical Technology, Mumbai
+Author 4: Aniket Neelesh Timble, pmt23aniket@stuiocb.ictmumbai.edu.in, Post-graduate Research Scholar, Institute of Chemical Technology, Mumbai-IndianOil Odisha Campus Bhubaneswar
+Author 5: Dr. Yatin U. Gadkari, yu.gadkari@iocb.ictmumbai.edu.in, Assistant Professor, Institute of Chemical Technology, Mumbai-IndianOil Odisha Campus Bhubaneswar
+
+Corresponding Author: Dr. Yatin U. Gadkari (yu.gadkari@iocb.ictmumbai.edu.in)
+
+--- Presenter ---
+Aniket Neelesh Timble, pmt23aniket@stuiocb.ictmumbai.edu.in, Post-graduate Research Scholar, Institute of Chemical Technology, Mumbai-IndianOil Odisha Campus Bhubaneswar
+
+Mode of Presentation: oral
+Submitted At: 2025-07-30T06:31:40.818428

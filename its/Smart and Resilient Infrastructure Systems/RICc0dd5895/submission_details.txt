@@ -1,0 +1,20 @@
+Application ID: RICc0dd5895
+Title: Adaptive Encryption Offloading in CP-ABE for Secure and Efficient IoT Data Sharing: A Machine Learning-Based Approach
+Abstract: Ciphertext-Policy Attribute-Based Encryption (CP-ABE) enables fine-grained access control in IoT systems but imposes significant computational overhead on resource-constrained devices. To address this, encryption offloading schemes delegate computations to proxy nodes. However, existing schemes rely on static heuristics, pairing-intensive operations, and low-accuracy models, limiting adaptability. We propose an adaptive CP-ABE offloading framework integrating elliptic curve cryptography and supervised machine learning. The system dynamically selects between full and partial encryption based on file size, attribute count, resource availability, and network status. Implemented on Raspberry Pi and evaluated across 32400 scenarios, the framework achieves 98.32% classification accuracy and reduces decision latency by 45.70%.
+Keywords: Ciphertext-policy attribute-based encryption, Internet of Things, Access control, Adaptive encryption offloading, Elliptic curve cryptography, Machine learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sourabh Bhaskar, sourabhb440@gmail.com, Research Scholar, Department of Computer Science and Engineering, S. V. National Institute of Technology, Surat - 395007, Gujarat, India
+Author 2: Keyur Parmar, keyur@coed.svnit.ac.in, Assistant Professor, Department of Computer Science and Engineering, S. V. National Institute of Technology, Surat - 395007, Gujarat, India
+Author 3: Devesh C. Jinwala, dcj@svnit.ac.in, Professor, Department of Computer Science and Engineering, S. V. National Institute of Technology, Surat - 395007, Gujarat, India
+
+Corresponding Author: Sourabh Bhaskar (sourabhb440@gmail.com)
+
+--- Presenter ---
+Sourabh Bhaskar, sourabhb440@gmail.com, Research Scholar, Department of Computer Science and Engineering, S. V. National Institute of Technology, Surat - 395007, Gujarat, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 05:27:48

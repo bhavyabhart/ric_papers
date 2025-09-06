@@ -1,0 +1,24 @@
+Application ID: RIC6ee8fb51
+Title: INTELLIGENT TECHNOLOGIES AND SYSTEMS 
+Abstract: The rapid convergence of Artificial Intelligence (AI), Machine Learning (ML), Internet of Things (IoT), and Cyber-Physical Systems (CPS) is redefining the technological landscape and creating unprecedented opportunities across industries and society. Intelligent systems, driven by AI and ML, enable predictive decision-making, adaptive control, and automation in real-time environments. IoT facilitates seamless connectivity between devices and sensors, generating vast datasets that, when integrated with AI, enhance operational efficiency and resilience. Cyber-Physical Systems further bridge the gap between the physical and digital worlds, enabling applications such as smart grids, autonomous vehicles, precision agriculture, and healthcare monitoring. This synergy of intelligent technologies has
+
+Keywords: Na
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: No
+Plagiarism Confirmation: No
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: BIKKU JHA, j.bikku@op.iitg.ac.in, Student , Engineer
+
+Corresponding Author: BIKKU JHA (j.bikku@op.iitg.ac.in)
+
+--- Presenter ---
+Bikku kumar , bkbikku4@gmail.com, Engineer , IITG ONLINE BSC
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 08:19:34

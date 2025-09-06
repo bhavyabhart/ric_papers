@@ -1,0 +1,26 @@
+Application ID: RICe432d651
+Title: Quantifying Human and AI authorship: A Linguistic approach beyond Mimicry
+Abstract: This study addresses a significant gap in the detection of AI-generated text by integrating qualitative linguistic features with quantitative performance metrics. While existing research often focuses on one or the other, we developed a model to compare human- and AI-written content side-by-side using linguistic markers, readability indices, and measures of lexical diversity. To validate this tool, we recruited ten UPSC aspirants and collected their handwritten essays (900-950 words), transcribing them to preserve unique stylistic elements. We then created parallel AI-generated essays using a specific prompt for OpenAI's GPT-4o. The client-side web application processed all texts, compiling a list of metrics for direct comparison.
+
+Our analysis of the ten essay pairs identified nine clear stylistic features distinguishing human from AI writing. AI essays showed a higher Type-Token Ratio and more frequent use of hedges but fewer personal pronouns, indicating a less personal narrative voice. Syntactically, human essays had a slightly higher mean sentence length and more frequent passive voice. In terms of readability, AI texts demanded a higher reading level. Human essays contained more similes and alliteration and used a more diverse mix of conjunctions. These findings reveal a clear stylistic fingerprint for each type of writing. The study's grassroots-level framework offers a foundational tool for detecting AI-authored passages, suggesting that incorporating more specific phonological features and richer rhetorical markers could provide even greater precision in capturing the distinctiveness of the human "voice."
+Keywords: Academic dishonesty, AI plagiarism, text detection, linguistic features, readability indices, lexical diversity, NLP
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ronit Das, d.ronit@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+Author 2: Debapriya Basu, debapriya.basu@iitg.ac.in, Associate Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Ronit Das (d.ronit@iitg.ac.in)
+
+--- Presenter ---
+Ronit Das, d.ronit@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 19:53:24

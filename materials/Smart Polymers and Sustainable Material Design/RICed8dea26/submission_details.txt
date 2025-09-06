@@ -1,0 +1,24 @@
+Application ID: RICed8dea26
+Title: Utilization of Over-burnt Brick Aggregates in Cold Mix Asphalt for Sustainable Road Construction
+Abstract: The majority of major road networks in India are either flexible or stiff pavements with natural stone aggregates (NSA). However, there is a shortage of stone aggregate in the northeastern part of India, especially in Tripura, and the requisite natural stone aggregate must be imported from neighboring states to meet demand, thereby raising construction costs. Due to the vast infrastructure being developed as a result of the fast urbanization trend, there is a lack of building materials, which raises construction costs. As a result, the developers are looking for an inexpensive substitute material that has comparable endurance and structural strength. The northeastern region of India, particularly Tripura, lacks a sufficient supply of natural stone aggregate, which has allowed developers to consider using alternative materials (Debnath & Sarkar, 2020). Hence, the investigation deals with cold bituminous mixes, a low-emission, labor-friendly technology best suited for rural and remote areas, and attempts to replace stone aggregates partially with over-burnt brick aggregates. A series of cold mixes were made using different proportions of brick-to-stone (100:0, 75:25, 50:50, 25:75, 0:100) and they were evaluated using Marshall Stability, Indirect Tensile Strength (ITS), and Resilient Modulus tests. The results indicated that mixes having equal to or greater than 50% brick aggregates were characterized by adequate strength and stability, and the values were highest with increasing stone content. Optimized mixes retained stability was found to be greater than 75% and Marshall stability of greater than 11.9 KN. Moisture resistance was further improved through the addition of additives, including NanoTac and K-31 solution, with the air voids to yarn surface area ratio significantly reduced using 75-blow compaction. The results confirm that 50:50 and 75:25 mixtures are a suitable, cost-effective, and sustainable alternative for pavement construction in areas where little or no aggregates can be found. This work lays the
+Keywords: Cold mix, over-burnt brick aggregate(OBBA), Emulsion, Asphalt 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ritesh Kumar Rao, r.rao@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Partha Pratim Sarkar, partha.sarkar.civil@gmail.com, Associate Professor, National Institue of Technology, Agartala, Tripura, India
+
+Corresponding Author: Ritesh Kumar Rao (r.rao@iitg.ac.in)
+
+--- Presenter ---
+Ritesh Kumar Rao, r.rao@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:39:29

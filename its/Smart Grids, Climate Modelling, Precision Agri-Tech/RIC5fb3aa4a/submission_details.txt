@@ -1,0 +1,24 @@
+Application ID: RIC5fb3aa4a
+Title: Fault Detection in Power System Transmission Lines Using Wavelet Transform Method and Deep Signal Anomaly Detector
+Abstract: 	The rapid growth of diverse electrical loads, including electric vehicles (EVs), industrial loads, startups, and consumer usage, has significantly increased the power demand in modern power systems (MPS). The rising power demand often causes frequent unexpected power failures in transmission lines that reduce power system reliability and increase power loss. Quick action of power restoration services does not only enhance their reliability and reduce power outages but also increases the power utility’s return and lowers power losses and electricity costs for end consumers. Therefore, it is essential to employ a system that can identify and classify the faults accurately for consistent and efficient performance of MPS. Fault detection (FD) techniques have been proposed widely in literature in these research areas. This paper presents a comparative study of two FD techniques: the wavelet transform (WT) and the deep signal anomaly detector (DSAD) that uses the long-short-term memory (LSTM) autoencoder model to detect signal anomalies. The WT technique is based on the time–frequency characteristics of voltage and current signals, while the DSAD is trained to learn the normal behavior of signals and detects anomalies when faults occur. The proposed approach analyzes the transmission line signals (voltage and current) before and after fault occurrence, determines the type and location of faults, compares simulation results, and discusses the advantages and limitations of each technique. Thereby, the study offers valuable insights into the effectiveness of the WT and DSAD techniques for FD and protection in MPS.
+Keywords: 	Modern Power System, Anomalies Detection Methods (ADM), LSTM Autoencoder 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Anchal Maurya, anchalmaurya@iitg.ac.in, Research scholar, Indian Institute of Technology, Guwahati, EEE Department
+Author 2: E S N Raju P, pesnraju88@iitg.ac.in, Assistant Professor, Indian Institute of Technology, Guwahati, SESE
+
+Corresponding Author: Anchal Maurya (anchalmaurya@iitg.ac.in)
+
+--- Presenter ---
+Anchal Maurya, anchalmaurya@iitg.ac.in, Research scholar, Indian Institute of Technology, Guwahati, EEE Department
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:16:46

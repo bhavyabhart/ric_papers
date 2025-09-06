@@ -1,0 +1,27 @@
+Application ID: RIC41441656
+Title: Design A Mobile Dispensary for the Remote Areas in the Indian Context
+Abstract: Healthcare in India remains deeply divided between urban convenience and rural neglect. While city dwellers enjoy instant access to services—from cabs to medicines—via digital platforms, rural populations, especially in remote areas like Assam's Sonitpur District, struggle with poor infrastructure, limited connectivity, and minimal healthcare access. During emergencies, especially in the monsoon season, the lack of reliable roads and inadequate local pharmacies often results in tragic outcomes.
+An ethnographic survey in Sonitpur highlights the severity of the issue: villagers face low medical awareness, unreliable internet, and insufficient transportation. Despite efforts like Ayushman Bharat’s Mobile Medical Units and the eSanjeevani telemedicine platform, the impact remains limited due to operational irregularities and lack of awareness. Compounding the crisis is the disparity in infrastructure—around 65–70% of India’s population lives in rural areas, yet only about 20% of necessary hospital infrastructure exists there (MoHFW, 2022).
+To bridge this gap, Mobile Dispensaries (MDs) offer a flexible and practical solution. Unlike static hospitals, MDs travel on fixed routes, bringing basic healthcare directly to isolated communities. These units provide essential services—check-ups, vaccinations, first aid, maternal and child care, and medicine distribution. By partnering with local health workers like ASHAs, MDs can also spread awareness and ensure timely referrals to advanced facilities when needed.
+More than just treatment centers, Mobile Dispensaries foster trust, continuity, and a shift in perception—transforming healthcare from a distant hope into a reachable reality for India’s rural citizens.
+Keywords: Mobile Dispensary, Sustainable Healthcare, Design Thinking, Human-Centered Design, Emergency Medical 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: Paran kalita, parankalita.19@gmail.com, M.Des student, Department of Design, Tezpur University
+Author 2: Dipanka Boruah, b.dipanka@alumni.iitg.ac.in, Associate Professor, Department of Design, Tezpur University
+
+Corresponding Author: Dipanka Boruah (b.dipanka@alumni.iitg.ac.in)
+
+--- Presenter ---
+Paran kalita, parankalita.19@gmail.com, M.Des student, Department of Design, Tezpur University
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 13:57:45

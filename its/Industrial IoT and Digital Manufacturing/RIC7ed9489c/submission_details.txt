@@ -1,0 +1,19 @@
+Application ID: RIC7ed9489c
+Title: Seeing the Flaws- A Data-Driven Approach to Automated Visual Quality Assurance
+Abstract: Rapid and accurate industrial inspection to ensure the highest quality standards at a competitive price is one of the biggest challenges in the manufacturing industry. With the rise of Industry 4.0, there is a pressing need for an automated, intelligent, and scalable quality control system that can accurately inspect products in real time. To automatically detect defects, we use a convolutional neural network on a large database of images marked for defects. In this study we adopt the cutting-edge YOLOv8, a CNN based object detection algorithm trained on a custom dataset of plastic water bottle images labeled by quality.
+Keywords: Deep Learning, Detect Defection, Convolutional Neural Networks, YOLOv8, Plastic water bottle
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Mustafa Azad Hussain, azad83801@gmail.com, Post Graduate Student, The Assam Kaziranga University, School of Computing Sciences
+Author 2: Jasmin Khatun, jk5077826@gmail.com, Post Graduate Student, The Assam Kaziranga University, School of Computing Sciences
+
+Corresponding Author: Jasmin Khatun (jk5077826@gmail.com)
+
+--- Presenter ---
+Jasmin Khatun, jk5077826@gmail.com, Post Graduate Student, The Assam Kaziranga University, School of Computing Sciences
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 08:28:54

@@ -1,0 +1,26 @@
+Application ID: RIC1a9026c9
+Title: SafeDrive: A Real-Time Non-Intrusive Driver Drowsiness Detection System 
+Abstract: Driver fatigue is a significant cause of road accidents, frequently leading to severe injuries and fatalities. To address this problem, we have developed SafeDrive, a real-time, non-intrusive system designed to detect driver drowsiness and enhance road safety. Our current system uses MediaPipe Face Mesh to identify facial landmarks and compute the Eye Aspect Ratio (EAR), Mouth Opening Ratio (MOR), and Nose Length Ratio (NLR). The system employs threshold-based detection and a time-based sliding-window technique to recognize extended periods of eye closure and yawning—indications of drowsiness—and activates on-screen alerts promptly. SafeDrive also features a video recording function that captures short clips whenever drowsiness is detected, which helps in further review and analysis. Early testing indicates the system effectively identifies driver fatigue under normal conditions, though its performance may be impacted in low-light situations. At present, the system primarily depends on EAR, NLR, and MOR for detection, but future enhancements will include YOLOv11 to improve accuracy and reliability across different driving environments. The proposed method is cost-effective, easily scalable, and non-intrusive, making it appropriate for both private and commercial vehicles. By integrating efficient computer vision techniques with future deep learning advancements, SafeDrive has the potential to significantly reduce accidents caused by driver fatigue and contribute to safer roads. Initial testing on a self-collected video dataset has demonstrated the system's effectiveness in detecting prolonged eye closures and yawning. Future research will involve testing on large-scale public datasets such as UTA-RLDD for more thorough validation. 
+Keywords: Drowsiness Detection, MediaPipe, Eye Aspect Ratio, Nose Length Ratio, Mouth Opening Ratio, YOLOv11, Road Safety, Computer Vision, UTA-RLDD
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Himanshu Kumar Sukralia, Himanshu.2226cse1100@kiet.edu, B.Tech Student, Computer Science and Engineering, Department of Computer Science and Engineering, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India
+Author 2: Khushi Saini, Khushi.2226cse1031@kiet.edu, B.Tech Student, Computer Science and Engineering, Department of Computer Science and Engineering, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India
+Author 3: Janhavi Yadav, Janhavi.2226cse1110@kiet.edu, B.Tech Student, Computer Science and Engineering, Department of Computer Science and Engineering, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India
+Author 4: Dr. Madhu Gautam, Madhu.gautam@kiet.edu, Associate Professor, Computer Science and Engineering, Department of Computer Science and Engineering, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India
+
+Corresponding Author: Himanshu Kumar Sukralia (Himanshu.2226cse1100@kiet.edu)
+
+--- Presenter ---
+Himanshu Kumar Sukralia, Himanshu.2226cse1100@kiet.edu, B.Tech Student, Computer Science and Engineering, Department of Computer Science and Engineering, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 08:19:51

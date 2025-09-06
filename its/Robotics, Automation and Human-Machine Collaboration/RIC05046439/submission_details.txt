@@ -1,0 +1,25 @@
+Application ID: RIC05046439
+Title: Performance Evaluation of Position and Velocity Control with Ruckig and Quintic Trajectory Planners for a 6-DOF Robotic Arm
+Abstract: Well-tested robotic systems are essential for achieving repeatable, precise, and safe motion in applications such as industrial, manufacturing, and healthcare environments. To prototype and evaluate such systems quickly and safely, virtual environments and standardized control software stacks such as Robot Operating System (ROS), OROCOS (Open Robot Control Software), along with physics engines, are indispensable, as they enable modular development, integration, and benchmarking of controllers and motion planning algorithms. However, systematic benchmarking of these planners under different control actions in ROS simulation frameworks is still limited. In this study, we modeled a 6-DOF robotic arm from Unified Robot Description Format (URDF), where each link and joint was explicitly defined with friction and damping tags to provide a more physically realistic dynamic response. The robot was deployed in the high-fidelity Gazebo physics engine, which accurately simulates gravity, friction, and collision. This setup enabled physically plausible motion behavior during a pick-and-place task with a static obstacle. The main objective of this work is to benchmark different controllers, specifically position and velocity modes, for two trajectory planners: Quintic polynomial time scaling and Ruckig’s jerk-limited planner. The framework integrates ROS 2 for middleware communication, Gazebo for physics-based simulation, and RViz/TF2 for real-time visualization. KDL (C++) computes inverse kinematics from the URDF by building a kinematic chain. Trajectories were generated using both planners, and performance was evaluated across multiple control frequencies (15, 30, 60, 120 Hz). Error metrics included RMSE and execution time, derived from joint state feedback. Ruckig generated trajectories faster (≈ 5.56 s) than Quintic (≈ 6.87 s), a ~19% reduction that is independent of controller type and frequency. Averaging RMSE across all frequencies and both planners, velocity control yields more accurate results than position control (0.635° vs 4.666°), i.e., an ~86% reduction in tracking error.
+Keywords: ROS 2, Gazebo simulation, Ruckig trajectory planner, Quintic polynomial planner, velocity control, position control, pick-and-place task, trajectory planning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sinaya Naik, sinaya_2411mt04@iitp.ac.in, M.Tech Student , Indian Institute of Technology Patna
+Author 2: Manjali Choubey, manjalichaubey@gmail.com, B. Tech Student, Banasthali Vidyapeeth
+Author 3: Jyotindra Narayan, jnarayan@iitp.ac.in, Assistant Professor, Indian Institute of Technology Patna
+
+Corresponding Author: Jyotindra Narayan (jnarayan@iitp.ac.in)
+
+--- Presenter ---
+Sinaya Naik, sinaya_2411mt04@iitp.ac.in, M.Tech Student , Indian Institute of Technology Patna
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 14:01:40

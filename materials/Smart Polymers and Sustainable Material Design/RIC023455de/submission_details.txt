@@ -1,0 +1,26 @@
+Application ID: RIC023455de
+Title: Advanced Characterization and Green Chemical Modification of Sweet Potato Starch for Sustainable Excipient Innovation
+Abstract: Objectives and Findings
+This study aimed to develop a sustainable pharmaceutical excipient from red and white sweet potato starch through green chemical modification. Objectives included extraction, pregelatinization, and citric acid treatment, followed by advanced characterization using FTIR, DSC, XRD, and SEM. Findings showed reduced crystallinity, improved morphology, stable gelatinization, and dissolution efficiency above 96%. In vivo studies confirmed favorable pharmacokinetics (Tmax 8 h, t½ 2.22 h, Cmax ~14,928 μg/mL). The results validate sweet potato starch as a scalable, eco-friendly excipient supporting green manufacturing and circular economy principles.
+Keywords: Sweet potato starch, Sustainable excipient, Green chemical modification, X-ray Diffraction (XRD), Green pharmaceutical manufacturing.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Garima Kumari, garimajaiswal2300@gmail.com, Post Graduate Student, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science, NEMCARE Group of Institutions, Mirza, Guwahati, Assam-781125
+Author 2: Bhargab Jyoti Sahariah, bhargabjyoti@gmail.com, Principal cum Professor, NETES Institute of Pharmaceutical Science, NEMCARE Group of Institutions, Mirza, Guwahati, Assam-781125
+Author 3: Manoj Kumar Deka, manojpharmacy86@gmail.com, Head of Department cum Professor, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science, NEMCARE Group of Institutions, Mirza, Guwahati, Assam-781125
+
+Corresponding Author: Garima Kumari (garimajaiswal2300@gmail.com)
+
+--- Presenter ---
+Garima Kumari, garimajaiswal2300@gmail.com, Post Graduate Student, Department of Pharmaceutics, NETES Institute of Pharmaceutical Science, NEMCARE Group of Institutions, Mirza, Guwahati, Assam-781125
+
+Mode of Presentation: poster
+Submitted At: 2025-09-02 07:26:32

@@ -1,0 +1,20 @@
+Application ID: RIC38fffc9a
+Title: Quantitative Analysis of Pore Network Modeling in Reservoir Rock 
+Abstract: Shale is a fine-grained sedimentary rock with complex pore structures controlling its porosity and permeability. In this study, raw micro-CT data of calcareous shale from the Jaca Basin, Spain is obtained. Image binarization and pore network modelling were performed using the Maximal Ball algorithm within the OpenPNM Python library. Evaluation of pore-scale properties like porosity, pore size, throat size, throat length, and coordination number is the major concern. Results show low porosity (~2–3%) with mean pore radius of ~9 µm, throat lengths averaging ~28 µm, and well-connected pores, providing insights into shale gas reservoir characterization.
+Keywords: Shale, Micro-CT imaging, Pore network modelling, Maximal Ball algorithm, Porosity, Permeability, Throat size distribution, Coordination number, OpenPNM
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: RACHANA KUMARI, 24mt0326@iitism.ac.in, Student, Indian Institute of Technology (Indian School of Mines), Dhanbad
+Author 2: SWARANDEEP SHAOO, swarandeep@iitism.ac.in, Assistant Professor, Indian Institute of Technology (Indian School of Mines), Dhanbad
+Author 3: ARPAN DAS, 24dr0044@iitism.ac.in, Researcher , Indian Institute of Technology (Indian School of Mines), Dhanbad
+
+Corresponding Author: SWARANDEEP SHAOO (swarandeep@iitism.ac.in)
+
+--- Presenter ---
+RACHANA KUMARI, 24mt0326@iitism.ac.in, Student, Indian Institute of Technology (Indian School of Mines), Dhanbad
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 13:49:21

@@ -1,0 +1,19 @@
+Application ID: RIC0690e9af
+Title: Maglev Micro-EDM with Active Debris Flushing: An Experimental Study on Inconel 625
+Abstract: In the extended experimental study, the open-circuit voltage was maintained at 12 V with the peak current fixed at 2 A. A CCN5D motor controller was employed to regulate the dielectric flow, where duty cycles of 50%, 70%, and 90% were set, corresponding to flow rates of approximately 9 ml/s, 19 ml/s, and 23 ml/s, respectively. The machining performance was evaluated at these flow rates by systematically measuring the MRR, TWR, and SEC. The results were then compared with those obtained from the earlier configuration, in which machining was carried out under static dielectric conditions without an active flow system.
+Keywords: Maglev micro-EDM, Inconel 625, Dielectric flow mechanism, Material removal rate (MRR), Tool wear rate (TWR), Surface roughness, CCN5D motor controller
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dhiraj Bajpai , 23dr0241@iitism.ac.in, Ph.D., Department of Mechanical Engineering, Indian Institute of Technology (ISM) Dhanbad, Jharkhand India. 
+Author 2: Vivek Bajpai , vivek@iitism.ac.in, Associate Professor, Indian Institute of Technology (ISM) Dhanbad
+
+Corresponding Author: Dhiraj Bajpai  (23dr0241@iitism.ac.in)
+
+--- Presenter ---
+Dhiraj Bajpai , 23dr0241@iitism.ac.in, Ph.D., Department of Mechanical Engineering, Indian Institute of Technology (ISM) Dhanbad, Jharkhand India. 
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:06:47

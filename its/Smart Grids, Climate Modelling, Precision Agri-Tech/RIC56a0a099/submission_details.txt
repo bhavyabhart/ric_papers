@@ -1,0 +1,20 @@
+Application ID: RIC56a0a099
+Title: Numerical investigation of onset of convection in heterogeneous porous media: implication for Geothermal reservoirs
+Abstract: Convection in geothermal reservoirs controls heat transport, efficiency, and sustainability, yet natural heterogeneity remains poorly understood. This study employs a plane-layer porous medium model to investigate convection under homogeneous and heterogeneous conditions using numerical simulations. After benchmarking against classical Rayleigh–Bénard convection, heterogeneity is introduced via Representative Elementary Volume (REV) frameworks: vertical layering to test permeability-contrast effects, lateral variations to assess plume localization, and mixed heterogeneity to explore regime transitions. Anticipated results suggest shifts in critical Rayleigh number and critical wave number. The work aims to develop regime maps linking heterogeneity to convective strength, advancing predictive geothermal reservoir modelling.
+Keywords: Geothermal reservoirs, Numerical Simulations, Renewable Energy Integration, Efficiency, and Sustainability, Heterogeneous porous media, Rayleigh–Bénard convection, Critical Rayleigh Number, Non-linear Nusselt scaling
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Aman Sharma, 23mc0007@iitism.ac.in, Student, IIT(ISM) Dhanbad
+Author 2: Tirtha Raj Barman, 23dr0195@iitism.ac.in, PhD Scholar, IIT(ISM) Dhanbad
+Author 3: Prof. Swarandeep Sahoo, swarandeep@iitism.ac.in, Assistant Professor, IIT(ISM),Dhanbad
+
+Corresponding Author: Aman Sharma (23mc0007@iitism.ac.in)
+
+--- Presenter ---
+Aman Sharma, 23mc0007@iitism.ac.in, Student, IIT(ISM) Dhanbad
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:22:09

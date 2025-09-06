@@ -1,0 +1,19 @@
+Application ID: RIC0f3cd0da
+Title: AI Powered Book Reading System for Efficient Multi-Book Analysis and Summarization
+Abstract: This paper presents an AI-driven book reading system to aid scholars in analysing texts from books. It uses Optical Character Recognition (OCR), Natural Language Processing (NLP), Machine Learning, and Deep Learning to pull out, evaluate, and condense key ideas from book chapters, whether from scanned images or PDFs. The system provides summaries and key points based on the user's knowledge level (beginner, intermediate, or advanced). Its features include multi-PDF handling, chapter-specific examination, and comparison across books, giving scholars custom results that can improve productivity, accuracy, and study time. The design relies on progress in text extraction, algorithmic summarization, and user-centered methods for learning tools. It can be used for information finding, document handling, and knowledge building, which can change how research is done by making it quicker and reducing mistakes. The goal is to let scholars concentrate on desired and deeper analysis instead of basic information searching by automating the extraction of important details from big text collections. Results from studies and sources show gains in time and the quality of summaries when compared to doing things by hand.
+Keywords: AI Book Reading, OCR, NLP, Deep Learning, Document Summarization, Multi-Book Comparison, Research Productivity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: 
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iiitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: SHIVANGANI KUMARI, shivangani_2521cb08@iitp.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY PATNA
+
+Corresponding Author: ARPAN NISHU (n.arpan@iiitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iiitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-06 03:12:00

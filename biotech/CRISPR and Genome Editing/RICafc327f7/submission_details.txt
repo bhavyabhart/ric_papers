@@ -1,0 +1,26 @@
+Application ID: RICafc327f7
+Title: Stabilization of purified cardiac-specific recombinant proteins to enable protein-based direct cardiac reprogramming
+Abstract: Cardiovascular diseases are a leading health concern in today’s world, necessitating the need to find a suitable regenerative therapy for the generation of functional cardiomyocytes. Keeping this in mind, we primarily focus on the generation of integration-free functional cardiomyocytes by using a direct reprogramming approach employing cardiac-specific recombinant proteins. A recombinant protein toolbox comprising of human cardiac-specific transcription factors (TFs) was thus established, namely GATA4, MEF2C, TBX5, MESP1, ETS2 and HAND2, all of which were successfully expressed in E. coli BL21 (DE3) and purified via immobilized metal ion affinity chromatography (IMAC). A major hurdle encountered was the stability of the proteins upon storage, which was addressed by incorporating L-Arginine in the buffers used throughout the purification protocol. A comparative analysis of the proteins purified in two sets, with and without L-Arginine, revealed a marked enhancement in the soluble protein concentration upon the use of 50 mM L-Arginine. Further, several experiments like SDS-PAGE, Bradford assay, Dynamic Light Scattering (DLS), Rheometry, and Spectrofluorimetry were performed to analyze the difference in protein concentration, formation of aggregates, stability and transduction ability among the two sets of each purified protein. The results indicate a significant reduction in aggregates formed upon supplementation with L-Arginine as evident from the reduced particle diameter of the proteins. Furthermore, this also correlated with the enhanced cell transduction ability of the proteins when stored with the addition of L-Arginine, confirming its role in mitigating the concern of protein loss and aggregation during storage. Overall, the enhanced stability of recombinant proteins brought about by the inclusion of L-Arginine allows long-term storage of large quantities of proteins, enabling their use in future reprogramming experiments, thereby generating integration-free functional cardiomyocytes by the direct reprogramming approach.
+Keywords: Cardiomyocytes, Direct cardiac reprogramming, cardiovascular diseases, recombinant proteins
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Atreyee Borthakur, atreyee@iitg.ac.in, Research Scholar, Dept of BSBE, IIT Guwahati
+Author 2: Subramanian V, subramanian.v@iitg.ac.in, MTech student, IIT Guwahati
+Author 3: Kanish Nareen V, v.kanish@iitg.ac.in, MTech student, Dept of BSBE, IIT Guwahati
+Author 4: Dr Rajkumar P Thummer, rthu@iitg.ac.in, Assistant Professor, Dept of BSBE, IIT Guwahati
+
+Corresponding Author: Dr Rajkumar P Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Atreyee Borthakur, atreyee@iitg.ac.in, Research Scholar, Dept of BSBE, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 08:40:57

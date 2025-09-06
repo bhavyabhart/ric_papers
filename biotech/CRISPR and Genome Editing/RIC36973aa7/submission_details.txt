@@ -1,0 +1,24 @@
+Application ID: RIC36973aa7
+Title: Targeting Paralog Networks in diseases using Next-generation CRISPR Tools
+Abstract: Paralogous genes create complex networks that provide genetic robustness. These genes evolve from common ancestors and can be redundant in most of their cellular functions. Disease often arises when this conditional redundancy is lost, frequently through mechanisms like haploinsufficiency, paralog-specific mutations and altered regulation. This is exemplified in cancers driven by the loss of one paralog, creating a therapeutic vulnerability in its partner. Several gene pairs have been recognised in such paralog-specific synthetic lethal interactions, definitively identified through CRISPR-Cas9 screening. These include paralogs like SMARCA2-SMARCA4, TUBB-TUBB4B and ARID1A-ARID1B.  Similarly, in Parkinson's disease, CRISPR models have elucidated the redundant yet distinct roles of the PRKN and PINK1 paralogs. This review explores how such next-generation CRISPR tools are revolutionising the study and therapeutic targeting of these paralog networks. We detail the potential of precision editors—base editing and prime editing—to correct pathogenic point mutations without double-stranded breaks, a vital strategy for restoring paralog function. Furthermore, we examine how CRISPR interference/augmentation (CRISPRi/a) can modulate gene expression to probe network dynamics. The application of CRISPR-based diagnostics for paralog-specific disease detection is also discussed. Reciprocal with the manifold advantages, we also address the inherent challenges of these approaches. By integrating these advancements, this review highlights the path toward novel network-based therapeutics, framing next-generation CRISPR tools as the key to understanding, diagnosing, and treating diseases rooted in the complexities of paralog biology.
+Keywords: Paralogs, CRISPR, Neurodegenerative disorders, Cancer
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ayushi Rehman, ayushirehman@iitg.ac.in, PhD Student, Department of BSBE, IIT Guwahati
+Author 2: Dr. Kusum K. Singh, kusumsingh@iitg.ac.in, Assistant Professor, Department of BSBE, IIT Guwahati
+
+Corresponding Author: Dr. Kusum K. Singh (kusumsingh@iitg.ac.in)
+
+--- Presenter ---
+Ayushi Rehman, ayushirehman@iitg.ac.in, PhD Student, Department of BSBE, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 17:03:32

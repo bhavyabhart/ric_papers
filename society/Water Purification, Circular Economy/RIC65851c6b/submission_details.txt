@@ -1,0 +1,19 @@
+Application ID: RIC65851c6b
+Title: Optimized Pyrolysis of Bael Fruit for Enhanced Pollutant and Dye Removal and Assessment of Its Residual Energy Value
+Abstract: Globally, industrial dye pollution contributes more than 80,000 tons annually, with 10–20% losses occurring during the dyeing process (Ahmad et al., 2014). These persistent discharges disrupt aquatic life and pose severe health hazards. Conventional treatments like coagulation–flocculation and membrane separation are expensive and inefficient for certain dyes. Adsorption using biochar offers a low cost, eco friendly alternative. I selected bael fruit shells, an abundant agro-waste, for biochar production. 
+Keywords: Biochar, Bael fruit shell, Proximate analysis, Pyrolysis, Dye removal, Wastewater treatment, Energy recovery
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: ajay kumar kushwaha, 24mt0031@iitism.ac.in, student, IIT ISM DHANBAD
+Author 2: barun kumar nandi, barun@iitism.ac.in, Professor, IIT ISM DHANBAD
+
+Corresponding Author: barun kumar nandi (barun@iitism.ac.in)
+
+--- Presenter ---
+ajay kumar kushwaha, 24mt0031@iitism.ac.in, student, IIT ISM DHANBAD
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 05:20:59

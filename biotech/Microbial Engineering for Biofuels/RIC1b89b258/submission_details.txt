@@ -1,0 +1,19 @@
+Application ID: RIC1b89b258
+Title: Cloning, expression and biochemical characterization of an obligate chitobiohydrolase of glycosyl hydrolase family 18 from Acetivibrio clariflavus 
+Abstract: In this study, chitobiohydrolase belonging to glycoside hydrolase (GH) family 18 (AcGH18A-Ctbh) from thermophilic bacterium Acetivibrio clariflavus DSM 19732 was cloned in pET-28a (+) vector. The recombinant protein was purified using immobilized metal-ion affinity chromatography (IMAC)-Nickel Nitrilotriacetic acid (Ni-NTA) and analyzed using 14% (w/v) SDS-PAGE that showed a single homogeneous band of purified protein of molecular size, ~43 kDa. Purified AcGH18A-Ctbh (30 µg.ml-1) hydrolyzed 10 mg.ml-1 of colloidal shrimp shell chitin and colloidal crab shell chitin with a specific activity of 13.9 ± 0.01 U mg-1 and 1.37 ± 0.1 U mg-1, respectively, within 15 min at 50⁰C. 
+Keywords: Shrimp, Chitin, chitosan, chitooligosaccharides, glycoside hydrolase
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ashwani Kumar Verma, v.ashwani@iitg.ac.in, Ph.D student, Indian Institute of Technology, Guwahati
+Author 2: Arun Goyal, arungoyl@iitg.ac.in, Professor, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Arun Goyal (arungoyl@iitg.ac.in)
+
+--- Presenter ---
+Ashwani Kumar Verma, v.ashwani@iitg.ac.in, Ph.D student, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 16:46:09

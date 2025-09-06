@@ -1,0 +1,19 @@
+Application ID: RIC64403734
+Title: Cloning, expression, purification and biochemical characterization of a novel dextranase (BtGH66) from Bacteroides thetaiotaomicron VPI-5482 for environmental biofilm control
+Abstract: Dextranase is a highly specific glycoside hydrolase enzyme that catalyzes the breakdown of dextran. Dextran is a complex branched polysaccharide mainly composed of α-1,6-glycosidic-linked D-glucose units forming a linear backbone, with about 5% branching through α-1,3 linkages. It commonly occurs in microbial biofilms and dental plaque, making dextranase valuable for applications in oral health, biotechnology and environmental remediation. Its key applications include disrupting dextran-based biofilms that contribute to dental plaque and biofilm-associated infections on medical devices, which often resist traditional treatments. Additionally, dextranases can produce prebiotic oligosaccharides that support functional food development and promote gut health. Its specificity for dextran also facilitates targeted drug delivery systems, where dextran-based carriers are selectively degraded in the colon. This study aims to clone a novel gene encoding dextranase from glycoside hydrolase family 66 (Gene ID: AAO78193.1) derived from Bacteroides thetaiotaomicron VPI-5482 (BtGH66), a well-known gut microbe with a robust capability to degrade complex polysaccharides. Multiple sequence alignment revealed conserved key catalytic residues Glu353 and Asp290, suggesting structural and functional similarity with already characterised GH66 dextranase from Flavobacterium johnsoniae and Thermoanaerobacter pseudethanolicus. The gene was amplified by PCR, with an annealing temperature of 60°C, showing desired amplification at 1.7 kb and will be cloned into the pET28a(+) vector using NheI and XhoI restriction enzymes for high-level recombinant expression in Escherichia coli BL21 cells. Following the expression, BtGH66 will be purified using Ni-NTA chromatography and its activity will be assessed on various dextran substrates. Structural characterization will include 2D and 3D modeling and physical techniques such as small-angle X-ray scattering (SAXS) to reveal the enzyme’s catalytic mechanism and active site structure. This thorough biochemical, structural and functional analysis aims to evaluate the efficiency of BtGH66, its substrate specificity and stability, advancing its application to environmental biofilm control and broader biotechnology fields.
+Keywords: Dextran, Biofilm Disruption, Glycoside Hydrolase Family 66, Polysaccharide Degradation, Enzyme Characterization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Tiyasa Bhuniya, tiyasa.bhuniya@iitg.ac.in, Ph.D, IIT Guwahati
+Author 2: Arun  Goyal, arungoyl@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Tiyasa Bhuniya (tiyasa.bhuniya@iitg.ac.in)
+
+--- Presenter ---
+Tiyasa Bhuniya, tiyasa.bhuniya@iitg.ac.in, Ph.D, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 10:49:05

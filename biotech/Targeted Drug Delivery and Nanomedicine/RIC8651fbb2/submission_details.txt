@@ -1,0 +1,19 @@
+Application ID: RIC8651fbb2
+Title: From Passive to Active Droplet Splitting in Lab-on-a-Chip Platforms
+Abstract: Droplet splitting refers to the process of dividing a single or a series of mother droplets into two or more daughter droplets of defined volume ratios, which is essential for sample dilution, multiplexed assays, parallel processing, and reaction scalability within confined microfluidic environments. In lab-on-a-chip platforms, especially those tailored for cell analysis, antibody discovery, and emulsification, the ability to precisely control droplet splitting enhances operational capabilities, flexibility, and experimental throughput. In this thesis presentation, we demonstrate passive and active approaches for droplet splitting, highlighting their potential for seamless integration into practical droplet-based microfluidic systems
+Keywords: Droplet, microfluidic systems, active and passive strategies, Lab-on-a-Chip systems
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dhruvkumar H. Wankawala, dhruvkumar@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Pranab Kumar Mondal, pranabm@iitg.ac.in, Associate Professor, IIT Guwahati
+
+Corresponding Author: Dhruvkumar H. Wankawala (dhruvkumar@iitg.ac.in)
+
+--- Presenter ---
+Dhruvkumar H. Wankawala, dhruvkumar@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 14:09:11

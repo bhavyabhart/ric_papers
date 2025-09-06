@@ -1,0 +1,23 @@
+Application ID: RIC50d197d1
+Title: Plant-extract hydrogel for effective wound healing: Animal model studies 
+Abstract: Wound healing is a complex process that involves hemostasis, inflammation, proliferation, and remodeling of the damaged tissue. Ayurvedic drugs have been used for centuries to treat various ailments, including wounds. In this study, a biodegradable polymer hydrogel has been developed by incorporating Panchavalkala, an age-old compound drug having wound-healing potential. Its physicochemical, biocompatibility, anti-bacterial, and wound healing properties have been investigated through in vitro and in vivo experiments. The gel exhibits sustained in vitro release of Panchavalkala till 77 hrs. and good adhesion to the wound site. The in vitro anti-bacterial assay with S. aureus and E. coli has confirmed its antibacterial effectiveness. The in vitro biocompatibility and cytotoxicity of the formulated gel were evaluated using the NIH-3T3 cell line, which reveals that the gel is biocompatible and shows no toxicity towards cells up to 3 days. The hydrogel has shown accelerated wound closure within 18 days in contrast to 24 days (for the control group), decreased inflammation, as demonstrated by TNF-α immunohistochemistry, and revealed no damage to major organs in vivo, as confirmed through histopathology. The clinical trial studies (disbudding experiment) on large animals also demonstrated promising results showing rapid healing of wounds compared to conventional medicine. In contrast, naturally generated wounds have also been cured with hydrogel with different healing kinetics, primarily based on wound size, position, and level of infection. The results suggest that the biodegradable gel comprising the ayurvedic drug is a promising alternative for wound healing.
+Keywords: Panchavalkala; Guar gum; Hydrogel; Wound healing; In vivo studies; Clinical trial.
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.cej.2025.163131
+
+--- Authors ---
+Author 1: Pralay Maiti, pmaiti.mst@itbhu.ac.in, Professor, IIT(BHU)
+Author 2: Avishek Mallick Choudhury, avishekmchoudhury.rs.mst21@itbhu.ac.in, PhD Scholar, IIT(BHU)
+Author 3: Subham Sekhar Mandal, subhamsekharmandal.rs.mst21@itbhu.ac.in, PhD Scholar, IIT(BHU)
+Author 4: Naresh Kumar Singh, naresh2101@gmail.com, Professor, BHU
+Author 5: Manoranjan Sahu, msahuvns@gmail.com, Professor, BHU
+
+Corresponding Author: Pralay Maiti (pmaiti.mst@itbhu.ac.in)
+
+--- Presenter ---
+Avishek Mallick Choudhury, avishekmchoudhury.rs.mst21@itbhu.ac.in, PhD Scholar, IIT(BHU)
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 06:18:51

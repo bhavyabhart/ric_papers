@@ -1,0 +1,20 @@
+Application ID: RICb3401cc8
+Title: First-Principles Studies on Dioxin and Furan Formation from Organic Halides: Mechanisms, Inhibition, and Prevention Strategies
+Abstract: This work presents a first-principles study of dioxin formation, inhibition, and detection. Formation pathways of TCDD from TCP were compared, with radical routes most kinetically favored above 900 K. Silver chloride (AgCl) was introduced as a selective inhibitor, forming stable σ/π complexes that raise activation barriers relative to CuCl, delaying condensation despite thermodynamic favorability. Gibbs free energy and NBO analyses highlight AgCl’s Lewis acidity in stabilizing intermediates and suppressing radical chemistry. Extension to lower chlorophenols confirmed mechanistic generality, while biphenylene monolayers—particularly Sc-decorated—emerged as promising TCDD sensing platforms.
+Keywords: Reaction mechanisms, Dioxin inhibition, Thermodynamic-kinetic analysis, Metal Decoration, Biphenylene
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+Author 2: Gopal Pugazhenthi, pugal@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+Author 3: Tamal Banerjee, tamalb@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+
+Corresponding Author: Tamal Banerjee (tamalb@iitg.ac.in)
+
+--- Presenter ---
+Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-03 19:50:09

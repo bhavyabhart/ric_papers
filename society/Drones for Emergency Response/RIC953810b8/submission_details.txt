@@ -1,0 +1,26 @@
+Application ID: RIC953810b8
+Title: Preliminary analysis of Blended Wing Body UAV
+Abstract: The Unmanned aerial vehicle (UAV) market is rapidly growing, and it is expected to triple in the 21st century from the current annual $4 billion to $14 billion . One of the most efficient configurations is the Blended-Wing Body (BWB). It has numerous advantages like less fuel consumption, large internal volume, high Aerodynamic efficiency, elliptic lift distribution, and lower operating expenses than traditional design . 
+In this paper a small BWB UAV configuration is modelled using Open VSP. Later Aerodynamic analysis is carried out using XFLR. The result is that the BWB UAV satisfies the required Aerodynamic requirements efficiently.
+
+Keywords: Blended Wing, Unmanned Aerial Vehicle, Configuration layout. 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1:                                     Reni Varghese , vreni@iitg.ac.in, PhD Student, IITG
+Author 2: Santosha Kumar Dwivedy, dwivedy@iitg.ac.in, Professor, IITG
+
+Corresponding Author: Santosha Kumar Dwivedy (dwivedy@iitg.ac.in)
+
+--- Presenter ---
+                                    Reni Varghese , vreni@iitg.ac.in, PhD Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 12:49:00

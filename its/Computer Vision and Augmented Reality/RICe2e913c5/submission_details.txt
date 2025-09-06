@@ -1,0 +1,18 @@
+Application ID: RICe2e913c5
+Title: Testing
+Abstract: This is a test file.
+Keywords: tetsing, file, working
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sunya, psunya101@gmail.com, Student, iitg
+
+Corresponding Author: Sunya (psunya101@gmail.com)
+
+--- Presenter ---
+Sunya, psunya101@gmail.com, Student, iitg
+
+Mode of Presentation: oral
+Submitted At: 2025-08-19 13:36:23

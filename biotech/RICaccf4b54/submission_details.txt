@@ -1,0 +1,19 @@
+Application ID: RICaccf4b54
+Title: Comparative Mechanisms of Bicarbonate Uptake in Chlamydomonas reinhardtii, Chlorella sp. FC2 IITG and Porphyridium purpureum 
+Abstract: This study compares bicarbonate uptake in three microalgae-Chlamydomonas reinhardtii, Chlorella sp. FC2 IITG, and Porphyridium purpureum. By integrating uptake kinetics, growth analysis, and pH behavior, it reveals species-specific adaptations in bicarbonate utilization. Distinct affinities and capacities align with differences in transporter systems and gene regulation under varying inorganic carbon conditions. The results highlight both conserved and unique mechanisms, reflecting evolutionary diversity in carbon acquisition strategies. These insights advance understanding of microalgal carbon physiology and offer potential for optimizing carbon fixation in biotechnology and enhancing resilience to fluctuating environmental carbon levels.
+Keywords: Bicarbonate assimilation, Microalgae, Carbon-concentrating mechanism (CCM), NMR spectroscopy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Pranjit Kumar Bora, pranjitbora23@rnd.iitg.ac.in, IPDF, Indian Institute of Technology Guwahati
+Author 2: Himanshu Singh, singh@iitg.ac.in, Assistant professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Himanshu Singh (singh@iitg.ac.in)
+
+--- Presenter ---
+Pranjit Kumar Bora, pranjitbora23@rnd.iitg.ac.in, IPDF, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 10:37:46

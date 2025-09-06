@@ -1,0 +1,25 @@
+Application ID: RICeb480005
+Title: Coins to Conversation: A Tangible AAC Device for Resource-Constrained Settings
+Abstract: Children with communication disabilities, such as those diagnosed with Cerebral Palsy or Down Syndrome, often possess average to above-average cognitive abilities but are severely limited in their ability to express needs, thoughts, or emotions due to motor or speech impairments. This expressive gap can lead to chronic frustration, behavioral issues, and missed developmental opportunities—not because of a lack of understanding, but because of the absence of accessible tools that allow them to communicate effectively. While Augmentative and Alternative Communication (AAC) systems exist, many are either too cognitively complex for early users or fail to provide real-time, meaningful feedback to caregivers and therapists. They are also often expensive and inclusive making accessibility to these solutions by all income groups difficult to achieve. This thesis presents a novel solution in the form of a wearable communication system designed for early-stage, pre-verbal communicators. The system includes a wrist-worn detector band and a set of intuitive communication coins, each representing a core need such as hunger, thirst, pain, or comfort. When a child places a coin on the device, it instantly transmits a notification to a caregiver-facing mobile application, creating a simple, reliable communication pathway. The initial set includes seven fundamental needs and is designed to scale as therapy progresses. The mobile app offers more than notifications—it includes real-time monitoring, historical trend analysis, physiological data integration, and AI-powered behavioral insights. Analytics features track coin usage frequency, caregiver response times, and spontaneous versus prompted communication patterns, providing actionable insights that align with therapy goals. As the child progresses toward natural speech and gestures, the system also helps monitor dependency reduction on coin-based tools, supporting the transition to more organic communication. This work  aims to bridge the expressive gap by combining tangible, child-friendly tools with a powerful, insight-driven caregiver platform—enhancing both everyday interaction and long-term therapeutic
+Keywords: AAC, communication aid, co-design, resource-constrained
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mahima Prasanna, Mahima Prasanna, Student, IITG
+Author 2: Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+Author 3: Dr  Shakuntala Acharya, shakuntala.a@iitg.ac.in, Asst Professor, IITG
+
+Corresponding Author: Kavyashree Venkatesh (v.kavyashree@iitg.ac.in)
+
+--- Presenter ---
+Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:09:15

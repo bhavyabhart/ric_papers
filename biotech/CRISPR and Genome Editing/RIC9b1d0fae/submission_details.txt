@@ -1,0 +1,20 @@
+Application ID: RIC9b1d0fae
+Title: Multi-layered Approaches to Enhance Safety in iPSC-Derived β-Cell as Cell Based Therapy for Diabetes
+Abstract: Diabetes Mellitus affects approximately 589 million people worldwide, causing 3.4 million deaths annually due to β-cell dysfunction and disrupted glycemic control. Current insulin replacement therapies require lifelong dependence. Advances in stem cell biology enable reprogramming of pluripotent cells into functional insulin-producing β-cells, offering a promising route to restore endogenous insulin secretion. However, residual undifferentiated cells pose teratoma risks, limiting clinical translation. This review highlights innovative safety strategies for iPSC-derived β-cells, including integration-free reprogramming, marker-based sorting, selective cell elimination using small molecules and antibodies, genome editing, and hypoimmune engineering, forming a comprehensive framework to advance safe, effective diabetes cell therapy.
+Keywords: Cell therapy, Diabetes Mellitus, induced pluripotent stem cells, β-cells
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dhaya Shankaran P, p.dhaya@iitg.ac.in, M.Tech Student, Indian Institute of Technology, Guwahati, India
+Author 2: Naveen Raj, naveenraj@iitg.ac.in, Research Scholar, Indian Institute of Technology, Guwahati, India
+Author 3: Rajkumar P. Thummer, rthu@iitg.ac.in, Assistant Professor, Indian Institute of Technology, Guwahati, India
+
+Corresponding Author: Rajkumar P. Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Dhaya Shankaran P, p.dhaya@iitg.ac.in, M.Tech Student, Indian Institute of Technology, Guwahati, India
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 15:37:37

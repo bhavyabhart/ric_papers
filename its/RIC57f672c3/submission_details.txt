@@ -1,0 +1,44 @@
+Application ID: RIC57f672c3
+Title: Antahsagari: A Vision-Enabled ROV for River Exploration
+Abstract: Underwater ecosystems such as rivers, lakes, and reservoirs remain among the least explored natural environments, despite their ecological and infrastructural importance. Exploration is constrained by challenges such as high hydrostatic pressure, water leakage into electronic compartments, instability in dynamic flow conditions, and poor visibility due to limited lighting. Traditional diving-based inspection is hazardous, costly, and time-intensive, creating the need for safe, affordable, and adaptive alternatives. Remotely Operated Vehicles (ROVs) provide a practical solution, enabling efficient exploration and data collection in harsh aquatic environments.
+
+The Antahsagari project addresses these challenges by developing a cost-effective and modular ROV platform. Through iterative prototyping, the design has evolved into Antahsagari 3.0, optimized for exploration of the Brahmaputra River and similar environments. The vehicle integrates pressure, temperature, and leak sensors with a tilt-enabled camera and subsea lights for enhanced awareness. Navigation is powered by ArduSub, while a Raspberry Pi companion computer manages telemetry, communication, and video streaming via QGroundControl. A thruster-based propulsion system ensures maneuverability, and acrylic housing protects against underwater stresses.
+
+The blueprint of our research consists of the following completed steps:
+
+We designed a streamlined ROV body using acrylic material to minimize drag and protect electronics from water pressure [1].
+
+We implemented ArduSub-based control integrated with QGroundControl for navigation, mission planning, and telemetry monitoring [3].
+
+We incorporated SITL simulation environments to validate algorithms and mission strategies prior to deployment.
+
+We integrated image detection techniques to identify underwater objects and improve real-time decision-making [2].
+
+We extended its applications to dam and pipeline inspection, seafloor surveys, and object recovery, reducing risks to divers.
+
+Through Antahsagari, we present a versatile and indigenous underwater robotic platform that advances ecosystem monitoring, resource management, and infrastructure safety.
+Keywords: Underwater exploration, Remotely Operated Vehicle (ROV), Antahsagari, Brahmaputra river, ArduSub, QGroundControl, Raspberry Pi, SITL simulation, image detection, dam inspection, pipeline inspection, underwater robotics
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Moni Praneeth Chodabattula, p.chodabattula@iitg.ac.in, Project Lead, Indian Institution of Technology Guwahati
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+Author 5: None, None, None, None
+Author 6: None, None, None, None
+
+Corresponding Author: Moni Praneeth Chodabattula (p.chodabattula@iitg.ac.in)
+
+--- Presenter ---
+Moni Praneeth Chodabattula, p.chodabattula@iitg.ac.in, Project Lead, Indian Institution of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 17:44:53

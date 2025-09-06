@@ -1,0 +1,21 @@
+Application ID: RIC0b9dd888
+Title: Dripping to Jetting Transition in Coflowing Streams: An Experimental Study with Dilute Polymer Solutions
+Abstract: The dripping–jetting transition in coflowing liquid streams plays a key role in controlling droplet generation and flow stability. While well understood for Newtonian fluids, the effect of dilute polymer solutions remains less explored. We experimentally investigate this transition and show that polymer-induced elasticity shifts the critical conditions and delays the onset of jetting. At higher flow rates, elastic stresses promote elongated filament formation before breakup. These findings demonstrate how dilute polymers can be used to tune droplet and jet dynamics, with applications in emulsification, inkjet printing, and microfluidic devices.
+Keywords: Dripping–jetting transition; Coflowing streams; Dilute polymer solutions; Viscoelasticity; Microfluidics; Droplet formation; Jet breakup; Capillary instability
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Harsit Panigrahi, p.harsit@iitg.ac.in, MTech Student, Department of Chemical Engineering, Indian Institute of Technology, Guwahati-781039, India
+Author 2: Saurabh Dubey, saurabh.dubey@iitg.ac.in, Research Scholar, Centre for Nanotechnology, Indian Institute of Technology, Guwahati-781039, India
+Author 3: Dipankar Bandyopadhyay, dipban@iitg.ac.in, Professor, Department of Chemical Engineering & Centre for Nanotechnology, Indian Institute of Technology, Guwahati-781039, India
+Author 4: Omkar Suresh Deshmukh, o.deshmukh@iitg.ac.in, Assistant Professor, Department of Chemical Engineering, Indian Institute of Technology, Guwahati-781039, India
+
+Corresponding Author: Omkar Suresh Deshmukh (o.deshmukh@iitg.ac.in)
+
+--- Presenter ---
+Harsit Panigrahi, p.harsit@iitg.ac.in, MTech Student, Department of Chemical Engineering, Indian Institute of Technology, Guwahati-781039, India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:42:50

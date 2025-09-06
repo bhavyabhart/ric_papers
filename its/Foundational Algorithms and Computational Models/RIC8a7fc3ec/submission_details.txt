@@ -1,0 +1,19 @@
+Application ID: RIC8a7fc3ec
+Title: Robustly Modeling the Volatility Smile with a Weak Galerkin Approach to the Constant Elasticity of Variance PDE
+Abstract: The Constant Elasticity of Variance (CEV) model is a crucial extension of the Black-Scholes framework, capable of capturing the market's volatility smile. However, its governing partial differential equation presents significant numerical challenges due to a degenerate diffusion term, which can cause instabilities in standard solvers. This work introduces a robust Weak Galerkin (WG) finite element method to accurately solve the CEV option pricing equation. The proposed scheme demonstrates excellent stability and high accuracy, effectively handling the model’s mathematical difficulties. Numerical results confirm the method's capability to produce smooth, reliable option prices, establishing it as a powerful tool.
+Keywords:  CEV Model, Weak Galerkin, Finite Element Method, Option Pricing, Computational Finance.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sachin Kumar, sachinkumar@iitg.ac.in, PhD, IIT Guwahati
+Author 2: Srinivasan Natesan, natesan@iitg.ac.in, Professor, Department of Mathematics, IIT Guwahati
+
+Corresponding Author: Sachin Kumar (sachinkumar@iitg.ac.in)
+
+--- Presenter ---
+Sachin Kumar, sachinkumar@iitg.ac.in, PhD, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-31 11:52:19

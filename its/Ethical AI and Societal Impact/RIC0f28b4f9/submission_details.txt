@@ -1,0 +1,23 @@
+Application ID: RIC0f28b4f9
+Title: The Causal Effect of Human-AI Interaction on Emotional Well-Being Among Young Adults: A Cross-Sectional Study
+Abstract: This study aims to assess the causal effect relationship between human-AI interaction and emotional well-being in young adults. With the rising integration of AI technologies in daily life, understanding how these interactions influence emotional states is critical. Using a convenience sample of young adults, data will be collected through a structured questionnaire measuring frequency and quality of AI interaction alongside validated emotional well-being scales. The study will employ statistical methods to explore causal associations and potential mediating factors. Findings are expected to contribute to psychological science by clarifying the impact of AI engagement on mental health among youth.
+Keywords: Human AI Interaction, Emotional Well-being, Causal- effect relationship, Young Adults
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sana Qazi, psychesana@gmail.com, Student, Psychology Graduate
+
+Corresponding Author: Sana Qazi (psychesana@gmail.com)
+
+--- Presenter ---
+Sana Qazi, psychesana@gmail.com, Student, Psychology Graduate
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 05:46:17

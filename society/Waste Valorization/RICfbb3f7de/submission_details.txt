@@ -1,0 +1,23 @@
+Application ID: RICfbb3f7de
+Title: The Role of Circular Economy in Transforming Waste Management Practices
+Abstract: The generation of waste has been escalating at an alarming rate all over the world. By 2050, the total generated waste is expected to reach 3.4 billion ton globally i.e. a 69% increase from 2016 with increase in GDP and population. The population rise, infrastructural advancement, industrial expansion and unlimited human wants, altogether contribute to the rapidly rising waste generation. As India is a densely populated country, the total waste generated is more than 168,403.24 TPD (ton per day) which makes India, the 7th ranking country in SWG (solid waste generation) globally (1). Therefore, the ultimate goal is to reduce the waste generation by actively promoting incorporation of circular economy and waste valorization. “Circular economy (CE) is a sustainable development strategy that is being proposed to tackle urgent problems of environmental degradation and resource scarcity. CE’s 3R principles are to reduce, reuse and recycle materials” (2). Waste valorization is the process of transforming waste materials into useful products or energy, promoting resource recovery and a circular economy (3). Thus, circular economy and waste valorization go hand in hand. This paper further expands on how promoting circular economy can lead to more responsible innovations, by focusing on the 3R principles, thus decreasing the amount of waste produced. The paper also discusses different examples that help expand one’s views on the topic, coupled with some everyday examples that are followed in many Indian households. For example, zero waste management practices followed by the BSP(Bhilai Steel Plant). Also, there will be discussion about the need to incorporate practices of circular economy in certain industries. References • Dr. Goel Young Professional NITI Aayog and Mr. Mishra Advisor(Environment and Water Vertical) NITI Aayog, Achieving Circular Economy in Residual Waste Management • Almas Heshmati (2015), A Review of the Circular Economy and its Implementation •ScienceDirect
+Keywords: Circular Economy, Waste Management, Waste Valorization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: SAKSHI CHOUDHARY, sakshi.choudhary@op.iitg.ac.in, Student, Department of Mehta Family School of Data Science and Artificial Intelligence, Indian Institute of Technology, Guwahati
+
+Corresponding Author: SAKSHI CHOUDHARY (sakshi.choudhary@op.iitg.ac.in)
+
+--- Presenter ---
+SAKSHI CHOUDHARY, sakshi.choudhary@op.iitg.ac.in, Student, Department of Mehta Family School of Data Science and Artificial Intelligence, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:15:26

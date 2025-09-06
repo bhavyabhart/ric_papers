@@ -1,0 +1,25 @@
+Application ID: RICe1389fee
+Title: Progress and Perspectives on the Use of Silica Nanoparticles in Recycled Aggregate Concrete
+Abstract: Cement production is widely recognized as one of the leading contributors to global carbon dioxide emissions, posing serious environmental challenges and accelerating climate change. To address this issue, partial replacement of cement with nanomaterials such as silica nanoparticles has emerged as a sustainable solution. Due to their high surface area and pozzolanic reactivity, silica nanoparticles not only reduce cement demand but also improve the mechanical performance and durability properties of concrete. In parallel, the construction sector faces another critical challenge in the form of construction and demolition (C&D) waste, which is generated in enormous quantities each year and is often discarded as non-useful material. Effective utilization of this waste as recycled aggregates provides an opportunity to reduce the dependence on natural aggregates while ensuring comparable structural and durability performance of concrete. The combined application of silica nanoparticles as a cement substitute and C&D waste as recycled aggregates offers a promising approach for the development of sustainable concrete. This integrated strategy not only minimizes carbon emissions and conserves natural resources but also addresses solid waste management issues. Overall, such practices contribute significantly towards achieving sustainable development goals while ensuring the production of high-performance, eco-efficient concrete.
+Keywords: Silica nanoparticles, Recycled aggregate, Recycled aggregate concrete, Sustainable Concrete, Sustainable development goals  
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: Sneha Singh, sneha.singh104@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Pritam Dey, pritamdey22@rnd.iitg.ac.in, IPDF, IIT Guwahati
+Author 3: Ramagopal Uppaluri, ramgopalu@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Ramagopal Uppaluri (ramgopalu@iitg.ac.in)
+
+--- Presenter ---
+Pritam Dey, pritamdey22@rnd.iitg.ac.in, IPDF, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 17:00:22

@@ -1,0 +1,27 @@
+Application ID: RIC6693edb1
+Title: Modeling and Experimental Investigations of a Battery Thermal Management System for Li-ion Battery Pack
+Abstract: Lithium-ion batteries (Li-ion) are widely used in electric vehicles (EVs) and gadgets requiring fast charging for ever-increasing demands. However, a high current density in a Li-ion battery causes various irreversibilities, leading to temperature rise and losses; it also reduces battery life and makes them unsafe due to the possibility of fire hazards. This work focuses on the development of a simplified yet reliable numerical model of a Li-ion battery pack to predict its operating temperature, especially under fast charging scenarios, which may cause it to abruptly heat up. The model is validated with the experimental results conducted in the laboratory, and it offers a simplified replication of a battery thermal management system (BTMS) for EVs.
+
+Firstly, an experimental setup was developed to study the thermal characteristics of 18650-type Li-ion battery cell using a charge-discharge machine, K-type thermocouples, and data acquisition system. A small battery module of 4S1P configuration (four cells in series) was fabricated in the lab for testing. The experiments were performed for 1C, 2C, 3C, and 4C charge/discharge rates under identical atmospheric temperature conditions. The surface temperature of the battery pack started from about 27°C and reached to around 30°C at 1C, and 37 °C at 2C charge rates, respectively. It was followed by the development of a simulation model of a similar battery module in MATLAB Simscape using the same battery parameters used in the experiments. The experimental results were used to train the simulation model, and the results were validated across various operating parameters. The developed simulation model was found to predict the performance of the battery module within ±5 accuracy, and can be deployed for various applications such as EVs and faster 
+Keywords: Lithium-ion battery, Battery Thermal Management System (BTMS), Fast charging, Electric vehicles, Battery safety, Thermal Runaway
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pappu Kumar, kpappu@iitg.ac.in, MSR, Indian Institute of Technology Guwahati
+Author 2: Dr. Saket Verma, saket@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+Author 3: Dr. Pankaj Kalita, pankajk@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Pappu Kumar (kpappu@iitg.ac.in)
+
+--- Presenter ---
+Pappu Kumar, kpappu@iitg.ac.in, MSR, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 18:34:31

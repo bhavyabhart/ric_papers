@@ -1,0 +1,23 @@
+Application ID: RIC16ebd905
+Title: Thermodynamic Efficiency as a First Principle for Sustainable AI: An Entropy-Energy Framework
+Abstract: This paper examines the current energy and resource crisis caused by AI, while acknowledging the thermodynamic cost of training a network. The failure of optimzations aimed at algorithms suggest that our effort is better focused on the entropy landscape of model and its learning process. We consider compression regimes and examine it with Energy–Entropy Efficiency (EEE) metric. Finally we also consider physical optimisation based on GPU hardware and possible green energy solutions like nuclear plants built solely for AI
+Keywords: Information Bottleneck, Energy–Entropy Efficiency (EEE) metric, Energy Crisis, Ecology, Thermodynamic Optimization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Arnav Ramkrishnan, arnavbarbaad@ucla.edu, Proprietor, Materials Fabrication Lab (Independent)  
+
+Corresponding Author: Arnav Ramkrishnan (arnavbarbaad@ucla.edu)
+
+--- Presenter ---
+Arnav Ramkrishnan, arnavbarbaad@ucla.edu, Proprietor, Materials Fabrication Lab (Independent)  
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:26:47

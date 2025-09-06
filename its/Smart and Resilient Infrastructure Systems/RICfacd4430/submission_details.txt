@@ -1,0 +1,26 @@
+Application ID: RICfacd4430
+Title: The Generalization Challenge in Deepfake Forensics: A Review of Detection Paradigms
+Abstract: The rapid evolution of deep learning-based generative models has made deepfakes one of the most pressing challenges in digital security. These ultra-realistic synthetic or manipulated media threaten public trust, creating an ongoing “arms race” between increasingly sophisticated generative models and forensic detection systems. A central challenge is generalization—the ability of detectors to maintain accuracy when faced with previously unseen manipulation techniques. Early research focused on convolutional neural network (CNN) architectures that identified visual artifacts from specific forgery methods. While effective against the manipulations of their time, such models were brittle and often failed when confronted with forgeries created using new techniques. This problem became more pronounced with the rise of diffusion models, which produce more realistic and less predictable artifacts. Benchmarks have consistently shown a sharp decline in the performance of traditional detectors against these new-generation forgeries. To address this, researchers have developed both data-centric and model-centric strategies. Data-centric approaches include synthetic augmentation of training sets to expose detectors to greater forgery diversity, as well as curated paired datasets that force models to learn subtle distinctions between real and fake. Model-centric methods focus on architectures that can disentangle forgery-specific features from content, or leverage reconstruction-based detection to reveal manipulation inconsistencies. More recently, the field has embraced large-scale pre-trained foundation models, particularly vision-language models, which allow detectors to function as anomaly detectors against a broader conceptual understanding of visual reality. Looking ahead, deepfake forensics is shifting from narrow accuracy gains toward robust real-world deployment. Key research frontiers include explainability, ensuring that detectors provide interpretable evidence; fairness, addressing demographic biases that can undermine reliability; and multimodality, extending detection beyond visuals to audio-visual forgeries. Together, these trends signal a transition toward detection systems that are not only accurate but also transparent, fair, and adaptable to evolving generative threats
+Keywords: Deepfake forensics, Generalization crisis, GANs, Deepfake detection, Multimodal detection
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dr. Pallavi Khatri, pallavi.khatri.cse@itmuniversity.ac.in, Professor, Department of CSA, ITM University, Gwalior
+Author 2: Abhishek Rajawat, abhisheksinghrajawat6261@gmail.com, Student, Department of CSA, ITM University, Gwalior
+Author 3: Krish Kushwaha, krishk7415@gmail.com, Student, Department of CSA, ITM University, Gwalior
+Author 4: Nishant Rajput, nishantrajput586miss.bhutta8@gmail.com, Assistant Professor, Department of CSA, ITM University, Gwalior
+
+Corresponding Author: Dr. Pallavi Khatri (pallavi.khatri.cse@itmuniversity.ac.in)
+
+--- Presenter ---
+Abhishek Rajawat, abhisheksinghrajawat6261@gmail.com, Student, Department of CSA, ITM University, Gwalior
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:42:43

@@ -1,0 +1,20 @@
+Application ID: RICdbdbfd8f
+Title:  Synergistic Effect of Carvacrol Nanoemulsion-Enriched Biopolymer Coatings and Vacuum Packaging on the Shelf Life and Quality of Fresh Chicken and Pork
+Abstract: This study evaluates edible coatings made from chitosan, gelatin, Aloe vera gel, and carvacrol nanoemulsion (CNE) for preserving fresh chicken and pork under vacuum packaging at 4 °C. Among five formulations, CH/GL/AVG/CNE-2 showed optimal performance, reducing microbial loads by 2–3 log CFU/g and delaying TVB-N and TBA increases. It extended shelf life by 40% (chicken) and 100% (pork). CNE incorporation enhanced UV-barrier, antioxidant activity, and coating stability. These natural, nano-enhanced films present a promising alternative to synthetic preservatives for improving meat safety and storage.
+Keywords: Biopolymer coating, Carvacrol nanoemulsion, Edible coating, Meat preservation, Vacuum packaging
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sweety Kalita, skalita1193@gmail.com, PhD Research Scholar, Central Institute of Technology Kokrajhar
+Author 2: Dr. Santosh Kumar, s.kumar@cit.ac.in, Associate Professor, Dr. Rajendra Prasad Central Agriculture University
+Author 3: Dr. Avik Mukherjee, ak.mukherjee@cit.ac.in, Associate Professor, Central Institute of Technology Kokrajhar
+
+Corresponding Author: Dr. Avik Mukherjee (ak.mukherjee@cit.ac.in)
+
+--- Presenter ---
+Sweety Kalita, skalita1193@gmail.com, PhD Research Scholar, Central Institute of Technology Kokrajhar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-01T14:48:04.975058

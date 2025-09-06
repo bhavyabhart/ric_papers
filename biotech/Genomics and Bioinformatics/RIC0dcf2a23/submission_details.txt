@@ -1,0 +1,21 @@
+Application ID: RIC0dcf2a23
+Title: Injury and recovery response in toxin induced biliary atresia
+Abstract: Biliary atresia (BA) is a neonatal cholangiopathy and the leading cause of pediatric liver transplantation. Prenatal exposure to environmental factors, such as toxins, has been implicated in BA pathogenesis. To investigate this, neonatal mice were administered biliatresone, a plant-derived toxin, via intraperitoneal injection, while controls received DMSO. Liver tissues collected on days 5 and 10 were subjected to RNA sequencing. Differentially expressed genes (DEGs) were identified and analysed through pathway enrichment and network approaches. Biliatresone-treated pups exhibited three outcomes: persistent jaundice, recovery, and no effect; each defined by distinct DEG signatures associated with bile metabolism, detoxification, and immune response pathways
+Keywords: Biliary atresia, Biliatresone, RNA sequencing, DEGs, Molecular pathways
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Nabanita Roy, roynita@rnd.iitg.ac.in, Post Doctoral Fellow, IIT Guwahati
+Author 2: John W Tobias, jtobias@pennmedicine.upenn.edu, Professor, University of Pennsylvania
+Author 3: Kapish Gupta, kapgupta@iitg.ac.in, Assistant Professor, IIT Guwahati
+Author 4: Rebecca G.Wells, rgwells@pennmedicine.upenn.edu, Professor, University of Pennsylvania
+
+Corresponding Author: Kapish Gupta (kapgupta@iitg.ac.in)
+
+--- Presenter ---
+Nabanita Roy, roynita@rnd.iitg.ac.in, Post Doctoral Fellow, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 16:15:48

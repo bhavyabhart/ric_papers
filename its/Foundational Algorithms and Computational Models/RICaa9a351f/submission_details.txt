@@ -1,0 +1,19 @@
+Application ID: RICaa9a351f
+Title: A Comprehensive Simulated Study of Various Ray Distributions at the Input Plane and the Corresponding Ray Patterns at Different Imaging Planes
+Abstract: The investigation of ray distributions at the entrance pupil of an optical system and their subsequent propagation to various imaging planes yields essential insights into system performance, resolution, and tolerance to aberrations. In this study, we present a detailed numerical analysis of multiple ray distributions—Gaussian, uniform, radial, and annular—at the input plane. These distributions are traced through an optical lens system, and the corresponding ray patterns are analyzed at the paraxial focus, circle of least confusion and the marginal focal region. 
+Keywords: exact ray tracing, paraxial focus, circle of least confusion, marginal focus
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Shilpa Singh, sshilpa@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Bosanta Ranjan Boruah, brboruah@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Shilpa Singh (sshilpa@iitg.ac.in)
+
+--- Presenter ---
+Shilpa Singh, sshilpa@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-02 06:47:16

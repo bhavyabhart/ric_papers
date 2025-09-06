@@ -1,0 +1,19 @@
+Application ID: RIC3bb2e694
+Title: Targeting Plasmodium falciparum Purine Nucleoside Phosphorylase (PfPNP) with Unnatural Nucleosides: A Computational Study 
+Abstract: Malaria drug development has evolved significantly over the centuries, driven by the urgent need to combat drug resistance and improve treatment efficacy.1 PfPNP is a potential target for antimalarial drug development due to its essential role in the parasite's metabolism.2 PfPNP catalyzes the phosphorolysis of purine nucleosides, such as inosine, into their respective purine base and ribose-1-phosphate.3 We have designed some nucleosides based on the PfPNP catalytic pocket so that they can show better binding than inosine and thereby disrupt the parasite's ability to salvage purines.
+Keywords: Malaria drug design, PfPNP, Unnatural nucleoside, Molecular Docking, MD simulation.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Hirak Jyoti Baishya, hjyoti@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Prof. Subhendu Sekhar Bag, ssbag75@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Hirak Jyoti Baishya (hjyoti@iitg.ac.in)
+
+--- Presenter ---
+Hirak Jyoti Baishya, hjyoti@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 18:14:56

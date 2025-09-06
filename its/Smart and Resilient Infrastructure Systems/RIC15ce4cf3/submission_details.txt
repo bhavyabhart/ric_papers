@@ -1,0 +1,27 @@
+Application ID: RIC15ce4cf3
+Title: A Real-Time Multi-Modal Data Fusion and AI-Powered Framework for Accurate Forest Fire Prediction
+Abstract: Forest fires are among the most catastrophic environmental hazards, resulting in loss of biodiversity, greenhouse gas emissions, economic loss, and severe hazards to human safety. Rising tendencies for catastrophic fire occurrences, including the 2019-2020 Australian bushfire, Amazon rainforest fires, and frequent California wildfires, present an overwhelming need for correct, real-time prediction systems. Present detection strategies involving human observation, aerial monitoring, and space-based monitoring often suffer from latency issues, sparse spatial resolutions, and exorbitant operational costs. Additionally, technology-based contemporary systems using IoT sensors, UAVs, and machine learning remain hindered by disjointed data sources and high rates of non-fire heat signatures-induced false alarms. In an attempt to curb these shortcomings, this paper suggests a real-time multi-modal data fusion and AI-enabled system for forest fire prediction. The system combines disparate data sources, including MODIS and Sentinel space imagery, aerial monitoring by drones, IoT sensors such as temperature, relative humidity, wind speed, and meteorological records via a middleware platform facilitating smooth fusion. A combined AI architecture is developed to integrate CNNs for hotspot identification using imagery, LSTM networks for the processing of time-series data reliant on sensors, and physical models for localized fire spread behavior. Dynamic fire risk maps are produced with the proposed system, updated in real-time, and displayed through a cloud-based dashboard accessible to forestry and disaster management agencies. Initial results indicate the system boosts the prediction performance substantially relative to the single-source regime, minimizes chances for agricultural and industrial heat sources-induced false positives, and compresses the detection-to-alert interval, enabling early evacuation and resource distribution. In addition, the system demonstrates its flexibility with varying geographies, facilitating transferability as well as scale. With high-level industrial applicability for government agencies, insurers, and technology providers, the study fills the gap between theoretical innovation by scholars and real-world application, advancing sustainable environmental management and international wildfire
+Keywords: Forest Fire Prediction, Multi-Modal Data Fusion, Artificial Intelligence (AI),  Early Warning Systems
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dr.Pallavi Khatri, pallavi.khatri.cse@itmuniversity.ac.in, Professor, Department of CSA, ITM University, Gwalior
+Author 2: Bhavya Bhushan, bhushanbhavya7@gmail.com, Student, Department of CSA, ITM University, Gwalior
+Author 3: Anshika, anshika.in5125@gmail.com, Student, Department of CSA, ITM University, Gwalior
+Author 4: Garvit Raj Devang, garvit2garvit@gmail.com, Student, Department of CSA, ITM University, Gwalior
+Author 5: Dr.Manali Shukla, manali.shukla.cse@itmuniversity.ac.in, Assistant Professor, Department of CSA, ITM University, Gwalior
+
+Corresponding Author: Dr.Pallavi Khatri (pallavi.khatri.cse@itmuniversity.ac.in)
+
+--- Presenter ---
+Bhavya Bhushan, bhushanbhavya7@gmail.com, Student, Department of CSA, ITM University, Gwalior
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 09:50:42

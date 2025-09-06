@@ -1,0 +1,21 @@
+Application ID: RIC185f0cc9
+Title: First principles investigation of structural, electrical, mechanical, optical and thermoelectric properties of half-Heusler semiconductor KBaAs
+Abstract: First-principles calculations using the GGA exchange-correlation functional have been performed to determine the electronic and physical properties of the KBaAs compound using Quantum ESPRESSO software. The electronic band structure reveals an indirect bandgap of 0.92 eV, further validated by the gap at the Fermi level between the conduction and valence bands in the density of states. The compound satisfies the Born-Huang elastic constant criteria, confirming its mechanical stability. Mechanical property analysis indicates that the compound is anisotropic and ductile in nature. Additionally, the absence of negative frequencies in the phonon dispersion curve confirms its dynamical stability. The compound exhibits a negative formation energy of -0.26093 eV, suggesting that experimental synthesis could be feasible in the future. Optically, it possesses a high absorption coefficient of 1.43 × 10⁸ m⁻¹ and approximately 70% reflectivity in the UV region. Furthermore, it demonstrates high optical conductivity (9.223 × 10^15 Ω⁻¹·m⁻¹) in the visible region and a refractive index of 6.95, rendering it suitable for optoelectronic applications such as solar energy harvesting, optical sensors, and photodetectors. Thermoelectric transport properties were calculated using the BoltzTraP2 code incorporated in Quantum ESPRESSO. The results reveal a high power factor (PF) of 1.75 × 10¹² W m⁻¹ K⁻² and a suppression of lattice thermal conductivity with increasing temperature, leading to enhanced thermoelectric performance. Additionally, the material exhibits a dimensionless figure of merit (ZT) of 0.7 at 1200 K, indicating its potential for high-temperature thermoelectric applications.
+Keywords: Semiconductor, Density functional theory, Anisotropic, ductile, Thermoelectric properties, Photodetectors .
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.mseb.2025.118438
+
+--- Authors ---
+Author 1: Tasso Yattung, yattungtasso77777@gmail.com, Research scholar, National Institute of Technology, Arunachal Pradesh
+Author 2: Pratap kumar swain, pratapphy200@gmail.com, Assistant professor, National Institute of technology, Arunachal Pradesh
+Author 3: Susanta Kumar Mohanta, susanta.phy@gmail.com, Assistant professor, Government college of engineering, Kalahandi, Bhawanipatna
+
+Corresponding Author: Pratap kumar swain (pratapphy200@gmail.com)
+
+--- Presenter ---
+Tasso Yattung, yattungtasso77777@gmail.com, Research scholar, National Institute of Technology, Arunachal Pradesh
+
+Mode of Presentation: oral
+Submitted At: 2025-08-07T12:03:39.865227

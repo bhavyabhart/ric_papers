@@ -1,0 +1,30 @@
+Application ID: RICda27e4d8
+Title: Designing an AI-Powered Adaptive Car Dashboard for Safer, Calmer, and More Focused Driving
+Abstract: Driving conditions change constantly  from city traffic to highways, from clear weather to rain or night driving yet most dashboards stay the same. This often leads to too much information when it’s not needed, or too little when it matters most. On top of that, drivers face stress and distraction, which directly affect focus and reaction times.
+
+Our research explores how an AI-powered dashboard can adapt not only to driving scenarios but also to the driver’s mental state. The concept combines a head-up display (HUD) with context-based interface changes and subtle AI voice tone modulation aimed at reducing stress and supporting focus.
+
+We followed a human-centered design process, starting with surveys and interviews to define three driver personas  novice, intermediate, and expert. Through scenario mapping, Wizard of Oz testing in real cars, and heat mapping, we identified the best screen zones for different kinds of information. Saliency analysis helped us decide which details should be shown on the HUD in each situation. We also studied how changing the tone of AI alerts could influence a driver’s stress levels and concentration.
+
+Early evaluations suggest that this adaptive approach makes critical alerts clearer, reduces time spent looking away from the road, and helps drivers feel calmer and more attentive. Future work will focus on building a working prototype and testing it over longer drives in real-world conditions.
+Keywords: Adaptive dashboard, AI in automotive UX, HUD, driver safety, human-centered design, driver focus, driver stress
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: Tanishka Garg, tanikshag@iitg.ac.in, Student, Department of Design, IIT Guwahati
+Author 2: Abhay Singh, abhays5002@iitg.ac.in, Student, Department of Design, IIT Guwahati
+
+Corresponding Author: Tanishka Garg (tanikshag@iitg.ac.in)
+
+--- Presenter ---
+Tanishka Garg, tanikshag@iitg.ac.in, Student, Department of Design, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-10T02:52:10.713410

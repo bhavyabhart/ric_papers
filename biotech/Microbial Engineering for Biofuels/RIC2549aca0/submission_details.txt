@@ -1,0 +1,25 @@
+Application ID: RIC2549aca0
+Title: Rate-based Kinetic Model of Microbial Callous-Growth
+Abstract: Almost all experimentally observed microbial activity data deviate from the widely used rectangular hyperbolic function of Monod or Michaelis–Menten. These deviations are frequently interpreted in terms of many inhibitory factors or enzyme complexations. In the present work, a rate-based model is proposed assuming that viable cells begin to die at higher cell concentrations due to a highly competitive environment (behaving callously). A high population density of cells is thought to be a sensible factor for the spontaneous death of cells and significantly impacts the microbial specific growth-rate. In the proposed model, four key parameters, viz., k1 (growth rate-constant), k2 (death rate-constant), m (substrate consumption coefficient), and ϕ (debris utilization factor), are evaluated by applying the Nelder-Mead (simplex) method. These four parameters describe the complete microbial growth curve, i.e., log-phase to death-phase. The proposed callous-growth model was validated with the experimental biomass vs. time data of Chaerun et al. (2004) for hydrocarbon-degrading Pseudomonas aeruginosa in a batch reactor. Baring one strain, statistical parameters R2 and RMS values were in the range of 0.9 to 0.97 and 6% to 17%, respectively. The four parameters of the model can be determined, even if variation in the substrate concentration with time is unknown.
+Keywords: Microbial Growth, Kinetics Model, Competitive Environment, Callous Growth, Cell Death, Batch Culture, Product Inhibition, Decline Phase
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+Author 2: Vineet Kumar, vineet@iitism.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology (Indian School of Mines), Dhanbad, Jharkhand, 826004 - INDIA
+Author 3: Tamal Banerjee, tamalb@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+
+Corresponding Author: Tamal Banerjee (tamalb@iitg.ac.in)
+
+--- Presenter ---
+Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 17:07:43

@@ -1,0 +1,19 @@
+Application ID: RIC9c3085d9
+Title: Structural and Functional Insights into a Double Mutant  Human Carbonic Anhydrase for Carbon Capture  Applications 
+Abstract: Rising atmospheric CO₂, a major greenhouse gas, drives global warming and highlights the urgent need for effective capture strategies. Human carbonic anhydrase II (hCAII), a metalloenzyme that catalyzes CO₂ hydration, offers a biological route for mitigation. We engineered a double mutant (S2A/H64A) to enhance carbon capture potential by increasing hydrophobicity, restricting water entry, and disrupting the active-site water pocket. Near-complete ¹H, ¹⁵N, and ¹³C assignments were obtained, complemented by Isothermal Titration Calorimetry, Circular Dichroism, and molecular dynamics simulations. This integrated approach reveals structural and functional consequences of the mutations and informs rational design of efficient biocatalysts for CO₂ sequestration.
+Keywords: Human carbonic anhydrase; NMR Assignments; Biophysical analysis; Double  mutantant
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ravi Mishra, ravi.mishra@iitg.ac.in, Reseach Scholar, IIT Guwahati
+Author 2: Himanshu Singh, singh@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Himanshu Singh (singh@iitg.ac.in)
+
+--- Presenter ---
+Ravi Mishra, ravi.mishra@iitg.ac.in, Reseach Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 08:15:32

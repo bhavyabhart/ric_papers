@@ -1,0 +1,25 @@
+Application ID: RICb2b02261
+Title: Attention-Driven Deep Learning and Generative Lattice Design for Adaptive Plantar Pressure Redistribution in Intelligent Footwear
+Abstract: This research explores the fusion of advanced attention-driven deep learning with generative lattice design to create next-generation intelligent footwear for individuals vulnerable to foot ulceration. By leveraging multi-modal pressure sensor data and anatomical foot scans, our approach introduces a hierarchical neural architecture incorporating spatial attention modules, capable of autonomously detecting dynamic plantar loading patterns in real world settings. Unlike traditional models, our method does not treat the foot as a uniform zone, but continuously recalibrates focus on evolving stress hotspots throughout gait cycles. Once high-risk regions are highlighted via attention-enhanced feature maps, a generative design engine translates these insights into regionally adaptive lattice midsole configurations. The system enables not only localization but also personalization, whereby each sole’s geometry—its porosity, density, and topology—can be iteratively refined based on real-time plantar pressure feedback. Embedded smart sensors provide a feedback loop for longitudinal monitoring, triggering retraining or structural updates as patient biomechanics change. Crucially, the framework employs fused diffusive attention and multi-task learning, permitting simultaneous mapping of motion, pressure fluctuations, and risk stratification. This allows compliant midsole structures to adapt over time, offering both preventive offloading and active response to biomechanical shifts in vulnerable populations such as those with flat foot or neuropathy. By synergizing interpretability of attention mechanisms with generative design, this study unlocks a new paradigm: autonomous, evolving footwear systems that merge AI decision-making and material engineering to continuously protect and tailor foot health. This interdisciplinary direction extends beyond current passive device models, proposing intelligent feedback-driven footwear co-designed by deep learning and real-time biomechanical analytics.
+Keywords: Plantar pressure redistribution, Lattice midsole design, AI in footwear design, Generative design
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sandipan Datta, d.sandipan@iitg.ac.in, PhD Research Scholar, Department of Design,IIT Guwahati
+Author 2: Diptarka Mandal, m.diptarka@iitg.ac.in, PhD Research Scholar, MFSDS&AI,IIT Guwahati
+Author 3: Hritam Sarkar, h.sarkar@iitg.ac.in, PhD Research Scholar, Department of Design,IIT Guwahati
+
+Corresponding Author: Diptarka Mandal (m.diptarka@iitg.ac.in)
+
+--- Presenter ---
+Sandipan Datta, d.sandipan@iitg.ac.in, PhD Research Scholar, Department of Design,IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:38:40

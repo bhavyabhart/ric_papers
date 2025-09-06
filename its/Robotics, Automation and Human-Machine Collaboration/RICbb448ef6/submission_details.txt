@@ -1,0 +1,26 @@
+Application ID: RICbb448ef6
+Title: Design and Structural Analysis of a Knee Exoskeleton under Terrestrial and Aquatic Environments
+Abstract: Exoskeletons are increasingly used in gait rehabilitation to enhance mobility, stability, and load distribution, with the knee joint playing a critical role in walking efficiency. While significant research exists on terrestrial knee exoskeletons, aquatic environments remain largely unexplored despite their therapeutic benefits, particularly through buoyancy and hydrodynamic effects. This work presents the design and analysis of a dual-environment knee exoskeleton tailored for adults aged 24–27 years to enable natural gait patterns and ergonomic fit. The exoskeleton, modeled in SolidWorks, integrates thigh and shank links, a motor hub, flanges, and nylon straps, with materials such as 5052-H32 aluminum alloy and ABS plastic chosen for strength, corrosion resistance, and durability. Finite element analysis (FEA) was conducted under terrestrial conditions to evaluate stress, strain, and deformation across swing, single-leg support, and double-leg support phases. The results show peak stress of 62.11 MPa and minimal deformation ranging from 6.132 mm to 8.812 mm, confirming stability and robustness. Underwater flow simulation was performed to study buoyancy, pressure distribution, and hydrodynamic forces acting on the exoskeleton. Findings indicate smooth water flow with localized turbulence, maximum surface pressure of 114.92 kPa, and hydrodynamic forces comprising drag of –7.07 N, lift of 12.61 N, and a resultant net force of 14.46 N, which introduce only minimal resistance to joint motion. Collectively, the analyses demonstrate that the proposed exoskeleton maintains natural joint alignment and durability under both terrestrial and aquatic conditions. Importantly, buoyancy reduces joint load, while small drag forces provide damping-like resistance, potentially improving stability in underwater rehabilitation scenarios. The study highlights the potential of integrating terrestrial and aquatic functionalities into a single knee exoskeleton platform, paving the way for advanced rehabilitation solutions in dual environments.
+Keywords: Knee exoskeleton, gait rehabilitation, finite element analysis, underwater simulation, hydrodynamic forces, buoyancy, structural analysis
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sushant Kumar, sushant_2411mt03@iitp.ac.in, MTech Student, Indian Institute of Technology Patna
+Author 2: Ritu Shaw, ritushaw405@gmail.com, BTech Student, Indian Institute of Engineering Science and Technology, Shibpur
+Author 3: Subhash Pratap, subhash18@iitg.ac.in, PhD Student, Indian Institute of Technology Guwahati
+Author 4: Jyotindra Narayan, jnarayan@iitp.ac.in, Assistant Professor, Indian Institute of Technology Patna
+
+Corresponding Author: Jyotindra Narayan (jnarayan@iitp.ac.in)
+
+--- Presenter ---
+Sushant Kumar, sushant_2411mt03@iitp.ac.in, MTech Student, Indian Institute of Technology Patna
+
+Mode of Presentation: oral
+Submitted At: 2025-08-22 07:53:49

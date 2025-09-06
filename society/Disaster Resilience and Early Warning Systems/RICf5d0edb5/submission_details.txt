@@ -1,0 +1,32 @@
+Application ID: RICf5d0edb5
+Title: Earthquake resistant structure (Assam-type house)
+Abstract: Assam-type homes have been known to be earthquake-resistant for many years because of their light weight bamboo and timber constructions. Despite this, however, there are a number of critical gaps that are not addressed in research or practice. To begin with, although bamboo is so much available in Assam and has extensive application in construction, it is extremely susceptible to rot, decay, and attack by termites when it comes into contact with water. The absence of efficient, cost-effective, and environmentally friendly waterproofing and conservation methods hinders the long-term stability and performance of such houses during seismic activities. Current research tends to note bamboo's inherent strengths but give limited attention to new treatments or composite materials that can add durability without sacrificing affordability.
+
+Secondly, though Assam-type houses are climate-responsive and culturally significant, there is a lack of scientific comparison of their seismic performance with modern earthquake-resistant construction methods, including RCC or steel-framed housing, in the Northeast. This lacuna limits knowledge of whether traditional designs can be scaled and integrated with modern materials for disaster-resilient housing solutions.
+
+In addition, scant research has been conducted to investigate other sustainable options beyond bamboo and wood that can offer enhanced resistance to a range of hazards including earthquakes, floods, and fires, all of which occur regularly in Assam. While experiential innovations such as Modular Bamboo Composite Panels (BLVL) and cross-braced bamboo frame systems have been found promising, their application on a mass scale, cost-effectiveness, and adoption within the local population are yet to be investigated.
+
+Hence, the research gap is in creating scientifically proven, low-cost, and eco-friendly material innovations, as well as comparative seismic investigations, to reinforce Assam-type houses. Closing this gap will see these traditional structures continue to offer sustainable, culturally appropriate, and disaster-resilient housing in seismically active areas.
+Keywords: Assam-type house, Earthquake resistance, Bamboo construction, Timber housing, Vernacular architecture, Sustainable materials, Modular Bamboo Composite Panels (BLVL), Cross-braced bamboo frame, Seismic Zone V, Disaster-resilient housing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dr. Olympa Baro, olympa@civil.nits.ac.in, Assistant Professor, National Institute of Technology Silchar Civil Engineering Department
+Author 2: Anwesha Baruah, anwesha_ug_24@civil.nits.ac.in, UG Student, National Institute of Technology Silchar Civil Engineering Department
+Author 3: Dwipanta Hazarika, dwipanta_ug_24@civil.nits.ac.in, UG Student, National Institute of Technology Silchar Civil Engineering Department
+Author 4: Sampraad Das, sampraad_ug_24@civil.nits.ac.in, UG Student, National Institute of Technology Silchar Civil Engineering Department
+
+Corresponding Author: Dr. Olympa Baro (olympa@civil.nits.ac.in)
+
+--- Presenter ---
+Sampraad Das, sampraad_ug_24@civil.nits.ac.in, UG Student, National Institute of Technology Silchar Civil Engineering Department
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 17:50:35

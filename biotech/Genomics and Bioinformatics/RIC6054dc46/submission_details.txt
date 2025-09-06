@@ -1,0 +1,24 @@
+Application ID: RIC6054dc46
+Title: Gut Microbiome and Mucus in Rheumatoid Arthritis: Pathogenic and Management Roles
+Abstract: Rheumatoid arthritis (RA), a chronic autoimmune condition, involves joint inflammation and systemic effects. Recent work points to the gut microbiome's key function in controlling immunity and its influence on RA. This study will check the connection between gut health— specifically, the gut mucus layer and its microbes—and RA activity. We will use sequencing to profile the gut microbiome of individuals with RA and compare it to that of healthy individuals. We will then use data analysis to find microbial patterns linked to RA. The study will pay attention to the gut mucus layer, a barrier that changes host-microbe interactions and immune tolerance. We will study how microbial changes and mucus issues relate to RA activity to find possible causal links. The results should include specific microbial strains related to RA's start and how bad it gets, which could have an impact on how to treat it by changing the microbiome. Better gut health through probiotics, prebiotics, or diet might be used as extra treatments with current RA therapies. This study will add to what we know about the gut-joint relationship, showing that gut mucosal balance is key in autoimmune control. The results could make way for individual, microbiome-based methods in RA care, giving complete options to improve patient results and quality of life.
+Keywords: Rheumatoid arthritis, gut microbiome, microbial dysbiosis, autoimmune disease, mucous layer, immune regulation, microbial strains, sequencing, bioinformatics, inflammation, gut health, probiotics, prebiotics, disease activity, microbiome modulation, personalized therapy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: SHIVANGANI KUMARI, shivangani_2521cb08@iitp.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY PATNA
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-06 04:30:53

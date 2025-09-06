@@ -1,0 +1,33 @@
+Application ID: RIC1085bd07
+Title: Assessment of Inclined Cutoff Walls under Unsaturated Flow Conditions to Mitigate Saline Water Intrusion in Static and Tidal Sea Condition
+Abstract: Abstract: Saltwater intrusion into coastal freshwater aquifers poses a significant threat to groundwater sustainability. This study builds upon the foundational work of Emara, who investigated saturated flow conditions under static sea levels for vertical beach profiles. Extending that framework, the present research explores unsaturated flow dynamics using FE-Flow numerical simulations, incorporating both static and tidal sea conditions. Van Genuchten parameters (α, n) were derived from aquifer characteristics—specifically hydraulic conductivity and grain size—to model unsaturated behavior accurately.
+
+Simulation results demonstrate that tidal sea conditions yield notably reduced saline intrusion compared to static conditions. This reduction is attributed to the development of an Upper Saline Plume (USP), which shifts the freshwater discharge zone seaward and enhances hydraulic repulsion against saline encroachment.
+
+The study further evaluates the effectiveness of subsurface cutoff walls of varying lengths (10 cm, 15 cm, 20 cm, 25 cm) and inclinations. Under static conditions, a 76° wall angle consistently minimized intrusion across most wall lengths, except at 10 cm where a 116.6° angle was more effective. The smallest saline wedge area was observed at a 45° wall angle, with 63.4° yielding comparable results. In tidal scenarios, the 63.4° wall angle proved optimal for all lengths except 10 cm, where 76° performed best. Again, 45° walls generally produced the smallest wedge areas, except at the shortest length.
+
+The findings underscore the critical role of tidal dynamics and wall geometry in mitigating saline intrusion. Notably, unsaturated flow conditions resulted in a reduction of intrusion length by 3.821% under static and 55.604% under tidal conditions compared to saturated flow, affirming the enhanced protective effect of inclined cutoff walls in dynamic coastal environments.
+
+                         
+
+Keywords: Unsaturated Flow, Saline Water Intrusion, Inclined Cut-off wall, FE-Flow Simulation, Vertical Beach Surface
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rohit Raj Singh, rrs16@kgpian.iitkgp.ac.in, Ex.M.Tech Student at IIT Kharagpur, IIT Kharagpur
+Author 2: None, None, None, None
+
+Corresponding Author: Rohit Raj Singh (rrs16@kgpian.iitkgp.ac.in)
+
+--- Presenter ---
+Rohit Raj Singh, rrs16@kgpian.iitkgp.ac.in, Ex.M.Tech Student at IIT Kharagpur, IIT Kharagpur
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 06:52:48

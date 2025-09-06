@@ -1,0 +1,23 @@
+Application ID: RIC22fd26ad
+Title: State Transfer on Quadratic Unitary Cayley graphs
+Abstract: The quadratic unitary Cayley graph, denoted Gn, is the graph with vertex set
+{0, 1, . . . , n−1} such that two distinct vertices a and b are adjacent if their difference
+is a quadratic unit. In our work, we classify all Gn admitting periodicity.
+As a consequence, we obtain all Gn admitting perfect state transfer. We also
+classify Gn admitting pretty good state transfer, pretty good fractional revival
+and fractional revival.
+Keywords: Quadratic unitary Cayley graph, periodicity, perfect state transfer, pretty good state transfer, fractional revival, pretty good fractional revival 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Akash Kalita, akash.kalita@iitg.ac.in, PhD student, IIT Guwahati
+
+Corresponding Author: Akash Kalita (akash.kalita@iitg.ac.in)
+
+--- Presenter ---
+Akash Kalita, akash.kalita@iitg.ac.in, PhD student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 17:48:47

@@ -1,0 +1,24 @@
+Application ID: RICcdf8e3df
+Title: Fructose-bisphosphate Aldolase (FBA) Activity regulation in B. juncea and D. alata using S-nitrosylation 
+Abstract: This study investigates the regulation of plant glycolytic enzymes by S-nitrosylation. Computational tools were used to predict probable S-nitrosylation sites in enzymes from Arabidopsis thaliana, Brassica rapa, and Dioscorea alata. A comparative analysis found common predicted sites in hexokinase, fructose-bisphosphate aldolase (FBA), triosephosphate isomerase, and enolase. Experimental validation for FBA showed that its activity increased upon treatment with the NO-donor GSNO, which then returned to the control value with the addition of a reducing agent, DTT. This implies that S-nitrosylation has a positive regulatory role for FBA.
+Keywords: S-nitrosylation , Glycolysis, Post-translational Modification, Fructose-bisphosphate Aldolase  
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: GARIMA SINGH, garimas@iitg.ac.in, PhD Student, School of Agro and Rural Technology, Indian Institute of Technology, Guwahati, Assam, India-781039
+Author 2: Renu Deswal, rdeswal@botany.du.ac.in, Professor, Department of Botany, University of Delhi, Delhi- 110007
+
+Corresponding Author: Renu Deswal (rdeswal@botany.du.ac.in)
+
+--- Presenter ---
+GARIMA SINGH, garimas@iitg.ac.in, PhD Student, School of Agro and Rural Technology, Indian Institute of Technology, Guwahati, Assam, India-781039
+
+Mode of Presentation: poster
+Submitted At: 2025-08-19 19:29:55

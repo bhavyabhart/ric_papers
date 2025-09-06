@@ -1,0 +1,27 @@
+Application ID: RIC908844a3
+Title: Quantifying Human and AI authorship: A Linguistic approach beyond Mimicry 
+Abstract: In November 2022, OpenAI launched ChatGPT, a language model designed to generate human-like text. Large Language Models (LLMs) such as ChatGPT are trained on massive datasets to learn grammar, context, and patterns, enabling them to produce coherent language. This is made possible by Natural Language Processing (NLP), which integrates linguistics and AI. As NLP technologies spread, concerns over their ethical use in academia have intensified, particularly regarding students using AI to produce essays. While AI detection tools have emerged, studies report significant variation in accuracy and high false positive rates, risking wrongful accusations of plagiarism.
+This study addresses the gap by developing a lightweight, browser-based tool that quantifies stylistic differences between human- and AI-authored texts. The tool analyzes thirteen linguistic markers, including lexical richness, hedging, readability, and pronoun use, presenting results in a transparent side-by-side comparison. Validation involved ten UPSC aspirants who provided handwritten essays (900–950 words), which were transcribed with all stylistic features preserved. Parallel essays were generated using OpenAI’s GPT-4o with identical prompts.
+Analysis revealed clear divergences. AI texts showed higher lexical diversity (Type-Token Ratio 0.59 vs. 0.51), more hedges (6.10 vs. 3.10), and greater readability complexity (Coleman-Liau Index ≈15.31 vs. 10.12). Human essays employed personal pronouns more than twice as often (64.40 vs. 26.40), longer sentences, and more rhetorical devices such as similes and alliteration.
+These findings demonstrate that human and AI writing carry distinct stylistic fingerprints. By incorporating linguistic and rhetorical dimensions, the proposed framework strengthens efforts to safeguard academic integrity while deepening our understanding of AI’s evolving role in education.
+Keywords: ChatGPT, Large Language Models (LLMs), Academic integrity, AI-authorship detection, Linguistic markers, Human vs. AI writing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ronit Das, d.ronit@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+Author 2: Debapriya Basu, debapriya.basu@iitg.ac.in, Associate Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Ronit Das (d.ronit@iitg.ac.in)
+
+--- Presenter ---
+Ronit Das, d.ronit@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 19:14:28

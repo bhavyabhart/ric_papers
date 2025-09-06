@@ -1,0 +1,18 @@
+Application ID: RICb0d230b3
+Title: Emovue: In-Situ XR and Post Visualisation of the Group Emotion in the Classroom to Enhance Empathetic and Reflective Teaching
+Abstract: We present EmoVue, an augmented reality system that provides instructors with aggregated, real-time visualizations of student emotions, complemented by post-class engagement analytics. Unlike prior classroom monitoring tools, EmoVue emphasizes class-level feedback, minimalist cues, and strict privacy safeguards, ensuring that students are never individually exposed or labeled. In a within-subjects evaluation with 8 instructors and 24 students, EmoVue increased instructors’ awareness of disengagement, supported more adaptive teaching strategies, and encouraged reflective course design. These findings suggest that emotion-aware technologies can responsibly enhance classroom practice, offering design insights for ethical affective computing in education.
+Keywords: affective computing, classroom engagement, emotion recognition, augmented reality, privacy-preserving design, human–AI interaction, education technology, real-time feedback, learning analytics, mixed-methods evaluation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Nirvika Gupta, nirvika23@gmail.com, Under Graduate Student Computer Science and Design, HCD IIITD
+
+Corresponding Author: Nirvika Gupta (nirvika23@gmail.com)
+
+--- Presenter ---
+Nirvika Gupta, nirvika23@gmail.com, Under Graduate Student Computer Science and Design, HCD IIITD
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 18:30:02

@@ -1,0 +1,24 @@
+Application ID: RICf6a74c5f
+Title: An Experimental Investigation on PET Bottle Fibre Reinforced Ground Granulated Blast Furnace Slag (GGBS) Based Geopolymer Composite
+Abstract: Cement production contributes about 8% of global CO₂ emissions, prompting interest in geopolymers as a sustainable alternative. Geopolymer is a new eco – friendly cementitious material which is prepared from natural or industrial waste through alkaline or acidic activation reaction (Cong, 2021). In the late 1980s, Professor Joseph Davidovits carried out research on fireproof polymers and introduced the term geopolymer, which was coined to describe a family of alkali – activated alumino-silicate binders (Zhang, 2020). Geopolymers, developed from industrial waste like Ground Granulated Blast Furnace Slag (GGBS) through alkaline activation, offer strong mechanical and fire-resistant properties. At the same time, plastic waste—especially from Polyethylene Terephthalate (PET) bottles—poses a major environmental issue, with a low global recycling rate of just 9%. This research investigates the use of waste PET bottle fibers in GGBS-based geopolymer composites to develop a durable, high-performance, and sustainable construction material. GGBS and fly ash were blended in the proportion 80:20 while PET fibre content ranged from 1 percent to 3 percent. The study focuses on the mechanical characteristics such as compressive strength and split tensile strength of the resulting composites. Advanced techniques such as Scanning Electron Microscopy (SEM), and Energy Dispersive X-ray Analysis (EDX) were employed to study the microstructure and mineralogy of the composite. 
+Keywords: Ground Granulated Blast Furnace Slag, Polyethylene Terephthalate, Fly ash, Compressive strength
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: MONIKA THOKCHOM, monikathokchom@nitmanipur.ac.in, RESEARCH SCHOLAR, NATIONAL INSTITUTE OF TECHNOLOGY, MANIPUR
+Author 2: ADANI AZHONI, azhoni@nitmanipur.ac.in, ASSOCIATE PROFESSOR, NATIONAL INSTITUTE OF TECHNOLOGY, MANIPUR
+
+Corresponding Author: MONIKA THOKCHOM (monikathokchom@nitmanipur.ac.in)
+
+--- Presenter ---
+MONIKA THOKCHOM, monikathokchom@nitmanipur.ac.in, RESEARCH SCHOLAR, NATIONAL INSTITUTE OF TECHNOLOGY, MANIPUR
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 19:17:15

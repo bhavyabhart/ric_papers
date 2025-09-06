@@ -1,0 +1,19 @@
+Application ID: RIC938840ee
+Title: The Differential Role of MAGOH Proteins in Glioblastoma Multiforme
+Abstract: MAGOH and MAGOHB are core components of the exon junction complex, with differential roles in neuronal development and cancer. Glioblastoma is an aggressive brain cancer with poor prognosis with treatment, outlining the need for alternative forms of therapy. We silenced MAGOH or MAGOHB in the glioblastoma cell line U-87MG and found that MAGOH and MAGOHB have distinct roles in GBM and affect distinct aspects of cancer progression. MAGOH might be directly correlated with GBM proliferation, which might be mediated through ERK signaling. Absence of MAGOH renders the cells more sensitive to drug treatment, indicating its possible application in therapy.
+Keywords: MAGOH, MAGOHB, glioblastoma, U-87MG, ERK
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rumela Mitra, rumela.mitra@iitg.ac.in, Ph.D. Student, Department of Biosciences and Bioengineering
+Author 2: Bithiah Grace Jaganathan, bithiahgj@iitg.ac.in, Professor, Department of Biosciences and Bioengineering, Jyoti and Bhupat Mehta School of Health Sciences and Technology
+
+Corresponding Author: Rumela Mitra (rumela.mitra@iitg.ac.in)
+
+--- Presenter ---
+Rumela Mitra, rumela.mitra@iitg.ac.in, Ph.D. Student, Department of Biosciences and Bioengineering
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 15:24:52

@@ -1,0 +1,20 @@
+Application ID: RICd8b0edbd
+Title: Study and Development of Chirality Selective Spintronic Thin Films and Active Devices for Biochemical-Electronic Interface Applications
+Abstract: Chiral enantiomers are central to biology, influencing processes such as smell, taste, DNA replication, and pharmaceutical activity. Human senses can distinguish enantiomers with remarkable sensitivity, yet conventional charge-based electronics cannot electronically discriminate chirality. Optical methods like circular dichroism are slow, bulky, and often ineffective for weakly chiral molecules. Chirality-Induced Spin Selectivity (CISS) offers a breakthrough, where electron spin interacts selectively with chiral systems, achieving high spin polarization. Adsorption-driven magnetization control further enables low-power spin manipulation, motivating the design of practical device architectures to harness CISS for biochemical-electronic integration.
+Keywords: Chirality, Spintronics, CISS effect, Enantiomer detection, Bioelectronics
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Md Waliur Rahman, w.rahman@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Tanmay Dutta, tanmay.dutta@iitg.ac.in, Assistant Professor, IIT Guwahati
+Author 3: Partho Sarathi Gooh Pattader, psgp@iitg.ac.in, Associate Professor, IIT Guwahati
+
+Corresponding Author: Md Waliur Rahman (w.rahman@iitg.ac.in)
+
+--- Presenter ---
+Md Waliur Rahman, w.rahman@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:34:22

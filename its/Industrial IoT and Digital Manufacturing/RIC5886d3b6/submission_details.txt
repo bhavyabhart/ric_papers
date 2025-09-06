@@ -1,0 +1,19 @@
+Application ID: RIC5886d3b6
+Title: Maglev EDM with Active Debris Flushing: An Experimental Study on Ti-6Al-4V
+Abstract: In this extended experimental study, the open-circuit voltage will be done at 22 V with the peak current fixed at 2 A. A CCN5D motor controller will be used to regulate the dielectric flow, where duty cycles of 50%, 70%, and 90% were set, corresponding to flow rates of approximately 9 ml/s, 19 ml/s, and 23 ml/s, respectively. Evaluation of the machining performance will be done at these flow rates by systematically measuring the MRR, TWR, surface roughness and SEC. 
+Keywords: Magnetic Levitation EDM, Dielectric Flushing, Machining Performance, Debris Evacuation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dhiraj Bajpai , 23dr0241@iitism.ac.in, PhD, Indian Institute of Technology (ISM) Dhanbad, Jharkhand 
+Author 2: Vivek Bajpai , vivek@iitism.ac.in, Associate Professor, Indian Institute of Technology (ISM) Dhanbad, Jharkhand 
+
+Corresponding Author: Dhiraj Bajpai  (23dr0241@iitism.ac.in)
+
+--- Presenter ---
+Dhiraj Bajpai , 23dr0241@iitism.ac.in, PhD, Indian Institute of Technology (ISM) Dhanbad, Jharkhand 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 16:13:18

@@ -1,0 +1,22 @@
+Application ID: RIC95d1bb45
+Title: Doping modulated improved interaction of Uric acid using Molecular dynamics simulation
+Abstract: Uric acid (UA) is an important biomarker present in body fluid and its abnormal level is associated with several diseases, such as, kidney stones, inflammation and cardiovascular disease. Sensitive and accurate detection at the early stage can control and prevent those diseases. Two dimensional (2D) nanomaterials are highly promising for sensing and detection-based applications. Suitable functionalization or doping led to enhancement of the detection ability. This investigation accounts molecular dynamics (MD) simulation to find out doping modulated enhancement strategy for the detection of the UA using a hexagonal boron sheet. 
+The boron sheet (BS) was modelled using boron atoms arranged in a hexagonal orientation on Maestro suite software interface. 4 bridged sulfurs were incorporated at the opposite edges of the sheet to prepare the doped boron sheet (DBS). The chemical structure of uric acid (UA) was obtained from PubChem database. The interaction of BS and DBS with UA were simulated for 50 ns (time step 20 fs) using Desmond plug in Maestro suite with OPLS_2005 force field. All systems were solvated using TIP3P water model before the production MD run.    
+The simulation results revealed a stable interaction DBS with UA compared to BS (Figure 1A). Radial distribution function (RDF) (Figure 1B) ensures that incorporation of sulfurs (dopant) increases the uric acid interaction, which can improve the detection ability.
+MD simulations provided an insight of enhanced dynamic interaction of UA, that is experimentally relevant on the detection platform particularly point of care (POC) diagnostics. This finding also suggested UA detection can be improve upon sulfur doping.  
+
+Keywords: Uric acid, Detection application, MD Simulation, Doping
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Arup Kumar De, arupforall@rnd.iitg.ac.in, IPDF, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati, Assam 781039, India
+
+Corresponding Author: Arup Kumar De (arupforall@rnd.iitg.ac.in)
+
+--- Presenter ---
+Arup Kumar De, arupforall@rnd.iitg.ac.in, IPDF, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati, Assam 781039, India
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 13:21:35

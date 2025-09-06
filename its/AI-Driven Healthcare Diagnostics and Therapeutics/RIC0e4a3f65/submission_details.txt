@@ -1,0 +1,25 @@
+Application ID: RIC0e4a3f65
+Title: Artificial Intelligence and Machine Learning in Physiotherapy: A Bibliometric Analysis
+Abstract: 
+Background: The integration of Artificial Intelligence (AI) has been causing a transformation in healthcare in the recent times. AI has long been established as a powerful tool in some medical domains like radiology and cardiology but its application in the field of physiotherapy is a more recent development and its influence is reshaping the landscape of physiotherapy as well. The purpose of the study was to thoroughly identify collaboration networks, monitor research trends, and highlight current hotspots about research related to the role of AI in physiotherapy. Materials and Methods: Research about the utilization of Artificial Intelligence in Physiotherapy published in the Pub Med Database from January 01,2018  to August 22, 2025 was retrieved. The bibliometric analysis was done utilizing the RStudio program version 4.5.0 (2025–04–11–ucrt) with the aid of Bibliometrix and VOSviewer software (version 1.6.20). Results: The time span covered in this bibliometric analysis was from 2018-2025. 45 documents included for the analysis were retrieved from 27 sources published in the English language which were authored by 281 authors. The annual growth rate of the documents was 47.24%. 2025 exhibited the highest number of article production, with 15 articles. Spanning 2018-2025, Wang Z, affiliated with the School of Sport Medicine and Rehabilitation, Beijing Sport University, Beijing, China, has disseminated 6 scholarly literatures about AI in physiotherapy. The primary source of utmost relevance is the “Sensors” with 6 scholarly articles. The highest number of scientific research articles related to AI in physiotherapy was produced in China (N=55), followed by the USA (N=52), Italy (N=48), Germany (N= 36) and Spain (N=25). China is placing a lot of emphasis on research advancements in this subject. The USA is also followed by some other highly-developed countries. 
+
+Keywords: Artificial intelligence, physiotherapy, machine learning, physiotherapy, rehabilitation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: No
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: MADHUSMITA KOCH, kochmadhusmita@gmail.com, ASSOCIATE PROFESSOR, THE ASSAM ROYAL GLOBAL UNIVERSITY
+
+Corresponding Author: MADHUSMITA KOCH (kochmadhusmita@gmail.com)
+
+--- Presenter ---
+MADHUSMITA KOCH, kochmadhusmita@gmail.com, ASSOCIATE PROFESSOR, THE ASSAM ROYAL GLOBAL UNIVERSITY
+
+Mode of Presentation: oral
+Submitted At: 2025-08-30 10:18:26

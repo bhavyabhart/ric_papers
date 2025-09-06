@@ -1,0 +1,19 @@
+Application ID: RIC132f5dd4
+Title: Extra-cellular electron transfer of bacteria, a promising mechanism for bio-hydrogen production and optimization 
+Abstract: The demand for green renewable energy source is increasing day by day. Besides having potency in transportation fuel, biohydrogen also exhibits zero carbon emission and require low electricity in production. Microbial conversion of organic donor into hydrogen implies on a mechanism called exoelectron transfer, where ultimate electron acceptor is an extracellular product. The extensively studied exoelectrogens like Geobacter sp. and Shewanella sp. showed that their final electron acceptors i.e. Fe (III), Mn (III/IV) can be replaced using electrodes and this results in H2 production from protons. However, the knowledge of exoelectrogens are not enough as only a few organisms have been identified to express this phenomenon. Utilizing microbial electrolysis cell (MEC) this pathway requires various modifications to produce significant amount of fuel. This review summarises different MEC configuration, optimizing parameters as well as different screening and isolation techniques of these specialized microorganisms.   
+Keywords: MEC, renewable energy, green hydrogen, exoelectrogen, biofilm formation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Twisampati Das, dastwisampati11@gmail.com, Research scholar, DST-IASST
+Author 2: Dr. Ragini Bodade, ragini.bodade@iasst.gov.in, Associate Profesor, DST-IASST
+
+Corresponding Author: Twisampati Das (dastwisampati11@gmail.com)
+
+--- Presenter ---
+Twisampati Das, dastwisampati11@gmail.com, Research scholar, DST-IASST
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 12:29:07

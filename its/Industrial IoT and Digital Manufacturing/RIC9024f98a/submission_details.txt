@@ -1,0 +1,26 @@
+Application ID: RIC9024f98a
+Title:  Arduino-Based Automated Garbage Disposal System: A Smart Waste Management Solution
+Abstract: Fast urbanisation has made waste management harder. We need new, good solutions for full bins, rising expenses, while also harming the environment. This paper shows a garbage disposal system using Arduino to make urban trash removal better through smart, sensor-controlled work. Using embedded controllers and sensors, the system knows how full bins are and opens/closes lids automatically, cutting down on touching and improving cleanliness during health problems like COVID-19.
+This approach prevents spillage and reduces waste, additionally reducing costs by enabling waste collection specifically when bins are at maximum. Other things include safety steps for users and the chance to connect to IoT platforms, letting people watch from far away and use data to make waste management plans better.
+Some problems are still present with how correct sensors are when things like dust and weather are present, power needs, and how cheap it is for smaller cities to use everywhere. Future steps plan to add energy sources that are renewable, like solar power, AI and machine learning, to guess how much waste is made, sort types of waste, and give voice controls. Better internet and following smart city rules will also be looked into. The system is a big move toward urban management that lasts by using smart technologies to help towns be cleaner, safer, and more eco-friendly. This fits with wider goals of digital change in public services and taking care of the environment.
+Keywords: Smart waste management, Arduino, IoT, automated garbage disposal, sensor technology, sustainable urban development, hygiene, automation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: CHANDRANI, chandrani.chandranibel@icegate.gov.in, REGIONAL COORDINATOR, BHARAT ELECTRONICS LIMITED BENGALURU
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 17:50:07

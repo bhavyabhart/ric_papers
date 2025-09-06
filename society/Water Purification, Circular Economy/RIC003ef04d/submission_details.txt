@@ -1,0 +1,28 @@
+Application ID: RIC003ef04d
+Title: Application of Artificial Neural Networks for Sustainable Grey Water Treatment Using Low-Cost Activated Carbon Filters 
+Abstract: In recent years, artificial neural networks (ANNs) have become potent nonlinear instruments for modeling intricate systems in chemical and environmental engineering. Artificial Neural Networks (ANNs) are progressively used in water treatment to forecast system efficacy, enhance operational parameters, and reduce experimental labor. This study established a sustainable filtering system utilizing activated carbon sourced from vegetable waste, effectively addressing grey water treatment and solid waste management. The grey water from the National Institute of Technology (NIT) Manipur was examined, revealing that most metrics were within acceptable levels, except for pH, electrical conductivity (EC), total dissolved solids (TDS), and turbidity. These were chosen for comprehensive examination and artificial neural network modeling. The filtration unit underwent testing at three bed depths (5, 6, 7 cm) and two flow rates (2 and 4 mL/min). Experimental findings were utilized to train an artificial neural network (MATLAB 2023a) with input parameters including depth, flow rate, pH, electrical conductivity (EC), total dissolved solids (TDS), and turbidity, while the output represented filtration efficiency. A tangent sigmoid transfer function was utilized in the hidden layer, a linear transfer function in the output layer, and the Levenberg–Marquardt backpropagation method was employed. The ANN demonstrated robust predictive efficacy with R² values ranging from 0.952 to 0.986 at 2 mL/min and from 0.903 to 0.965 at 4 mL/min. The ideal design was forecasted to be a 7 cm depth with a flow rate of 2–3 mL/min, resulting in around 90% turbidity reduction, 35% TDS reduction, 30% electrical conductivity decrease, and a steady pH with a range of around 5%.
+This research illustrates that integrating artificial neural networks with economical adsorbent filters improves the efficacy of grey water treatment and diminishes organic waste, so supporting Sustainable Development Goal 6 (Clean Water and Sanitation) and Sustainable Development Goal 12 (Responsible Consumption and Production).
+Keywords: Artificial Neural Network, Grey Water Treatment, Activated Carbon, Vegetable Waste, Water Quality Parameters (pH, EC, TDS, Turbidity), Filter Depth, Flow Rate
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Khoibam Ganitarani Devi , khoibamganitarani@gmail.com, Research Scholar, Department of Civil Engineering, National Institute of Technology, Manipur, Imphal, India
+Author 2: Wungreithei Muinao , wungreitheim@gmail.com, Student, Department of Civil Engineering, National Institute of Technology, Manipur, Imphal, India
+Author 3: Yumnam Manoranjan Singh , mangangyumnammanoranjan@gmail.com, Student, Department of Civil Engineering, National Institute of Technology, Manipur, Imphal, India
+Author 4: Mark Theimi Konghar , marktheimikonghar@gmail.com, Student, Department of Civil Engineering, National Institute of Technology, Manipur, Imphal, India
+Author 5: Potsangbam Albino Kumar, albino@nitmanipur.ac.in, Professor, Department of Civil Engineering, National Institute of Technology, Manipur, Imphal, India
+
+Corresponding Author: Khoibam Ganitarani Devi  (khoibamganitarani@gmail.com)
+
+--- Presenter ---
+Khoibam Ganitarani Devi , khoibamganitarani@gmail.com, Research Scholar, Department of Civil Engineering, National Institute of Technology, Manipur, Imphal, India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 03:05:49

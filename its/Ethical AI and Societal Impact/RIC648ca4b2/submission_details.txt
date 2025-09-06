@@ -1,0 +1,27 @@
+Application ID: RIC648ca4b2
+Title: Quantifying Human and AI authorship: A Linguistic approach beyond Mimicry 
+Abstract: In November 2022, OpenAI launched ChatGPT, a large language model that quickly became central to debates about artificial intelligence in education. While such tools offer new possibilities for personalized support and interactive learning, their adoption also raises pressing ethical concerns, particularly around academic integrity. Existing detection systems often struggle to distinguish between AI-generated and human-written texts, showing significant variation in accuracy and risking high false-positive rates. This study addresses that gap by proposing a lightweight, browser-based tool—Voice Detect—designed to quantify linguistic differences between AI and human authorship.
+The tool evaluates thirteen linguistic features across lexical, syntactic, morphological, phonological, rhetorical, and readability domains. To validate the framework, ten essays written by UPSC aspirants were collected and paired with AI-generated essays produced by GPT-4o using equivalent prompts and word counts. All handwritten essays were carefully transcribed with stylistic errors retained to preserve authenticity. The tool processed each essay pair using regex parsing and predefined word lists, presenting results in side-by-side tables.
+Findings highlight distinct stylistic “fingerprints.” AI texts demonstrated higher lexical diversity (Type–Token Ratio 0.59 vs. 0.51), denser punctuation, greater reliance on hedging, and higher readability scores (Coleman–Liau Index ≈15.31). Human texts, by contrast, showed richer pronoun use, longer sentences, and greater rhetorical variety, including similes and alliteration.
+By combining linguistic markers with detection metrics, this study offers a replicable framework for authorship analysis. The tool not only supports academic integrity but also contributes to broader debates on the evolving role of AI in shaping human voice and authorship in educational contexts.
+Keywords: ChatGPT, Academic integrity, AI-authorship detection, Linguistic markers, Readability indices, Human vs. AI writing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ronit Das, d.ronit@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+Author 2: Debapriya Basu, debapriya.basu@iitg.ac.in, Associate Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Ronit Das (d.ronit@iitg.ac.in)
+
+--- Presenter ---
+Ronit Das, d.ronit@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 18:13:25

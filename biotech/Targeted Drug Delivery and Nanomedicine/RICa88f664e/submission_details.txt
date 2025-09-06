@@ -1,0 +1,19 @@
+Application ID: RICa88f664e
+Title: Understanding the role of Secretagogin in insulin regulation
+Abstract: Human secretagogin (hSCGN) is a hexa-EF-hand calcium-binding protein involved in insulin secretion and neuronal signaling, expressed in pancreatic β-cells, brain, and neuroendocrine tissues. It acts as a multifunctional regulator of hormones and protects against cellular stress by preventing protein misfolding, though its structural mechanisms remain unclear. In this study, hSCGN was overexpressed, purified using hydrophobic interaction chromatography and size-exclusion chromatography, and optimized for NMR sample preparation. The high-purity samples provide a foundation for structural, interaction, and dynamics studies. These findings advance understanding of hSCGN’s molecular mechanisms and highlight its potential as a biomarker and therapeutic target in diabetes and neurodegeneration.
+Keywords: SCGN, NMR, Type 2 diabetes, Insulin
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: MAMTA THAPA, t.mamta@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+Author 2: Himanshu Singh, singh@iitg.ac.in, Assistant professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Himanshu Singh (singh@iitg.ac.in)
+
+--- Presenter ---
+MAMTA THAPA, t.mamta@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 11:24:34

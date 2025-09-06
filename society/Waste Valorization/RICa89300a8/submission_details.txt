@@ -1,0 +1,20 @@
+Application ID: RICa89300a8
+Title: Waste paper utilization for bioethanol production: Alkali mediated  pretreatment process optimization
+Abstract: The aim of this work is to recycle waste paper, newspaper for producing bioethanol. The production process includes three main stages: the pretreatment followed by conversion of polysaccharides into simple monosaccharide and the fermentation of these monosaccharides into ethanol. In order to minimize total sugar loss during the pretreatment process, three significant parameters, NaOH concentration, time and temperature for thermochemical pretreatment were optimized by using the response surface methodology combined with central composite design. The untreated paper waste (Times of India, Newspaper) contained 89 ±1.5% (w/w) holocellulose, 67 (w/w) cellulose, 22% (w/w) hemicellulose and 9.4 (w/w) lignin with 1.28% (w/w) ash and 0.32% (w/w) moisture content. Different pretreatment methods were screened and NaOH based alkali treatment was found best in terms of holocellulose percentage (90%) and sample recovery (77.7%). In the alkali based thermochemical pretreatment stage, NaOH concentration (2 – 10%, w/v), time (20-160 min) and temperature (30-100°C), were varied. Total reducing sugar (TRS) loss in pretreatment hydrolysate during the treatment was taken as major response in the alkali-mediated pretreatment optimization process of paper waste. This study aims to minimize total sugar loss from the pretreated hydrolysate after pretreatment process for making enzymatic saccharification process cost-effective. Central composite design approach was used to model the pretreatment process and optimize it by a quadratic regression with ANOVA (analysis of variance). The developed model predicted optimum conditions, NaOH 8.4% (w/v), 44°C and 70 min with 5% (w/v) constant solid loading in 50 ml reaction volume. The optimised conditions predicted to give 0.79 mg/g of sugar loss while unoptimized condition (2% NaOH at 121°C, 15 psi, 20 mins) gave much higher sugar loss, 2.25 mg/g. The future perspective of the work includes validation of the optimized pretreatment conditions with composition and structural characterization of statistically optimised pretreated paper sample. 
+Keywords: Paper Waste, reducing sugar, thermochemical, Response surface methodology, Central composite design
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Shruti Chaubey, shruti.chaubey@iitg.ac.in, Student, IITG
+Author 2: Aishwarya Aishwarya, aishwarya.en@iitg.ac.in, PhD scholar, IITG
+Author 3: Arun Goyal, arungoyl@iitg.ac.in, Professor, IITG
+
+Corresponding Author: Shruti Chaubey (shruti.chaubey@iitg.ac.in)
+
+--- Presenter ---
+Shruti Chaubey, shruti.chaubey@iitg.ac.in, Student, IITG
+
+Mode of Presentation: poster
+Submitted At: 2025-08-21 09:37:51

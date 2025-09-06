@@ -1,0 +1,19 @@
+Application ID: RIC75243adc
+Title: Mechanistic Insights into Parkinson’s Disease: The Interplay of α-Synuclein, Dnm1, and Actin in Mitochondrial Dysfunction
+Abstract: Parkinson’s disease (PD) is caused by α-synuclein aggregation, with the A53T mutant showing most aggregation leading to mitochondrial dysfunction. Constructing Saccharomyces cerevisiae strain expressing human SNCA, we found that A53T α-synuclein increases aggregation, mitochondrial fragmentation, and loss of membrane potential. This fragmentation required Dnm1-driven fission, as cells depleted of Dnm1 showed reduced aggregation and collapsed mitochondria. Actin also played a critical role, since END3 deletion or actin depolymerisation reduced Dnm1 puncta, altered mitochondrial morphology, and diminished aggregation of α-synuclein. Together, these findings reveal that A53T α-synuclein exploits Dnm1 and actin to couple mitochondrial fragmentation, contributing mechanistic insight into PD pathology.
+Keywords: Parkinson's disease, Mitochondria, Dnm1, Actin
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ankita Adhikary, ankita.adhikary@iitg.ac.in, PhD Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati
+Author 2: Dr. Shirisha Nagotu, snagotu@iitg.ac.in, Assistant Professor, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati
+
+Corresponding Author: Dr. Shirisha Nagotu (snagotu@iitg.ac.in)
+
+--- Presenter ---
+Ankita Adhikary, ankita.adhikary@iitg.ac.in, PhD Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:11:49

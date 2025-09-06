@@ -1,0 +1,19 @@
+Application ID: RIC0f1dff32
+Title: Solar-Powered Multi-Parameter Health Checker for Isolated Communities
+Abstract: This project presents a solar-powered multi-parameter health checker tailored for isolated communities with limited electricity and internet access. The device integrates a MAX30102 pulse oximeter for heart rate and SpO₂, AD8232 ECG module for basic cardiac monitoring, DS18B20 waterproof sensor for body temperature, and an ESP32-CAM for patient imaging. Readings are displayed locally with alerts, while data and images can be uploaded via phone hotspot to a lightweight cloud dashboard for tele-consultation. Designed to be affordable, portable, and repairable, the system enhances early triage and community-level healthcare access in remote, hilly regions.
+Keywords: Solar-powered health device, ECG monitoring, ESP32-CAM, Remote healthcare, Isolated communities
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ankit Maurya, ankitmghy@gmail.com, Student, Sarala Birla Gyan Jyoti Guwahati Assam
+Author 2: Akshat Maurya, akshatmaurya218@gmail.com, Student, Sarala Birla Gyan Jyoti Guwahati Assam
+
+Corresponding Author: Ankit Maurya (ankitmghy@gmail.com)
+
+--- Presenter ---
+Ankit Maurya, ankitmghy@gmail.com, Student, Sarala Birla Gyan Jyoti Guwahati Assam
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:57:38

@@ -1,0 +1,24 @@
+Application ID: RIC0516955c
+Title: From Bench to Bedside: The Translational Potential of MicroRNAs in Diagnostics and Therapeutics
+Abstract: The discovery of microRNAs (miRNAs) has fundamentally reshaped our understanding of gene regulatory networks, moving beyond the classic central dogma of biology. These small, non-coding RNA molecules act as crucial fine-tuners of gene expression, and their dysregulation is a hallmark of numerous pathologies. Their remarkable stability, coupled with tissue- and disease-specific expression patterns, has positioned them as promising candidates for both diagnostic biomarkers and therapeutic targets. This chapter explores the miRNA research, moving from fundamental discovery to clinical application. We begin by outlining the core principles of miRNA biogenesis and mechanism of action, emphasising their role in pathophysiological contexts such as cancer, cardiovascular disease, and neurological disorders, establishing the foundation for their utility. The chapter then delves into miRNA-based diagnostics, where we discuss the technological advancements in detection platforms and the ongoing challenges in validating specific, robust miRNA signatures for early disease detection, prognosis, and monitoring. Subsequently, we discuss the two primary strategies for miRNA therapeutics: inhibiting miRNAs with anti-miR oligonucleotides and replacing miRNAs with synthetic mimics. A dedicated discussion on the paramount challenge of targeted in vivo delivery explores modern solutions such as lipid nanoparticles and viral vectors. Finally, we address the significant translational hurdles beyond biology—including off-target effects, manufacturing scalability, regulatory pathways, and commercialisation considerations—that must be overcome for widespread clinical adoption. The chapter concludes by arguing that through a clear-eyed understanding of these challenges, miRNA-based strategies hold significant promise for integration into precision medicine and have the potential to usher in a new era of theragnostic. This chapter serves not only as a review but as a critical roadmap for the next phase of miRNA translation.
+Keywords: MicroRNA, Gene regulation, Biomarkers, Therapeutics, and Targeted delivery
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Priyanka Yadav, priyankayadav@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+Author 2: Kusum K. Singh, kusumsingh@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Kusum K. Singh (kusumsingh@iitg.ac.in)
+
+--- Presenter ---
+Priyanka Yadav, priyankayadav@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:43:50

@@ -1,0 +1,28 @@
+Application ID: RIC10d16def
+Title: The Evolution of Artificial Intelligence and Machine Learning: From Theory to Society
+Abstract: Artificial Intelligence and Machine Learning have quickly developed from a mainly theoretical background to tools that shape many fields. What started as abstract models in research papers and limited simulations has become actual applications of everyday life, whether through personalized medical advice, driverless cars, or smarter financial systems. This transition, however, is not just about technological advancement but also about bridging the enduring gap between abstract concepts and their real-world adaptability.
+ 
+This paper looks at how AI and ML have developed from simple algorithms to large-scale applications that directly affect our daily lives. It discusses how improvements in neural networks, data-driven techniques, and computing power have opened new possibilities that once seemed barely possible. At the same time, this growth brings problems with scale, fairness, explainability, and inclusiveness that need just as much focus as the technical advancements.
+ 
+The discussion stresses the need to find a balance between theory and practice, while also keeping in mind both the accomplishments and the limitations of current technologies. The aim is not only to demonstrate where AI and ML are being implemented, but also to consider how these technologies can be directed toward serving people. The paper motivates thinking about how future work and research can remain firmly rooted in solid principles while being socially meaningful.
+
+Keywords: Artificial Intelligence, Machine Learning, Real-World Applications, Ethics and Explainability, Societal Impact
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Prateek V Mathapati, prateekmathapati748@gmail.com, Student, Vellore Institute of Technology, Chennai
+
+Corresponding Author: Prateek V Mathapati (prateekmathapati748@gmail.com)
+
+--- Presenter ---
+Prateek V Mathapati, prateekmathapati748@gmail.com, Student, Vellore Institute of Technology, Chennai
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 08:54:25

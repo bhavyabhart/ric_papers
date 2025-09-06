@@ -1,0 +1,25 @@
+Application ID: RIC48f33f51
+Title: Corrosion inhibition potential of expired pharmaceutical drugs: A review 
+Abstract: Metallic structures are widely used across various industries, including petroleum, gas, automobile, oil, and power sectors, due to their excellent chemical and mechanical properties. These structures gradually deteriorated over time, primarily due to corrosion. Corrosion is the degradation of a metal surface caused by chemical or electrochemical interactions with the surrounding environment. It leads to significant economic losses, environmental contamination, and risks to human safety [1,2]. On the other hand, the continuous increase in pharmaceutical waste is contributing to the environmental load. Therefore, it is essential to develop an effective strategy that can reduce the pharmaceutical waste and protect the metals from corrosion. In recent years, several approaches have been employed for corrosion mitigation, including the use of inhibitors, coatings, cathodic, and anodic protection techniques. Among these, corrosion inhibitors have emerged as one of the most promising methods for controlling metal corrosion in acidic environments. They are merited with simple, effective, and applicable in irregular shapes of metallic bodies [3]. In this paper, various forms of corrosion were thoroughly reviewed, followed by types of corrosion inhibitors. Furthermore, most commonly used corrosion measuring techniques are reviewed, including weight loss, Open circuit potential, electrochemical impedance spectroscopy, and potentiodynamic polarization. The corrosion-inhibiting effect of drug-based corrosion inhibitors in various corrosive media was critically reviewed. These drugs work primarily as mixed-type inhibitors, simultaneously reducing anodic metal dissolution and cathodic hydrogen evolution. All drugs demonstrated an inhibition efficiency greater than 60%, and most of them exhibited an inhibition efficiency range of 80% - 98% at their optimum concentration. In addition, the corrosion inhibition mechanism has been critically reviewed to study the interactions of pharmaceutical drugs with metallic surfaces; most drugs have chemical and physical interactions. This review extensively summarizes the corrosion-inhibiting performance of pharmaceutical drugs along with pharmaceutical waste control
+Keywords: Corrosion, Expired drug, Corrosion inhibitors, Inhibitory efficiencies, Potentiodynamic polarization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Anil Kumar, anilkumar@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Princhi Das, dasprinchi211@gmail.com, B.Tech , Department of Chemical Engineering, Assam Engineering College, Assam, India
+Author 3: Prof. Chandan Das, cdas@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Prof. Chandan Das (cdas@iitg.ac.in)
+
+--- Presenter ---
+Princhi Das, dasprinchi211@gmail.com, B.Tech , Department of Chemical Engineering, Assam Engineering College, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 07:52:26

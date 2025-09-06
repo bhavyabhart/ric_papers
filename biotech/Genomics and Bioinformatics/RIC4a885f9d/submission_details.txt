@@ -1,0 +1,24 @@
+Application ID: RIC4a885f9d
+Title: In Silico Protein Interaction Network Analysis of Selected bZIP Family Transcription Factors in Neurospora crassa
+Abstract: Transcription factors (TFs) are the significant components forming the chief regulatory network. They play important roles in regulating gene expression in response to environmental stimuli such as chemical stresses, heat, and light. Thus, analyzing selected bZIP family transcription factors and their mechanism would be critical to understanding how fungal stress adaptation is regulated. In the present study, we individually investigated the Protein-protein Interaction network of 9 bZIP family transcription factors of Neurospora crassa to map out the connecting pathway. It resulted in an average of 11 nodes and 19 edges. Moreover, we assess the physicochemical properties, orthologs, and their cellular roles in this work to better understand their future potential as promising drug targets. We manually curated the top interactors, including CPC-1, HOG-1, MID-1, MAK-1, MAK-2, KPR-2, and KPR-4. Interestingly, the interaction of those proteins within their family members would unfold a scope of their interconnected regulatory cascades. ASL-1, CPC-1, and NAP-1 are the top interfamily interactors. Moreover, Functional Enrichment Analysis (FEA) of 9 bZIP family transcription factors indicates their prominent role in DNA binding and regulation, stress regulation, signaling, and metabolic pathways. This work would enhance the knowledge of the functions and mechanisms of global regulators that influence growth, development, and stress responses in filamentous fungi. 
+Keywords: Transcription factors, STRING, stress response, Functional Enrichment Analysis, Neurospora crassa.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Krishna Das, krishna.das@iitg.ac.in, Research Scholar, Centre for the Environment, IIT Guwahati
+Author 2: Prof Ranjan Tamuli, ranjantamuli@iitg.ac.in, Professor, BSBE, IIT Guwahati
+
+Corresponding Author: Prof Ranjan Tamuli (ranjantamuli@iitg.ac.in)
+
+--- Presenter ---
+Krishna Das, krishna.das@iitg.ac.in, Research Scholar, Centre for the Environment, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 09:22:01

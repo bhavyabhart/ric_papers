@@ -1,0 +1,19 @@
+Application ID: RICf043fd96
+Title: Assessment of human error probability (HEP) in Indian locomotive shunting operation- A study of Railway Action Reliability Assessment (RARA)
+Abstract: Human error plays a major factor behind a shunting operation accident in railway system. It was observed that there is a lack of studies on evaluation of human error which induce task risks during shunting operation. This study aimed to assess the human error probability (HEP) for each task involved during a shunting operation in Indian context. The Railway Action Reliability Assessment (RARA) method was applied in this study to quantify and evaluate the HEP a shunting operation. The results identified the unsafe tasks by operators with the probability of risks, with the influencing factors behind those unsafe tasks.
+Keywords: Railway action reliability assessment (RARA), shunting operation, human reliability analysis, human error, Indian railway
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Riddhiman Biswas, b.riddhiman@iitg.ac.in, Research scholar, Department of Design ,Indian Institute of Technology Guwahati
+Author 2: Urmi R Salve, urmi.salve@iitg.ac.in, Associate professor, Department of Design ,Indian Institute of Technology Guwahati
+
+Corresponding Author: Urmi R Salve (urmi.salve@iitg.ac.in)
+
+--- Presenter ---
+Riddhiman Biswas, b.riddhiman@iitg.ac.in, Research scholar, Department of Design ,Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 06:58:12

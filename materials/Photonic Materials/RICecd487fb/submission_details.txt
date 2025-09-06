@@ -1,0 +1,19 @@
+Application ID: RICecd487fb
+Title: High-Performance Biomass-Derived Red and Green Emissive Carbon Dots with Narrow Emission for White-Light-Emitting Diodes Comprising High CRI
+Abstract: Carbon dots (CDs) derived from natural resources have been particularly promising nanomaterials in recent years for white-light-emitting diodes (WLEDs) due to their high stability, low cost, and ecofriendliness. Deep-red-emissive CDs with narrow full-width at half-maxima (FWHM) are essential for application in WLEDs industries. Here, we synthesized deep-red (>660 nm)-emissive CDs with a narrow FWHM of 22 nm by a readily available biomass source. The solvent alteration approaches produce green-emissive CDs using the same precursors. Experimental investigations suggest that CDs’ deep-red emission originates from the synergetic effect of CDs’ core and edge states. Red- and green-emissive polymer composite films are prepared by dispersing the corresponding CDs into polyurethane and poly(vinyl alcohol). The composite films are laid out on top of a UV chip to create a white light. The fabricated WLED’s obtained Commission Internationale de l’Eclairage coordinates were (0.32, 0.34), which is almost exactly white, with a high color rendering index (CRI) of 97 and a color-correlated temperature (CCT) of 5987 K, which is suitable for implementation in display technology. This research offers newly developed deep-red-emitting CDs with narrow FWHM and also provides a biomass-derived fluorophore for fabricating exceptionally high CRI in WLEDs. Furthermore, biomass-derived CDs, with low cytotoxicity and medicinal significance, also serve as a promising biocompatible alternative for bioimaging.
+Keywords: Momordica Monadelpha leaves, Carbon dots, White light-emitting diodes (WLEDs), Bioimaging 
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: doi: 10.1021/acssusresmgt.5c00024
+
+--- Authors ---
+Author 1: Sumanta Kumar Sahu, sksahu@iitism.ac.in, Associate professor, IIT ISM DHANBAD
+
+Corresponding Author: Sumanta Kumar Sahu (sksahu@iitism.ac.in)
+
+--- Presenter ---
+Sumanta Kumar Sahu, sksahu@iitism.ac.in, Associate professor, IIT ISM DHANBAD
+
+Mode of Presentation: poster
+Submitted At: 2025-08-22 05:22:43

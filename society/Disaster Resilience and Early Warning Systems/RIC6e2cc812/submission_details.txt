@@ -1,0 +1,20 @@
+Application ID: RIC6e2cc812
+Title: Smart Flood Detection and Traffic Management System: An IoT and Machine  Learning Approach for Urban Resilience 
+Abstract: Urban flooding poses significant challenges to metropolitan areas, particularly in cities like Guwahati, Assam. Monsoon-induced waterlogging creates severe traffic disruptions and safety hazards. Generally, mitigation is based on targeting river-basin floods, while hyperlocal urban sensing is less common. There exists a gap in integrating flood alerts with traffic management to mitigate congestion and safety risks. This work presents a solar-powered IoT and ML system fusing real-time drainage water-level sensing with short-term probabilistic flood forecasts for automated traffic rerouting. Edge nodes are equipped with ultrasonic non-contact level sensors and tipping-bucket rain gauges. Communication happens over LoRaWAN to a cloud backend and XGBoost/LSTM-based models predict localized flood risk. The model uses node threshold logic for immediate alert and cloud-based short-horizon probabilistic forecast. This enables proactive traffic routing decisions using uncertainty estimates from the model. In effect, risk exposure is minimized, and traffic congestion is reduced. The design is low-maintenance, suitable for resource constrained urban settings, and intended for pilot deployment and evaluation in Guwahati.
+Keywords: IoT, Flood Detection, Traffic Management, Machine Learning, Solar Power, Urban   Resilience, Smart Cities, Water Level Monitoring
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Dhrishit Goswami, dhrishit_ug_24@civil.nits.ac.in, Student, BTech at NIT Silchar
+Author 2: Debangshu Mounas, debangshu_ug_24@mech.nits.ac.in, Student, BTech at NIT Silchar
+Author 3: Nakibul Islam, nakibul_ug_24@ece.nits.ac.in, Student, BTech at NIT Silchar
+
+Corresponding Author: Dhrishit Goswami (dhrishit_ug_24@civil.nits.ac.in)
+
+--- Presenter ---
+Dhrishit Goswami, dhrishit_ug_24@civil.nits.ac.in, Student, BTech at NIT Silchar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 16:51:28

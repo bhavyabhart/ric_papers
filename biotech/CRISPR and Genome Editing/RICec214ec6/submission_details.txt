@@ -1,0 +1,27 @@
+Application ID: RICec214ec6
+Title: Enhanced Stability and Protein Transduction of Recombinant Pancreatic-Specific Transcription Factors for β-cell Reprogramming
+Abstract: A major objective of regenerative medicine is the generation of functional pancreatic β-cells for the treatment of insulin-dependent diabetes. While viral genome–based integration methods have been employed to achieve this, their clinical translation remains limited due to concerns over insertional mutagenesis and genomic instability. Recombinant protein–based reprogramming offers a promising alternative, providing a safer approach that circumvents the risks associated with viral integration. However, a key limitation to their broader application remains the challenge of maintaining long-term stability during storage. In this study, we focused on optimizing storage conditions for a cocktail of recombinant transcription factors—PDX1, NGN3, MAFA, and PAX4—produced in E. coli, to enable their use in subsequent in vitro cell culture applications. To assess stability, we employed dynamic light scattering (DLS), zeta potential measurements, rheometry, and Thioflavin T assays. These analyses demonstrated that the transcription factor cocktail retained stability and remained free of aggregation when stored in phosphate buffer supplemented with 20% glycerol. Results from MTT assay have demonstrated that 20% glycerol is optimum for maintaining the cell viability without compromising the aggregation. Furthermore, immunostaining experiments revealed that incorporating L-arginine during the purification process markedly enhanced cellular uptake of the recombinant proteins, improving their efficiency in protein transduction assays. Together, these findings highlight practical strategies for improving the storage and functional delivery of recombinant transcription factors expressed in bacterial systems. Our optimized conditions provide a framework for advancing their use in cell culture–based studies and, potentially, in therapeutic applications requiring long-term preservation and effective intracellular delivery of recombinant proteins.
+Keywords: Transcription factors, Recombinant proteins, L-arginine, Protein transduction.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Naveen Raj , naveenraj@iitg.ac.in, Research scholar, IIT Guwahati
+Author 2: Karthikeyan Kandhan, k.karthikeyan@iitg.ac.in, M. Tech, IIT Guwahati
+Author 3: Dhaya shankaran P, p.dhaya@iitg.ac.in, M. Tech, IIT Guwahati
+Author 4: Subramanian, subramanian.v@iitg.ac.in, M. Tech, IIT Guwahati
+Author 5: Rajkumar P. Thummer, rthu@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Rajkumar P. Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Naveen Raj , naveenraj@iitg.ac.in, Research scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:02:10

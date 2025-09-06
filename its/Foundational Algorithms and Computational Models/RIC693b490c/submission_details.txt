@@ -1,0 +1,20 @@
+Application ID: RIC693b490c
+Title: Coherent Structure Dynamics of Heat Transfer in Wakes of an Inclined Elliptical Cylinder : A Novel Lagrangian Framework
+Abstract: This work presents a novel Lagrangian-based framework to analyze forced convective heat transfer in the unsteady wake of a heated elliptical cylinder inclined between 0°–90° at Re = 100 and Pr = 0.71. The framework correlates Nusselt number evolution with trajectories of active saddle points, identified at intersections of repelling and attracting Lagrangian Coherent structures. Within a precisely defined observational domain, saddle point dynamics consistently align with heat transfer trends. Oblique displacement enhances heat transfer via repelling LCS shedding, while parallel motion weakens it. The framework enables predictive identification of transitional events and introduces displacement metrics for peak thermal efficiency.
+Keywords: Forced convective heat transfer, Inclined Elliptical cylinder, Lagrangian Coherent Structures (LCSs), Finite-Time Lyapunov Exponent (FTLE), Saddle point dynamics, Nusselt number evolution, LCS shedding, Heat transfer enhancement
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Pratham Singh, s.pratham@iitg.ac.in, Research Scholar, Department of Mathematics, Indian Institute of Technology Guwahati, Assam 781039, India
+Author 2: Raghav Singhal, rsinghal@ucdavis.edu, Post-Doctorate Fellow, Department of Computer Science, University of California, Davis,CA 95616 USA
+Author 3: Jiten Chandra Kalita, jiten@iitg.ac.in, Professor, Department of Mathematics Indian Institute of Technology Guwahati, Assam India-781039
+
+Corresponding Author: Pratham Singh (s.pratham@iitg.ac.in)
+
+--- Presenter ---
+Pratham Singh, s.pratham@iitg.ac.in, Research Scholar, Department of Mathematics, Indian Institute of Technology Guwahati, Assam 781039, India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-16T09:47:54.236619

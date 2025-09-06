@@ -1,0 +1,21 @@
+Application ID: RICd2b4533f
+Title: Electrochemical and optical analysis of inkjet-printed silver ink droplets on various modified substrates 
+Abstract: This study investigates the electro-chemical and optical properties of silver (Ag) ink droplets printed via Dimatix inkjet technology on various substrates, including PDMS (bare, APTES-functionalized, UV-ozone, plasma-treated), PET, glass (modified/unmodified), and PMMA. UV-Vis spectroscopy assessed optical absorption, while cyclic voltammetry, capacitance–voltage, and frequency-dependent measurements probed electro-chemical responses. Results show that substrate surface treatment significantly influences droplet formation, adhesion, conductivity, and sensor performance. UV-ozone and plasma treatments improve wettability, coating uniformity, and charge transfer. Comparative analysis highlights the importance of substrate engineering for tuning optical and electro-chemical behaviour, offering insights for printed electronics, flexible sensors, and wearable devices.
+Keywords:  Inkjet printing, silver(Ag) ink, substrate surface modification, electro-chemical and optical characterization, printed conductive pattern
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Shamsuzzaman Suman, shamsuzzaman@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Assam, India. 
+Author 2: Srijita De, d.srijita@iitg.ac.in, Student, Centre for Nanotechnology, Indian Institute of Technology Guwahati, Assam, India.
+Author 3: Sachin Kumar Sharma, sachin.ks@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Assam, India. 
+Author 4: Dipankar Bandyopadhyay, dipban@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Assam, India. 
+
+Corresponding Author: Shamsuzzaman Suman (shamsuzzaman@iitg.ac.in)
+
+--- Presenter ---
+Shamsuzzaman Suman, shamsuzzaman@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati, Assam, India. 
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:29:30

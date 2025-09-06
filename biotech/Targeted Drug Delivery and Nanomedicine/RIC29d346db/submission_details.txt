@@ -1,0 +1,19 @@
+Application ID: RIC29d346db
+Title: Metal Catalysed Synthesis of Biologically Active Quinoline Derivatives from Chalcones
+Abstract: The Copper(II) Acetate-catalysed aerobic one-pot synthesis of 2-aryl-3-acylquinolines was utilized to efficiently prepare biologically active quinoline derivatives from α,β-unsaturated ketones (chalcones) and 2-aminobenzyl alcohol under environmentally benign conditions. This tandem reaction combines oxidative cyclisation and condensation to produce highly functionalised quinolines with significant pharmacological relevance. The products were thoroughly characterized by IR, NMR, and mass spectrometry, confirming structural integrity and purity. This study showcases a sustainable and versatile synthetic route to medicinally relevant heterocyclic compounds with broad substrate compatibility and synthetic applicability.
+Keywords: quinoline synthesis, copper(II) acetate, chalcones
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rashi Saini, rashi.saini@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+Author 2: Dr. Sasidhar B. Somappa, drsasidharbs@niist.res.in, Senior Principal Scientist , CSIR- National Institute for Interdisciplinary Science and Technology (NIIST)
+
+Corresponding Author: Dr. Sasidhar B. Somappa (drsasidharbs@niist.res.in)
+
+--- Presenter ---
+Rashi Saini, rashi.saini@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 13:16:35

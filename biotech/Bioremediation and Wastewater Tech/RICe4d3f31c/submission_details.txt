@@ -1,0 +1,20 @@
+Application ID: RICe4d3f31c
+Title: Cloning and expression of a novel polyphenol oxidase; laccase belonging to Auxiliary Activity family 1 from Bacteroides ovatus ATCC 8483
+Abstract: Laccase (E.C.1.10.3.2) is a multi-copper oxygen: benzenediol oxidoreductase enzyme that possesses the capability to mediate oxidation of a wide range of non-phenolic and phenolic compounds. The broad substrate specificity of laccase makes it highly applicable in various fields of bioremediation, cosmetics and biorefineries. In this study, a single catalytic domain of multicopper dependent polyphenol oxidase; laccase was cloned from the genome of Bacteroides ovatus ATCC 8483 (BoAA1). The 0.813 kb gene (Accession no. ALJ49233) was amplified using polymerase chain reaction (PCR) at an optimized annealing temperature of 54⁰C and was analysed using 0.8% (w/v) agarose gel, which showed amplification at desired size of 0.813 kb. The amplified DNA was subjected to restriction digestion using NheI and EcoRI enzymes and ligated into pET28a(+) expression vector. Selection of positive E. coli DH5α transformants was conducted using culture PCR, which showed desired amplification at 0.8 kb in case of all the 5 selected colonies. Plasmid was isolated from positive clones and transformed into E. coli BL21 (DE3) cells. Selected colonies were grown at 37⁰C until A600 was 0.4 and induced using 1.0 mM isopropyl-d-thiogalactopyranoside (IPTG) and 0.2 mM CuSO4 at 24⁰C. Overexpression of BoAA1 gene was analyzed using 12% (w/v) SDS-PAGE, which showed bands at desired protein size of 30.8 kDa. The recombinant protein was purified using immobilized metal-ion affinity chromatography (IMAC)-Nickel Nitrilotriacetic acid (Ni-NTA) and analyzed using 12% (w/v) SDS-PAGE. SDS-PAGE showed a single band of purified protein at ~30.8 kDa. The preliminary activity of purified BoAA1 laccase was checked by its ability to degrade the synthetic dye, Congo red. Purified BoAA1 enzyme showed 50% degradation of 0.05% (w/v) Congo red within 15 min of incubation at 37 ⁰C. The purified enzyme will further be biochemically analyzed using guaiacol and 2,2'-azino-bis(3-ethylbenzothiazoline-6-sulfonic acid (ABTS) as substrates. 
+Keywords: laccase, polyphenol oxidase, oxidoreductases, bioremediation, synthetic dyes
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: SHUBHADA SHANKAR CHAUDHARI, c.shubhada@iitg.ac.in, Mtech student, Indian Institute Of Technology Guwahati
+Author 2: Ashwani Kumar Verma, v.ashwani@iitg.ac.in, PhD student, Indian Institute of Technology, Guwahati
+Author 3: Arun Goyal, arungoyl@iitg.ac.in, Professor, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Arun Goyal (arungoyl@iitg.ac.in)
+
+--- Presenter ---
+SHUBHADA SHANKAR CHAUDHARI, c.shubhada@iitg.ac.in, Mtech student, Indian Institute Of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 10:25:56

@@ -1,0 +1,19 @@
+Application ID: RIC07cbcf51
+Title: A Priori Error Analysis of the Weak Galerkin Finite Element Method for 2D Singularly Perturbed Reaction–Diffusion Problems
+Abstract: This work presents an a priori error analysis of the weak Galerkin finite element method (WGFEM) applied to two-dimensional singularly perturbed reaction–diffusion problems. To capture the boundary layers of such problems accurately, the analysis is carried out on a Bakhvalov–Shishkin mesh, which provides a refined distribution of mesh points near boundary layers while maintaining computational efficiency in regular regions. Rigorous a priori error estimates are derived for the proposed weak Galerkin scheme in suitable energy norms, demonstrating uniform convergence
+Keywords: Singularly perturbed problems, weak Galerkin FEM, Bakhvalov–Shishkin mesh.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Arijit Pal, p.arijit@iitg.ac.in, Research scholar, Department of Mathematics, IIT Guwahati.
+Author 2: Arijit Pal, natesan@iitg.ac.in, Professor, Department of Mathematics, IIT Guwahati.
+
+Corresponding Author: Arijit Pal (natesan@iitg.ac.in)
+
+--- Presenter ---
+Arijit Pal, p.arijit@iitg.ac.in, Research scholar, Department of Mathematics, IIT Guwahati.
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 12:32:45

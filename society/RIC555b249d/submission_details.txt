@@ -1,0 +1,28 @@
+Application ID: RIC555b249d
+Title: Phase Modulated Chiral Single Photon Scattering with Topological Waveguide
+Abstract:  We investigate chiral single-photon scattering in one-dimensional topological waveguides coupled to a Λ-type quantum emitter. The Λ-type atom consists of ground state ∣𝑔⟩, excited state ∣e⟩, and metastable state ∣a⟩.  The atomic transition ∣𝑔⟩→∣𝑒⟩ couples simultaneously to both sublattice sites A and B of the unit cell with phase-modulated strengths, and transition ∣a⟩→∣𝑒⟩ is coupled with an external control field of Rabi frequency Ω. Topological waveguide formed from coupled resonator arrays with nontrivial band topology provide robust light transport that is immune to backscattering and imperfections caused by fabrication disorder. Such robustness makes them an ideal platform for realizing scalable quantum communication and direction-dependent photon transport. The emitter's dissipation and the local phase-dependent coupling together break time-reversal symmetry, enabling chiral single photon scattering.
+
+Using a scattering formalism, we derive analytical expressions for photon transmission under left and right incidence. Our results show that in the absence of a classical control field, the Λ emitter acts as a resonant mirror, with transmission or blockade of a single photon for left and right incidence governed by phase modulation. The addition of a coherent control field further enriches the dynamics, giving rise to electromagnetically induced transparency (EIT)-like interference and sharper resonances. Phase modulation enhances nonreciprocal transmission, confirming strong chiral scattering in this robust topological platform.
+
+Overall, this work demonstrates that combining phase control with dissipation in topological waveguide–QED systems enables tunable, disorder-immune, and direction-dependent photon transport. These findings open pathways toward quantum isolators, circulators, and reconfigurable photonic devices for advanced optical networks and quantum information processing.
+Keywords: single photon scattering, chiral scattering, topological waveguide, nonreciprocity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Gunjan Yadav, y.gunjan@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: None, None, None, None
+
+Corresponding Author: Gunjan Yadav (y.gunjan@iitg.ac.in)
+
+--- Presenter ---
+Gunjan Yadav, y.gunjan@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 10:20:13

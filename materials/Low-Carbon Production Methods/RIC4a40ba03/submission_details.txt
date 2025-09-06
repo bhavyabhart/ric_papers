@@ -1,0 +1,22 @@
+Application ID: RIC4a40ba03
+Title: The Role of Metallurgists in Achieving Viksit Bharat 2047
+Abstract: Iron and steel remain the economic backbone of a nation. India produced 151-million-ton of crude steel in FY 2024–25, with capacity near 200 MTPA (million ton per annum), and targets of 300 MTPA by 2030 and 500 MTPA by 2047. The global steel output is 1880 MTPA during FY 2024–25, with China producing over 1000 MTPA. India's demand-driven approach offers better alignment than China’s export led oversupply. Metallurgists must lead in capacity planning, manpower building, plant design optimization using digital twin technology, and long-term industrial policy which has many challenges. Aluminium, titanium, copper, and rare earth elements (REEs) underpin strategic metal industries. India’s aluminium output (3.84 MTPA) is one-tenth of China’s (41 MTPA) and relies on the energy-intensive Hall–Héroult process. China is deploying hydrometallurgical aluminium chloride electrolysis using green power, reducing emissions and power costs. Indian metallurgists must adopt low-temperature refining routes, integrate solar/hydropower into smelters, develop inert anodes, and utilize digital twin technology for optimizing potline efficiency and reducing energy consumption. The Indian defence industries need Ni based superalloys and Ti alloys to deliver high strength and thermal resistance in many equipment. India needs to scale vacuum induction melting, investment casting, directional solidification, and electron beam welding. Recent titanium welding for deep sea structures marks progress, but scaling remains essential. Indian R & D (DMRL) and defence industries e.g. MIDHANI are advancing industrial alloys (Ti 10V 2Fe 3Al), near isothermal forging, and copper titanium systems which needs more attention. REEs are crucial for electric vehicles, clean energy, and defence industries. India holds substantial REEs reserves, fifth largest globally, yet lacks full-scale refining capacity. The National Critical Mineral Mission offers incentives for domestic magnet manufacturing, recycling, and value chain development. To deliver Viksit Bharat 2047, metallurgists must champion digitalization, critical-mineral autonomy, green refining, and alloy innovation. 
+Keywords: Viksit Bharat, Metallurgists role, Iron and steel, Critical metals, Production challenges
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Advait Pathak, advait.student.met22@itbhu.ac.in, 4th year Dual Degree Student, Metallurgical Engineering, IIT (BHU) Varanasi
+Author 2: Ashutosh Srivastava, ashutosh.ksrivastava.met22@itbhu.ac.in, 4th year B-Tech Student, Metallurgical Engineering, IIT (BHU) Varanasi
+Author 3: Ashutosh Singh, ashutosh.singh.met22@itbhu.ac.in, 4th year B-Tech Student, Metallurgical Engineering, IIT (BHU) Varanasi
+Author 4: Girija Shankar Mahobia, gsm.met@iitbhu.ac.in, Professor, Metallurgical Engineering, IIT (BHU) Varanasi
+Author 5:  Ramesh Chandra Gupta, rcgupta.bhu@gmail.com, Former Professor in Metallurgy &   Head, Dept of Met Engg, IIT-BHU , IIT (BHU) Varanasi
+
+Corresponding Author: Advait Pathak (advait.student.met22@itbhu.ac.in)
+
+--- Presenter ---
+Advait Pathak, advait.student.met22@itbhu.ac.in, 4th year Dual Degree Student, Metallurgical Engineering, IIT (BHU) Varanasi
+
+Mode of Presentation: poster
+Submitted At: 2025-08-14T15:48:02.541167

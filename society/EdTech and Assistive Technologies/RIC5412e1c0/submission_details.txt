@@ -1,0 +1,24 @@
+Application ID: RIC5412e1c0
+Title: Design of a handheld planetarium to enhance astronomy education for children
+Abstract: This project develops an innovative handheld planetarium system that integrates a Raspberry Pi 4, MPU9250 9-axis sensor, joystick controls, and KStars astronomical software to deliver an immersive portable astronomy experience through a handheld projector. The system combines motion sensing, intuitive user controls, and real-time astronomical visualization to create an interactive sky mapping device that can be used anywhere. Traditional planetarium experiences are limited to fixed locations and large installations, making astronomy education and stargazing less accessible to the general public. This project addresses the growing need for portable, interactive astronomy tools that can bring the night sky experience to any location, making astronomical education more engaging and accessible to students, educators, and astronomy enthusiasts. The primary challenge this project tackles is the lack of portable, intuitive astronomy visualization tools that provide real-time, motion-responsive sky mapping. Current solutions either require desktop computers with complex software installations or lack the interactive capabilities that make astronomy exploration engaging. Additionally, traditional star charts and mobile apps fail to provide the immersive, projected experience that enhances understanding of celestial movements and relationships. The project leverages the computational power of the Raspberry Pi 4 as the central processing unit, running KStars software for accurate astronomical calculations and sky rendering. The MPU9250 sensor provides 9-axis motion tracking (accelerometer, gyroscope, and magnetometer data) to enable intuitive orientation-based navigation of the night sky. Joystick controls offer precise manual navigation and menu interaction, while the handheld projector delivers the visual output in a portable format. The intervention involves creating a seamless integration between hardware sensors and astronomical software through custom Python programming. The MPU9250 sensor data is processed to translate physical device movements into corresponding sky map rotations and orientations. The joystick interface provides supplementary controls for zooming, object selection, and menu navigation, while KStars handles the complex astronomical calculations.
+Keywords: Portable Planetarium,Real-time Sky Mapping,Interactive Astronomy Visualization,Educational Technology
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Harsh P, harsh.p@iitg.ac.in, Student, IIT Guwahati
+Author 2: Dr Pankaj Upadhyay, pankaj.upadhyay@iitg.ac.in, Assoc Professor, IIT Guwahati
+
+Corresponding Author: Dr Pankaj Upadhyay (pankaj.upadhyay@iitg.ac.in)
+
+--- Presenter ---
+Dr Pankaj Upadhyay, pankaj.upadhyay@iitg.ac.in, Assoc Professor, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 16:10:58

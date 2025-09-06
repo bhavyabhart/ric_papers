@@ -1,0 +1,28 @@
+Application ID: RICc918989c
+Title: Application of Endophyte and Superabsorbent Polymers to Soil Improves Growth, Yield and Yield attributes of Tomato under Water Deficit Stress
+Abstract: Drought severely reduces growth and yield in tomato, particularly in the sensitive cultivar Pusa Ruby (Solanum lycopersicum L.). This study evaluated a tomato-derived endophyte and superabsorbent polymers (SAP) for improving drought resilience. Pot trials under irrigated (30% field capacity) and drought (16%) regimes tested four treatments: Control, Hydrogel (H⁺), Endophyte (E⁺), and Hydrogel+Endophyte (H⁺E⁺). The H⁺E⁺ treatment enhanced root biomass, shoot growth, chlorophyll, and water status, while boosting antioxidant activity, phenolics, flavonoids, and fruit quality. Hydrogel improved soil water retention, while endophytes promoted nutrient mobilization and stress signalling. Together, they improved water-use efficiency, offering a sustainable strategy for climate-resilient tomato
+Keywords: hydrogel, plant growth-promoting endophytes, drought stress tolerance, water use efficiency, root architecture, , rhizosphere engineering, precision agriculture
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Deepak Kumar, deepakk6007@iitg.ac.in, PhD scholar, IIT Guwahati
+Author 2: Madhav Dwivedi, d.madhav@iitg.ac.in, PhD scholar, IIT Guwahati
+Author 3: Sreedeep S, srees@iitg.ac.in, professor, IIT Guwahati
+Author 4: Uttam Manna, umanna@iitg.ac.in, Professor, IIT Guwahati
+Author 5: Suvendra Kumar Ray, dpdeepakkr@gmail.com, Professor, Tezpur cental university
+Author 6: Lingaraj Sahoo, ls@iitg.ac.in, Professor, Dept. of BSBE, IIT Guwahati
+
+Corresponding Author: Lingaraj Sahoo (ls@iitg.ac.in)
+
+--- Presenter ---
+Deepak Kumar, deepakk6007@iitg.ac.in, PhD scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 18:41:37

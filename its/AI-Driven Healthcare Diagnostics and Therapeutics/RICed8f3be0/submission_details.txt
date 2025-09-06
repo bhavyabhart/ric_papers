@@ -1,0 +1,18 @@
+Application ID: RICed8f3be0
+Title: SmartCare: Automatic Medicine Dispenser with Web‑Based Health & Environment Monitoring
+Abstract: SmartCare is an affordable, IoT-enabled system that automates medication adherence and continuous monitoring for older adults. A secure dispenser releases a single dose at scheduled times with local audio-visual prompts and lockout to prevent double dosing. Integrated sensors capture heart rate, SpO₂, indoor air quality, and humidity; data streams to a web dashboard that stores time-series records, visualizes trends, and computes adherence and anomaly alerts. Custom thresholds, escalation to caregivers, and buffering ensure timely notifications. Hardware uses ESP32 with battery backup. The design targets accuracy, usability, low cost, and deployment in home and assisted-living settings.
+Keywords: medication adherence, elderly care, IoT, SpO₂, heart rate, indoor air quality, humidity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ankit Maurya, akmaurya@gmail.com, Student, SBGJ Guwahati
+
+Corresponding Author: Ankit Maurya (akmaurya@gmail.com)
+
+--- Presenter ---
+Ankit Maurya, akmaurya@gmail.com, Student, SBGJ Guwahati
+
+Mode of Presentation: model
+Submitted At: 2025-08-19 17:08:48

@@ -1,0 +1,19 @@
+Application ID: RICabb90758
+Title: CXCR4 as a Theraputic Target in Neuroblastoma: A Literature Review
+Abstract: Neuroblastoma is a highly aggressive childhood cancer with poor outcomes in high-risk cases, especially those with MYCN amplification. The CXCR4/CXCL12 axis plays a crucial role in tumor growth, survival, and bone marrow metastasis, further enhanced by inflammatory cytokines. Targeting CXCR4 with antagonists like BL-8040 shows promise in disrupting tumor–microenvironment interactions, promoting apoptosis, and reducing growth. Combining CXCR4 inhibitors with PI3K/Akt or MAPK/ERK blockade may enhance efficacy. Additionally, CXCR4-based theranostics, such as ⁶⁸Ga-Pentixafor PET imaging, support personalized treatment and targeted therapy. Overall, CXCR4 targeting offers a promising avenue to improve survival in high-risk neuroblastoma.
+Keywords: Neuroblastoma, CXCR4, Therapy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Eshani De, d.eshani@iitg.ac.in, M.Tech. Student, IIT Guwahati
+Author 2: Prof. Bithiah Grace Jaganathan, bithiahgj@iitg.ac.in, Professor, IIT Guawahati
+
+Corresponding Author: Prof. Bithiah Grace Jaganathan (bithiahgj@iitg.ac.in)
+
+--- Presenter ---
+Eshani De, d.eshani@iitg.ac.in, M.Tech. Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 10:47:50

@@ -1,0 +1,20 @@
+Application ID: RICf121d7f1
+Title: Palladium Catalyzed C(sp3)–H Alkylation of 8-Methylquinolines with Aziridines: Access to Functionalized γ-Quinolinylpropylamines
+Abstract: Palladium-catalyzed directed site-selective C(sp3)–H alkylation of 8-methylquinolines has been accomplished using aziridine as the alkylating source via a sequential C–H and C–N bond activation process. The site selectivity, functional group tolerance and possible late-stage modifications are important practical features of this reaction.
+Keywords: Intrinsic directing group, sp3 C-H alkylation, versatile C-3 synthon, Ample substrate scope, Natural product and drug mutation.
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1039/D4CC05275G
+
+--- Authors ---
+Author 1: ANITA SAHOO, s.anita@iitg.ac.in, SRF, IIT Guwahati
+Author 2: Tharmalingam Punniyamurthy, tpunni@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Tharmalingam Punniyamurthy (tpunni@iitg.ac.in)
+
+--- Presenter ---
+ANITA SAHOO, s.anita@iitg.ac.in, SRF, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:24:06

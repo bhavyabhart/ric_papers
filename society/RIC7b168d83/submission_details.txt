@@ -1,0 +1,18 @@
+Application ID: RIC7b168d83
+Title: Biomedical Engineering: Transforming Healthcare Through Innovation
+Abstract: Biomedical engineering, a fusion of engineering and biology, significantly contributes to healthcare by enhancing patient care and addressing diverse medical challenges. Technological advancements have revolutionised healthcare, and biomedical engineers have made remarkable strides in improving medical equipment like thermometers, pacemakers, MRIs, dialysis machines, and diabetic kits. These advancements have increased effectiveness and safety, leading to improved patient outcomes. Biomaterials like stunts, artificial heart valves, grafts, and implants repair or replace damaged tissue, reducing complications. Biomedical engineers have also developed prosthetic limbs and orthotic devices through biomechanics. Imaging techniques like CT scans, MRIs, and ultrasounds aid in patient diagnosis and monitoring. Wearable sensors, smartwatches, and glucose monitors have become integral to managing health conditions. As technology advances, biomedical engineering aims for personalised medicine, tailoring treatments to individual genetic makeup for enhanced drug delivery and robotic surgical systems. This exciting field offers solutions that transform lives.  
+Keywords: Biomedical engineering, healthcare, biomaterials, personalised medicine, robotic surgeries
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Yashika Gahlaut, yashika.gahlaut2025@vitstudent.ac.in, student, Vellore Institute of Technology, Chennai
+
+Corresponding Author: Yashika Gahlaut (yashika.gahlaut2025@vitstudent.ac.in)
+
+--- Presenter ---
+Yashika Gahlaut, yashika.gahlaut2025@vitstudent.ac.in, student, Vellore Institute of Technology, Chennai
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:20:40

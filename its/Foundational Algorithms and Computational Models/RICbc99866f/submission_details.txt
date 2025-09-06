@@ -1,0 +1,31 @@
+Application ID: RICbc99866f
+Title: Nurse Scheduling Problem: A Case of Trauma Center, BHU
+Abstract: This thesis tackles the pressing challenge of nurse allocation and scheduling at the Trauma Center, Banaras Hindu University (BHU), where manual rosters remain the norm, making the process slow and often inefficient. While optimization-based scheduling is common in manufacturing, logistics, and education, its use in healthcare is limited due to manual dependence, lack of technical adoption, unpredictable patient inflows, inadequate data infrastructure, and absence of customizable solutions.
+This study proposes a data-driven, constraint-based optimization framework integrating patient arrival patterns and nurse service times. All constraints are drawn from the Emergency Unit’s real operational requirements, ensuring direct applicability.
+To address the high computation times of traditional optimization, a tailored heuristic was developed to pre-process shift-wise patient arrivals, ward-specific service times, and upper limits on nurse requirements. The refined model was then implemented using Integer Linear Programming (ILP) in Gurobi Optimizer 12.0.1, customized for the 13 wards of the Emergency Unit. The system supports flexible constraint modification to meet administrative needs.
+Optimized allocations were compared with the hospital’s manual schedule. To handle uncertainties such as sudden leave patterns or patient surges, a buffer of two nurses per ward was included. The model also calculates the maximum leave days permissible for each nurse over a 28-day cycle, aiding leave management and planning.
+Validation using the following month’s patient data confirmed that calculated nurse requirements matched actual demand, reinforcing the robustness of the model based on four months of historical data.
+This research delivers a practical, scalable, and adaptable scheduling solution that blends healthcare data analytics with modern optimization techniques. It produces efficient, ward-specific rosters, improving resource utilization and operational efficiency in the Emergency Unit, and demonstrates how optimization can be effectively implemented in resource-constrained healthcare environments.
+
+
+Keywords: Nurse Scheduling, Resourse allocation, Healthcare Optimization, Gurobi Optimizer, ILP, Emergency Ward Management, Data-Driven Scheduling, Hospital Staffing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: SHANTANU SEN, shantanu.sen.cd.mec20@iitbhu.ac.in, Student, IIT BHU
+Author 2: Dr. Cherian Samuel, csamuel.mec@iitbhu.ac.in, Associate Professor, IIT BHU
+
+Corresponding Author: SHANTANU SEN (shantanu.sen.cd.mec20@iitbhu.ac.in)
+
+--- Presenter ---
+SHANTANU SEN, shantanu.sen.cd.mec20@iitbhu.ac.in, Student, IIT BHU
+
+Mode of Presentation: poster
+Submitted At: 2025-08-18T09:10:47.075619

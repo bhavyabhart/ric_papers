@@ -1,0 +1,19 @@
+Application ID: RIC42599b29
+Title: Utilization of Corn Cob Pyrolyzed Biochar for Dye Adsorption and Spent-Biochar Energy Assessment
+Abstract: The study investigates corn cob–derived biochar as a sustainable adsorbent for dye removal and its subsequent energy recovery potential. Corn cobs, an abundant agro-waste, were pyrolyzed at 650 °C to produce porous, carbon-rich biochar with high surface area and functional groups favorable for adsorption. Adsorption efficiency will be evaluated under varying pH, dosage, and dye concentration using UV-Vis analysis. Post-adsorption, spent biochar’s calorific value will be assessed for fuel application. The dual-purpose approach aims to integrate wastewater remediation with renewable energy recovery, maximizing resource utilization and sustainability.
+Keywords: Corn Cob, Pyrolysis, Biochar, Dye Adsorption, Spent-Biochar Energy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Akshay Sopan Shelke, 24mt0037@iitism.ac.in, M.Tech. Student, Department of Fuel, Minerals and Metallurgical Engineering, Indian Institute of Technology (Indian School of Mines) Dhanbad – 826004, Dhanbad, Jharkhand, India
+Author 2: Barun Kumar Nandi, barun@iitism.ac.in, Associate Professor, Department of Fuel, Minerals and Metallurgical Engineering, Indian Institute of Technology (Indian School of Mines) Dhanbad – 826004, Dhanbad, Jharkhand, India
+
+Corresponding Author: Barun Kumar Nandi (barun@iitism.ac.in)
+
+--- Presenter ---
+Akshay Sopan Shelke, 24mt0037@iitism.ac.in, M.Tech. Student, Department of Fuel, Minerals and Metallurgical Engineering, Indian Institute of Technology (Indian School of Mines) Dhanbad – 826004, Dhanbad, Jharkhand, India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 14:26:44

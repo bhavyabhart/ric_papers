@@ -1,0 +1,27 @@
+Application ID: RICafda19dc
+Title: The Ever-Changing Face of Malaria: Insights from Global and Indian Genomic Diversity of Plasmodium falciparum
+Abstract: The extensive genetic diversity of Plasmodium falciparum underlies its remarkable adaptability and represents a major obstacle to sustainable malaria control. Analyses of more than 33,000 global parasite genomes reveal pronounced continental structure, frequent recombination, and rapid selective sweeps at loci associated with drug resistance and host immunity. The repeated emergence of kelch13 mutations and the spread of the KEL1/PLA1 lineage bearing piperaquine-resistant pfcrt alleles exemplify the evolutionary impact of both soft and hard sweeps. Concurrently, deletions in pfhrp2 and pfhrp3 compromise HRP2-based rapid diagnostic tests, while strong antigenic diversity in var, VAR2CSA, and vaccine candidate genes (e.g., AMA1, RH5) undermines vaccine efficacy and highlights the need for multi-allele or mosaic approaches. In South Asia, Indian P. falciparum populations displays peculiar signatures of diversity, including elevated mitochondrial variation, novel haplotypes, and moderate population substructure. Distinct regional clusters are observed across Assam, Jharkhand, Odisha, Goa and Mangalore, while whole-genome comparisons indicate closest genetic ties to parasites from Bangladesh and Myanmar, consistent with cross-border exchange. Surveillance further reveals the predominance of the pfcrt SVMNT haplotype, high frequencies of pfdhfr–pfdhps resistance markers, and the absence of validated kelch13 artemisinin-resistant alleles, although alternative candidate markers are emerging. Across Africa, parasite populations are characterized by fine-scale substructure and extensive cross-border connectivity, underscoring the need for coordinated regional interventions. Overall, these findings demonstrate how parasite genomic diversity both reflects evolutionary dynamics and directly drives challenges in treatment, diagnostics, and vaccine design, while reinforcing the importance of open, real-time genomic surveillance platforms to guide control and elimination efforts.
+References:
+1.	Tyagi S, Pande V, Das A. Mol Ecol (2014). Whole mitochondrial genome analyses of Indian P. falciparum isolates reveal high diversity, novel SNPs/haplotypes, moderate substructure, and population expansion patterns.
+2.	MalariaGEN Plasmodium falciparum Community Project. eLife (2016). Genomic epidemiology of artemisinin-resistant malaria.
+Keywords: Plasmodium falciparum, Genetic diversity, Antigenic variation, Drug resistance
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Monalisha Das, monalisha.das@iitg.ac.in, MTech Student , IIT, Guwahati
+Author 2: Dr. Pranab Goswami, pgoswami@iitg.ac.in, Professor, IIT, Guwahati
+
+Corresponding Author: Dr. Pranab Goswami (pgoswami@iitg.ac.in)
+
+--- Presenter ---
+Monalisha Das, monalisha.das@iitg.ac.in, MTech Student , IIT, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 11:29:48

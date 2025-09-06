@@ -1,0 +1,19 @@
+Application ID: RICa02fe6e6
+Title: Synergistic augmentation of biomethane production from agro-industrial waste
+Abstract: Harnessing energy from agro-industrial residues like sugarcane bagasse (BG) in the form of biomethane can be highly beneficial as a biofuel. However, BG is intermittently available, and its challenging substrate characteristics hinder efficient monodigestion. This limitation can be addressed through co-digestion with perennially available napier grass (NG). This study investigates the effects of substrate-to-inoculum (S/I) ratio and feed-mixing ratio (FMR) on biomethane production. Results revealed that a S/I ratio 0.5 and an FMR 40:60 (BG: NG) yielded the highest biomethane production of 2,640 mL, with a methane yield of 203.5 mL/g-VSadded and a carbon-to-nitrogen ratio of 25.5. Co-digestion performance indices
+Keywords: Bioenergy, synergistic effect, Biogas, Agro-industrial waste
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Nidhi Chhabra Talreja, n.chhabra@iitg.ac.in, Research scholar, Indian Institute of Technology Guwahati
+Author 2: Ajay S. Kalamdhad , kalamdhd@gmail.com, Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Nidhi Chhabra Talreja (n.chhabra@iitg.ac.in)
+
+--- Presenter ---
+Nidhi Chhabra Talreja, n.chhabra@iitg.ac.in, Research scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 06:18:32

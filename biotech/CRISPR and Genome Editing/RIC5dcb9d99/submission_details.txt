@@ -1,0 +1,25 @@
+Application ID: RIC5dcb9d99
+Title: GENERATION OF CELL PERMEANT RECOMBINANT ZSCAN4 PROTEIN FOR VARIOUS BIOLOGICAL APPLICATIONS
+Abstract: Zinc and SCAN domain containing 4 (ZSCAN4) is a transcription factor that plays an important role during early embryonic development. Earlier studies show that ZSCAN4 is specifically expressed during zygote genome activation stage of embryonic development. More importantly, ZSCAN4 regulates length of telomeres in pluripotent stem cells which is crucial in maintaining self-renewal property. Moreover, during reprogramming of mouse fibroblasts to mouse induced pluripotent stem cells (iPSCs), it is reported that inclusion of ZSCAN4 resulted in enhanced efficiency and in generation of genomically stable iPSCs. Furthermore, ZSCAN4 is reported to have a vital role in promoting cancer stem cell phenotype. However, much better understanding of role of ZSCAN4 in PSCs and cancer cells is essential. Therefore, our study aims in generation of purified recombinant human ZSCAN4 protein to understand its precise mechanistic role in a time- and dose-dependent manner. To achieve this, the recombinant ZSCAN4 fusion protein was produced and purified under native conditions from a bacterial system with maximum purity. In addition, we have generated two truncated versions of ZSCAN4 proteins, where one of the key domains is deleted, which will serve as a negative control in our experiments. Then, the characterization of purified ZSCAN4 protein using Western blotting and Circular Dichroism spectroscopy was performed. Additionally, the influence of various factors such as storage buffer, storage temperature and presence of animal-derived products like fetal bovine serum, on the stability and solubility of the purified ZSCAN4 protein was carried out. In addition, we have validated the transduction ability of the purified proteins in mammalian cells using immunocytochemistry. This purified recombinant ZSCAN4 protein toolbox can be used in a time- and dose-dependent manner for understanding its role in various biological applications, namely cell proliferation, telomere length regulation, stem cell generation and maintenance, and genome stability.
+Keywords: ZSCAN4, recombinant protein, protein purification
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rajkumar P Thummer, rthu@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati
+Author 2: Pradeep Kumar Sundaravadivelu, p.sundaravadivelu@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+Author 3: Allan Blessing Harrison Raj Augustine, a.allan@alumni.iitg.ac.in, PhD scholar, Centre for Stem Cell Research, Christian Medical College, Vellore, Tamil Nadu, India
+
+Corresponding Author: Rajkumar P Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Pradeep Kumar Sundaravadivelu, p.sundaravadivelu@iitg.ac.in, PhD scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:01:42

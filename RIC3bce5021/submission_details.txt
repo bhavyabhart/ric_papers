@@ -1,0 +1,20 @@
+Application ID: RIC3bce5021
+Title: Linear and nonlinear propagation of cylindrical vector beams through a nondegenerate four-level atomic system
+Abstract: We investigate the phase-induced susceptibilities associated with both components of the probe vector beam (PVB) within an atomic system. The atoms are prepared in a nondegenerate four-level configuration. The transitions are coupled by a π-polarized control field and two orthogonally polarized components of a PVB. We employ density matrix equations to solve the dynamics of the system in the steady state condition. Our findings demonstrate that the linear susceptibility of the medium is influenced by the phase shift between the control field and the PVB, which characterizes either loss or gain in the system. To validate the linear response of PVB, we present the atomic coherences numerically which align precisely with our analytical findings. Furthermore, the phase shift induces polarization rotation in the vector beams (VBs) as they propagate. We also examine the effects of nonlinearity on the propagation of the VBs through the medium over varying Rayleigh lengths. The phenomena of self-focusing and defocusing are observed for radial, azimuthal, and spiral VBs. Notably, the unique chain-like self-focusing and defocusing result in the formation of consecutively smaller spot sizes with moderate gain. Hence, the mechanisms governing susceptibility control and self-focusing may present promising applications in areas such as transitioning from absorbers to amplifiers, high-resolution microscopy, and optical trapping systems.
+Keywords: Coherent control, light-matter interaction, vector beam, polarization rotation
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: 10.1103/PhysRevA.110.063720
+
+--- Authors ---
+Author 1: Partha Das, partha.2015@iitg.ac.in, PhD student, IIT Guwahati
+Author 2: Tarak Nath Dey, tarak.dey@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Partha Das (partha.2015@iitg.ac.in)
+
+--- Presenter ---
+Partha Das, partha.2015@iitg.ac.in, PhD student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 05:38:36

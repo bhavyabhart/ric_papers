@@ -1,0 +1,20 @@
+Application ID: RIC172c493e
+Title: Indirect Additive Manufacturing: Principles, Processes, and Emerging Applications
+Abstract: Indirect additive manufacturing (IAM) has emerged as a promising strategy to overcome the limitations of conventional additive manufacturing (AM) by decoupling the fabrication of molds, patterns, or sacrificial templates from the final material processing. Unlike direct AM, where the end-use part is printed layer by layer, IAM enables the use of high-performance materials such as ceramics, metals, and composites that are otherwise challenging to process via direct printing routes. In this approach, AM techniques such as stereolithography, fused deposition modeling, and binder jetting are employed to create intermediate structures, which are subsequently used for casting, infiltration, or sintering to obtain the final component. This hybrid route combines the design flexibility of AM with the superior mechanical, thermal, and functional properties of conventionally processed materials. IAM has shown potential in aerospace, biomedical, and tooling applications, where dimensional accuracy, surface finish, and material integrity are critical. However, challenges remain in terms of process optimization, shrinkage control, scalability, and cost-effectiveness. This paper reviews the principles, material systems, and applications of IAM, while highlighting current research gaps and future opportunities for integrating this methodology into industrial manufacturing workflows.
+Keywords: Indirect additive manufacturing (IAM), conventional additive manufacturing (AM), material systems
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ayushi Gupta, ayushig.ip.21@nitj.ac.in, Scholar, DR. B.R AMBEDKAR N.I.T Jalandhar
+Author 2: Narendra kumar, kumarn@nitj.ac.in, Assistant Professor, DR. B.R AMBEDKAR N.I.T Jalandhar
+Author 3: Anish Sachdeva, asacheva@nitj.ac.in, Professor, DR. B.R AMBEDKAR N.I.T Jalandhar
+
+Corresponding Author: Ayushi Gupta (ayushig.ip.21@nitj.ac.in)
+
+--- Presenter ---
+Ayushi Gupta, ayushig.ip.21@nitj.ac.in, Scholar, DR. B.R AMBEDKAR N.I.T Jalandhar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 12:00:26

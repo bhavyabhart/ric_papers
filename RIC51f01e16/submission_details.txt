@@ -1,0 +1,24 @@
+Application ID: RIC51f01e16
+Title: Advancing Disaster Resilience through the CIRT Framework
+Abstract: This paper introduces Community-Integrated Resilience Technology (CIRT), a socio-technical framework that fuses IoT-based sensing, AI-driven forecasting, GIS digital twins, and blockchain-enabled accountability with active community participation. Unlike conventional centralized disaster management, CIRT leverages a multilingual, mobile-first platform for hyperlocal advisories and citizen-contributed data, strengthening early warnings and decision-making. Validated through Indian case studies, CIRT achieved a 40% reduction in response time and a 60% improvement in accountability. By bridging advanced computational tools with grassroots engagement, it advances a proactive, scalable model for disaster resilience in vulnerable regions worldwide.
+Keywords: Community-Integrated Resilience Technology (CIRT); Disaster resilience; IoT-enabled sensing; AI-driven forecasting; GIS digital twins; Blockchain accountability; Citizen-driven resilience 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sreetanvi Balantrapu, sreetusiddhu@gmail.com, Undergraduate student, VIT Chennai
+Author 2: Jeevan Jossy, jeevanjossy14@gmail.com, Undergraduate student, VIT Chennai
+
+Corresponding Author: Jeevan Jossy (jeevanjossy14@gmail.com)
+
+--- Presenter ---
+Sreetanvi Balantrapu, sreetusiddhu@gmail.com, Undergraduate student, VIT Chennai
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 07:45:00

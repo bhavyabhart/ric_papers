@@ -1,0 +1,25 @@
+Application ID: RIC845aea24
+Title: Assessment of Rice Maturity Stage using Dual-Pol EOS-4 Synthetic Aperture Radar Remote Sensing data
+Abstract: Rice is a major cereal crop and staple food for more than half of the population worldwide, with significant crucial socioeconomic importance in India, especially for states located in eastern and northeastern region, like Assam. Effective tracking of rice plant phenological stages is necessary for predicting production risk, crop management, and planning for food security. Although visible and near-infrared remote sensing data provides scalable solutions for crop monitoring, frequent monsoon clouds in areas like Assam drastically reduce their utility. On the contrary, Synthetic Aperture Radar (SAR) overcomes such a limitation with its ability to provide all-weather imagery. With the access of dual-polarimetric (HH and HV) SAR data of E0S-04 SAR (MRS mode) housed by ISRO has opened a way for large-scale applications for agriculture. Conventional SAR-based rice mapping depends upon temporal variations of backscatter intensity values [1–3], but such techniques often fail to fully tap polarimetric information preserved in SAR signals that can be used to derive crop structure and biophysical properties [4–6]. Aiming to overcome such a limitation, this analysis utilizes dual-pol descriptors such as the Cross-pol ratio (q), pseudo scattering type parameter (θc), pseudo entropy parameter (Hc), and Dual-pol Radar Vegetation Index (DpRVI) that are computed from pre-processed E0S-04 SAR data. These parameters showed vigorous relationships with crop development stages by tracking variations in canopy geometry, moisture content, and plant biomass. The study focused on the Morigaon district, Assam, a predominant rice-cultivating area, and employed multi-temporal E0S-04 SAR (MRS mode) acquisitions to characterize rice fields into premature and mature stages. SAR polarimetric parameters C11, C22, q, Hc, θc, and DpRVI were extracted and analyzed at 16 rice fields. Observations showed mature fields had high q, Hc, DpRVI, and low θc, whereas premature fields had stagnant values. Transitional areas showed intermediate trends. 
+Keywords: rice monitoring, polarimetic parameters, food security, remote sensing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Manoj Kumar Munda, manoj.munda@iitg.ac.in, PhD Student, Agro-geoinformatics Lab, School of Agro and Rural Technology,  Indian Institute of Technology Guwahati, Assam, India
+Author 2: Sagar Kumar, sagark4008@iitg.ac.in, M.Tech Student, Agro-geoinformatics Lab, School of Agro and Rural Technology,  Indian Institute of Technology Guwahati, Assam, India
+Author 3: Dipankar Mandal, dmandal@iitg.ac.in, Assistant Professor, Agro-geoinformatics Lab, School of Agro and Rural Technology,  Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Manoj Kumar Munda (manoj.munda@iitg.ac.in)
+
+--- Presenter ---
+Manoj Kumar Munda, manoj.munda@iitg.ac.in, PhD Student, Agro-geoinformatics Lab, School of Agro and Rural Technology,  Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 12:18:17

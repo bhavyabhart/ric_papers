@@ -1,0 +1,32 @@
+Application ID: RIC0fc6c0ce
+Title: On using Mobile Agents for Programming Network of Devices
+Abstract: Objective: 
+In this work, we present a novel multi-agent-based smart device controller that leverages mobile agents. The core idea is to enable multiple remote users to concurrently interact with a device(s) over the network through customized mobile agents. Using Tartarus, a mobile agent platform, remote users can create a mobile agent and attach a program as its payload. The payload program is synonymous to the behaviour the agent needs to exhibit as and when it lands on the specific device in the connected network. The agent thus, migrates over the network to the platforms running on the connected devices and executes its program in each device based on some pre-defined conditions. 
+Methodology: 
+The devices are assumed to be connected together in a specific topology (say, circular). One or more of these devices could act as entry nodes for the agents sent by the remote users. Each user has his/her own dedicated agent. An agent carries with it the job to be executed in the form of a set of commands that form the program carried by it as its payload. A job needs to be executed on a particular device where it finds itself fit. 
+Results: In this work, the architecture was realized on a network of washing machines (real and simulated) connected over Wi-Fi. Tartarus, a multi-agent platform was instantiated on each washing machine to support agent functionalities such as creation, addition of payload, movement of agents, etc. 
+Conclusion:
+The proposed method could be scaled and tested on a set of heterogeneous set of connected devices such as printers, vending machines, etc., too. The fact that the mobile agents can carry programs for multiple as well as different devices allows the proposed method to be used in a plethora of IoT based scenarios where heterogeneous devices need to used.
+Keywords: Agent, Mobile Agent, Payload, Multi-agent system
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sanjoy Das, sanjoy_das@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Gayathri Rangu, gayathri.rangu@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 3: Hitesh Ramrakhiyani, ahitesh@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 4: Shivashankar B. Nair, sbnair@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Sanjoy Das (sanjoy_das@iitg.ac.in)
+
+--- Presenter ---
+Sanjoy Das, sanjoy_das@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 12:14:52

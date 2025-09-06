@@ -1,0 +1,37 @@
+Application ID: RIC4bbd968d
+Title: Flexible photolithographic patterning of metal halide perovskite nanomaterials for advanced anticounterfeiting and information technology.
+Abstract: The rapid surge of the global market and information technology has stirred a significant increase in the 
+demand for anticounterfeiting devices, preventing forgery, piracy of currency, QR codes, and brand 
+security. The conventional anticounterfeit labels can be easily cloned due to insufficient security. And, 
+most of the materials used for the anticounterfeiting and information encryption have minimal to 
+moderate reversibility, limiting their applications for multi-time use. Therefore, reversible, multimodal 
+anticounterfeiting labels need to be explored that combine optical or physical modes are highly reliable, 
+reproducible and harder to replicate. 
+Recently, metal halide perovskite nanocrystals (NCs) having ABX3 crystal structure are emerging due to 
+their remarkable and adjustable photophysical properties such as high photoluminescence, color 
+tunability, narrow emission spectra, defect tolerance, and much more. However, these materials are 
+sensitive to high humidity, temperature, polar solvents, halide exchange process, ion migration, etc, 
+leading to poor stability, which greatly hampers the commercialization of perovskite-based 
+anticounterfeiting devices. Therefore, these NCs pose challenges due to high baking temperature, polar 
+solvents such as developer, photoresist, acetone, and long UV exposure. Here, we reported a novel 
+method for the patterning of perovskite NCs without any use of the harsh photoresist, developer or high
+baking temperature conditions. We have synthesized a lyochromic perovskite material with high 
+reversibility from luminescence to non-luminescence. We have used this patterning method for 
+demonstrating the advanced, highly secure anticounterfeiting labels and information encryption with 
+highly reproducibility, reversibility and reliability. 
+Keywords: Metal halide perovskite; Photolithography; Anticounterfeiting; Reversibility. 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: LATIKA JUNEJA, latika1106@iitg.ac.in, Research scholar, IIT Guwahati
+Author 2: Saikat Bhaumik, s.bhaumik@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: LATIKA JUNEJA (latika1106@iitg.ac.in)
+
+--- Presenter ---
+LATIKA JUNEJA, latika1106@iitg.ac.in, Research scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-03T19:06:16.470583

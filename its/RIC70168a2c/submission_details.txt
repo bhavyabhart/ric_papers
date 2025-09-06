@@ -1,0 +1,27 @@
+Application ID: RIC70168a2c
+Title: Assessment of Dissolved Oxygen Dynamics in a Riverine System Using Theoretical, Field-Based, and Machine Learning Approaches
+Abstract: Dissolved oxygen (DO) is a key parameter governing the health of freshwater ecosystems, reflecting the balance between atmospheric reaeration, photosynthetic oxygen production, and oxygen-consuming processes such as decomposition and oxidation. Adequate DO levels are essential for aquatic biodiversity, biogeochemical cycles, and ecosystem stability. Theoretical estimation of DO saturation (DOsat), based on water temperature, provides a useful baseline, but deviations from field measurements often indicate the influence of organic pollution and hydrological alterations. This study examined the relationship between theoretical DOsat and observed DO across multiple sites along the Nambul River in Imphal, Manipur, Northeast India, monitored weekly over six months. Sampling sites included Naoremthong, Uripok, Naga Drain (BT Road), Near Keishampat, Haobam Marak, and Hiyangthang. The Nambul River drains into Loktak Lake, a Ramsar-listed wetland of international importance, and any deterioration in its water quality has direct ecological consequences for the lake. Physicochemical parameters measured included temperature, pH, turbidity, electrical conductivity (EC), total dissolved solids (TDS), biochemical oxygen demand (BOD), and chemical oxygen demand (COD). Results showed that DO concentrations declined at sites with higher BOD (up to 19 mg/L) and COD (up to 28 mg/L), reflecting organic pollution pressure. Theoretical DOsat values consistently overestimated actual DO, with deviations ranging from 0.5 to 2.5 mg/L. DO deficits were most pronounced at locations with elevated organic loads, suggesting oxygen depletion driven by microbial activity. High turbidity (up to 100 NTU) and suspended solids further contributed to reduced DO through light limitation and organic matter deposition. Machine learning predictions achieved strong accuracy (Test R² = 0.823, RMSE = 0.403, MAE = 0.292), confirming the potential of data-driven models for simulating river oxygen dynamics.
+Keywords: Dissolved Oxygen (DO), Water Quality, Nambul River, Organic Pollution, Machine Learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sudhakar Ningthoujam, sudhakarprime@gmail.com, Research Scholar, National Institute of Technology Manipur
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+Author 5: None, None, None, None
+
+Corresponding Author: Sudhakar Ningthoujam (sudhakarprime@gmail.com)
+
+--- Presenter ---
+Sudhakar Ningthoujam, sudhakarprime@gmail.com, Research Scholar, National Institute of Technology Manipur
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 07:04:20

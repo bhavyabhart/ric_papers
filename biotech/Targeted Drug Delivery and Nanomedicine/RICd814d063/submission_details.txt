@@ -1,0 +1,21 @@
+Application ID: RICd814d063
+Title: Targeted Delivery of Gliotoxin Loaded Nanocarrier Heightens Therapeutic Potential in Hypoxic Environment of Triple Negative Breast Cancer Cells
+Abstract: Triple-negative breast cancer (TNBC) presents significant therapeutic challenges owing to its aggressive nature and the lack of targeted treatments. The hypoxic tumor microenvironment further ameliorates resistance and promotes cancer stem cell maintenance. Gliotoxin, a potent anti-cancer fungal secondary metabolite, was selected as a therapeutic agent. However, toxicity studies indicate that gliotoxin induces respiratory toxicity, limiting its application in cancer therapy. To address these problems, this study introduces a targeted drug delivery system employing folic acid-functionalized gold nanoclusters conjugated with PLGA nanoparticles (PLGA-AuNC-FA) to deliver gliotoxin to TNBC cells. The nanocarrier was synthesized by encapsulating gliotoxin in PLGA nanoparticles and conjugating them with folic acid-linked gold nanoclusters (AuNC-FA) to achieve a water-dispersible formulation. Comprehensive characterization using various analytical techniques confirmed the structural and functional properties of the drug delivery system. In vitro studies demonstrated dose-dependent cytotoxicity of gliotoxin-loaded nanocarrier in the TNBC cell lines MDA-MB-231 and MDA-MB-468, with IC50 values of 407 nM and 218.7 nM, respectively. Furthermore, western blot analysis of the treated cells showed downregulation of HIF-1α and alteration of HES1 and P21, the key components of the Notch signaling pathway. These findings suggest that the GTX-loaded PLGA-AuNC-FA nanocarrier may serve as a promising therapeutic strategy against TNBC by offering targeted cytotoxicity while reducing the off-target effects.
+Keywords: Triple negative breast cancer, Gliotoxin, HIF-1α inhibition, Notch pathway, Drug delivery, PLGA nanoparticle, gold nanoclusters, Folic acid
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1021/acsabm.5c00989
+
+--- Authors ---
+Author 1: Sujisha S Nambiar, n.sujisha@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Siddhartha Sankar Ghosh , sghosh@iitg.ac.in, Professor, IIT Guwahati
+Author 3: Gurvinder Kaur Saini, gurvinder@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Gurvinder Kaur Saini (gurvinder@iitg.ac.in)
+
+--- Presenter ---
+Sujisha S Nambiar, n.sujisha@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:56:46

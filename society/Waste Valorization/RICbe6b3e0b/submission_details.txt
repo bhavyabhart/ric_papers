@@ -1,0 +1,25 @@
+Application ID: RICbe6b3e0b
+Title: Dielectric Spectroscopy as a Non-Destructive Technique for Setting Time Determination of Cementitious and Alkali-Activated Binders
+Abstract: Determining the setting characteristics of cementitious and alkali-activated binders is vital for linking reaction kinetics to early-age performance. Conventional penetration-based methods, such as the Vicat needle test, while standardized, are invasive, discontinuous, and insensitive to the microstructural transformations that govern setting. This study evaluates dielectric spectroscopy as a non-destructive technique capable of resolving these limitations by continuously monitoring the dielectric permittivity of binder systems. Using a vector network analyzer with an open-ended coaxial probe, the dielectric response of ordinary Portland cement (OPC), GGBFS activated with 4 M sodium silicate, and GGBFS activated with 8 M NaOH was tracked in real time. The permittivity–time curves displayed three distinct regimes, with transition points coinciding with Vicat-determined setting times of 137 and 278 min for OPC, 97 and 251 min for GGBFS–Na₂SiO₃, and 56 and 112 min for GGBFS–NaOH, respectively. These results confirm that dielectric spectroscopy not only validates conventional benchmarks but also captures the underlying physicochemical evolution of hydration and activation with higher temporal resolution. The work establishes a scientific basis for employing NDT in setting time determination, offering a pathway toward real-time quality control and deeper mechanistic insight into sustainable binder systems.
+Keywords: Dielectric spectroscopy, Setting time, Cement paste, Alkali-activated paste, Non-destructive testing, Vector network analyzer.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Akshay Dixit, 21dr0012@cve.iitism.ac.in, PhD Candidate, Department of Civil Engineering, Indian Institute of Technology (ISM), Dhanbad, 826001, India
+Author 2: Aman Kumar, 24dr0029@iitism.ac.in, PhD Candidate, Department of Civil Engineering, Indian Institute of Technology (ISM), Dhanbad, 826001, India
+Author 3: Sarat Kumar Das, saratdas@iitism.ac.in, Professor, Department of Civil Engineering, Indian Institute of Technology (ISM), Dhanbad, 826001, India
+
+Corresponding Author: Sarat Kumar Das (saratdas@iitism.ac.in)
+
+--- Presenter ---
+Aman Kumar, 24dr0029@iitism.ac.in, PhD Candidate, Department of Civil Engineering, Indian Institute of Technology (ISM), Dhanbad, 826001, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 14:24:40

@@ -1,0 +1,24 @@
+Application ID: RIC622fe128
+Title: Instant Protection Nano-Spray Bandage Driven Antiscar Wound Healing
+Abstract: Rapid wound coverage and bioactive intervention remain critical yet unmet needs in the management of acute and traumatic wounds. Here, we report an instant film-forming nano-spray bandage (QSFNPs_FFS) that incorporates quercetin-loaded silk fibroin nanoparticles (QSFNPs) as a multifunctional wound care strategy, offering immediate protection and scar-regulated regeneration. The nano-spray was rationally engineered with clinically relevant excipients, enabling rapid in situ film formation on the wound surface while providing sustained quercetin release. Silk fibroin nanoparticles were synthesized via desolvation and surface-loaded with quercetin, followed by incorporation into a polymeric spray system containing film-forming polymer, solvents, a plasticizer, an analgesic, and an antibiotic agent. Physicochemical characterization demonstrated rapid drying (108 ± 15s), suitable viscosity, occlusivity, enhanced skin permeation, and UVB shielding. In vitro assays on dermal fibroblasts and HaCaT cells confirmed biocompatibility, robust ROS scavenging, and modulation of inflammatory and fibrosis-related proteins. In vivo evaluation using a rabbit full thickness wound model with various treatments, including Untreated, FFS, Qct_FFS, QSFNPs, and QSFNPs_FFS groups, revealed significantly accelerated wound closure (~80% by day 7, p < 0.01), improved re-epithelialization, and organized collagen deposition in the QSFNPs_FFS group. Antioxidant assays showed enhanced ROS scavenging potential, with reduced SOD inhibition and significantly elevated GSH levels. Gene expression and immunohistochemistry confirmed the regulation of inflammatory pathways, alongside downregulation of pro-fibrotic markers YAP and TGF-β1, supporting immunomodulation and scar-free healing. Overall, this study demonstrates a sprayable, instantly drying nano-bandage that integrates barrier protection, antibacterial action, oxidative stress relief, immune regulation, and tissue remodeling. The strategy presents a promising therapeutic platform for acute and traumatic wound management with potential for clinical translation.
+Keywords: Nano-spray, Barrier function, Quercetin, Immunomodulation, Antiscar healing 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Kodieswaran Manikumar, kodieswaram@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Rajat Dadheech, d.rajat@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 3: Debajyoti Pal, pal.21debajyoti@gmail.com, Research Scholar, West Bengal University of Animal & Fishery Sciences
+Author 4: Chevella Maheshwari, c.maheshwari@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 5: Rupam Khatua, rupamkhatua1196@gmail.com, Master Student, IIT Guwahati
+Author 6: Samit K Nandi, samitnandi1967@gmail.com, Professor, West Bengal University of Animal & Fishery Sciences
+Author 7: Biman B Mandal, biman.mandal@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Biman B Mandal (biman.mandal@iitg.ac.in)
+
+--- Presenter ---
+Kodieswaran Manikumar, kodieswaram@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-02 07:26:19

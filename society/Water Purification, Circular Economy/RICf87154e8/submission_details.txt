@@ -1,0 +1,28 @@
+Application ID: RICf87154e8
+Title: Impact of Co-inoculation of AMF and Agri-waste Derived Biochar on Soil Health and Physiological Performance in Phaseolus vulgaris L.
+Abstract: Combined application of AMF and biochar has garnered a lot of attention due to their potential as a sustainable approach to increase soil fertility and crop productivity. Although studies have indicated the effects of biochar and bio-stimulants separately, co-inoculation studies in Phaseolus vulgaris remain scarce. The recent study aims at exploring the synergistic effects of AMF and spent mushroom waste-derived biochar on soil health and overall physiological performance in Phaseolus vulgaris L. To explore this pot experiment was conducted with six regimes of treatment, including control, AMF, Biochar (0.25 and 0.5%), and AMF combined with both doses of biochar. After the vegetative maturity phase and harvest stage, both plant parameters and soil physicochemical properties were analysed. Findings revealed the positive impact of co-inoculation on growth, soil health, and yield. i. Leaf area was found to be 11% and 10% more than control in AMF+ biochar (0.5%) and biochar (0.5%), respectively. ii. The combined application of AMF and biochar was also related to an increase in soil sodium, potassium, nitrogen, and organic carbon by 278%, 71%, 147% and 302% respectively in comparison to the control. iii. Phosphorus content in the soil was found to be 246% and 314% more in AMF + biochar (0.25%) and AMF + biochar (0.5%), respectively. iv. However, little to no difference was observed in the case of yield parameters and plant performance. The findings indicate the combined application of AMF and biochar as a more promising soil amendment in comparison to both of these alone. However, since the change in plant physiological performance did not follow the same trend as the soil physicochemical parameters, it suggests that the amendments may require more time to fully integrate into the soil and influence plant performance. The impact can be further validated with a long-term study.
+Keywords: AMF, Biochar, bio stimulants, and soil health
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sudip Mitra, sudipmitra@iitg.ac.in, Professor, IIT GUWAHATI
+Author 2: Sneha Chaudhary, snehachaudhary759@gmail.com, PhD student, IIT GUWAHATI
+Author 3: Riko Misawa, misariko330@gmail.com, Student, GIFU UNIVERSITY
+Author 4: Manas Protim Rajbongshi, manaspr77@iitg.ac.in, PhD student, IIT GUWAHATI
+Author 5: ASHMITA DAS, ashmita_das@iitg.ac.in, PhD student, IIT GUWAHATI
+Author 6: Yoichi Matsubara, matsubara.yoichi.r6@f.gifu-u.ac.jp, Professor, GIFU UNIVERSITY
+
+Corresponding Author: Sudip Mitra (sudipmitra@iitg.ac.in)
+
+--- Presenter ---
+Sneha Chaudhary, snehachaudhary759@gmail.com, PhD student, IIT GUWAHATI
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 15:02:25

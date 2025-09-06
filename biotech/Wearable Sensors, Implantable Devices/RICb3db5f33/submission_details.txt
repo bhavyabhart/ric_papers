@@ -1,0 +1,26 @@
+Application ID: RICb3db5f33
+Title:  Numerical Analysis of Foot-insole Temperature Profile
+Abstract: Temperature distribution within footwear is a critical factor that impacts the comfort and well-being of individuals across various demographics, including diabetic patients, athletes, and the general population seeking improved performance. The impact of temperature rise in the feet is particularly noteworthy for individuals with diabetic foot complications. Elevated temperatures can exacerbate the neuropathy, causing a decrease in sweat production and impairing the body's natural cooling mechanism. This can lead to excessive dryness and cracking of the skin, creating an environment conducive to infections. Moreover, temperature-sensitive nerve fibers may become further damaged, intensifying the loss of sensation and increasing the likelihood of injuries going unnoticed. Therefore, careful monitoring of foot temperature, along with comprehensive foot care practices, is crucial for individuals with diabetes to mitigate the risks associated with diabetic foot complications. Numerous experimental and numerical investigations have been conducted to study its temperature profiles. The foot insole plays a pivotal role in plantar pressure and temperature distribution, not only in diabetic foot but also in ensuring the thermal comfort of an individual's feet. However, significant gaps persist, such as overlooking crucial heat generation factors and exclusively determining temperature at specific points. This work presents a comprehensive investigation to understand and anticipate temperature distribution within the foot insole for both static and dynamic conditions. The study encompasses key factors influencing the increase in temperature, such as metabolic heat generation, insole compression and deformation, and frictional heating, offering a holistic approach to thermal analysis. A finite element method (FEM) model was developed to obtain temperature profiles on foot insoles, enabling an in-depth exploration of thermal dynamics. The grid independency test for FEM simulation is presented in Table 1. In the study, an 8-minute simulation model was presented, incorporating the three major factors of heat generation. The 8-minute simulation model consists of an
+Keywords: Finite element method, diabetes, temperature, foot, insole, plantar pressure
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Subhojit Jash, subhojit.jash@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Thota Gayathri Naidu, gayathrinaiduthota123@gmail.com, Student, IIT Guwahati
+Author 3: Lipika Boruah , lipika.boruah@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 4: Dr. Subramani Kanagaraj, kanagaraj@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Subhojit Jash (subhojit.jash@iitg.ac.in)
+
+--- Presenter ---
+Subhojit Jash, subhojit.jash@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 08:27:46

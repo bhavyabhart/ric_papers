@@ -1,0 +1,25 @@
+Application ID: RIC3e1d446e
+Title: “Mechanical Characterization of Polymer Composites with Surface-Engineered Ni-P Coated Natural Fibers”
+Abstract: This study develops epoxy-based polymer composites reinforced with flax and sisal fibers surface-modified using electroless nickel–phosphorus (Ni-P) coating. For the first time, Ni-P was applied directly to natural fibers to enhance interfacial bonding, hardness, and moisture resistance. Composites fabricated by compression molding at varying fiber-to-matrix ratios were evaluated for tensile, flexural, shear, and hardness properties as per ASTM standards. Flax fiber composites exhibited superior strength (tensile 17.33 MPa, flexural 65.27 MPa, shear 93.35 MPa) compared to sisal. Ni-P coating significantly improved performance, demonstrating strong potential for advanced engineering applications.
+Keywords: Epoxy composite, Natural fiber reinforcement, Electroless Ni-P coating, Hybrid composites.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: PALANIVEL.G, palanivel.g14@gmail.com, RESEARCH SCHOLAR, Puducherry Technological University
+Author 2: ELANSEZHIAN.R, elansezhianr@ptuniv.edu.in, PROFESSOR, Puducherry Technological University
+Author 3: DHINAKARAN.R, dhinaie@ptuniv.edu.in, PROFESSOR, Puducherry Technological University
+
+Corresponding Author: PALANIVEL.G (palanivel.g14@gmail.com)
+
+--- Presenter ---
+PALANIVEL.G, palanivel.g14@gmail.com, RESEARCH SCHOLAR, Puducherry Technological University
+
+Mode of Presentation: oral
+Submitted At: 2025-08-25 04:37:32

@@ -1,0 +1,23 @@
+Application ID: RICf737dd39
+Title: Urban Open Spaces: Their Influence on Microclimatic Conditions of Urban  Neighbourhoods and Their Residential Land Values”- Case Area in  Bengaluru 
+Abstract: The rapid growth of urban areas resulting from urbanization is leading to a reduction in open spaces such as parks and playgrounds, which has negative consequences such as the loss of biodiversity, the degradation of natural ecosystems, and the reduction of recreational opportunities. Specifically, open spaces play a crucial role in managing microclimatic conditions in urban areas by regulating temperature and humidity, mitigating the effects of air pollution, and reducing the urban heat island effect. Furthermore, open spaces can have significant economic value, as properties located near parks or green spaces are often more desirable and can command higher prices than those located in areas without such amenities. Therefore, given their multidimensional benefits, it is important to appropriate their quantities of provision and placement in the development control regulations to maximize the benefits. The objective of this research is to conduct an analysis of the impact of open spaces on land valuation in urban neighbourhoods, with a focus on the microclimatic benefits provided by them, in the context of the Bengaluru city case study area. The study adopts a mixed-methods approach, using both secondary and primary data sources for analysis and validation. Cooling effect indicators, namely MCD (maximum cooling distance), PCA (park cooling area), PCI (park cooling intensity), PCE (park cooling efficiency), and PCG (park cooling gradient), are used to evaluate the cooling effect of open spaces. The findings indicate that park size and location with respect to other parks have a significant impact on the average temperature of the neighborhood. Additionally, it is observed that the development of parks can lead to better land prices, contributing to increased revenue for urban local bodies. The study concludes by providing guidelines for the optimal size and spacing of parks in neighborhoods to maximize their benefits to the communities.
+Keywords: Urbanization, Urban open space, Land value, Microclimatic condition, MCD (maximum cooling distance), PCA (park cooling area), PCI (park cooling intensity), PCE (park cooling efficiency), and PCG (park cooling gradient),
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Jyothi M B, jyothidevadiga182@gmail.com, Student, School of Planning and Architecture, Vijayawada 
+
+Corresponding Author: Jyothi M B (jyothidevadiga182@gmail.com)
+
+--- Presenter ---
+Jyothi M B, jyothidevadiga182@gmail.com, Student, School of Planning and Architecture, Vijayawada 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:52:44

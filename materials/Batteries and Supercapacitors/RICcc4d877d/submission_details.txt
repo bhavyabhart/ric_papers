@@ -1,0 +1,18 @@
+Application ID: RICcc4d877d
+Title: : Mitigating Redox Reactions at the Perovskite-Nickel Oxide Junction Using TPADEEP to Enhance the Efficiency of Perovskite Solar Cells.
+Abstract:  Nickel oxide (NiOx) is a widely used hole transport layer (HTL) in p-i-n perovskite solar cells (PSCs) due to its low cost, high mobility, transparency, and stability. However, redox reactions between Ni³⁺ and hydroxyl groups in NiOx can oxidize CH₃NH₃⁺ in the perovskite, forming non-radiative recombination sites. To address this, a thin TPADEEP layer is applied to the NiOx surface via a simple low-temperature solution process. This layer reduces hydroxyl groups and surface defects, increases the Ni³⁺/Ni²⁺ ratio and work function, and improves energy level alignment and trap passivation. As a result, TPADEEP-modified PSCs achieve a higher PCE 24%
+Keywords: Perovskite solar cell,Interface engineering,stabilty and efficiency
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Deepak Yadav, deepak.yadav@iitg.ac.in, Mr., IIT Guwahati
+
+Corresponding Author: Deepak Yadav (deepak.yadav@iitg.ac.in)
+
+--- Presenter ---
+Deepak Yadav, deepak.yadav@iitg.ac.in, Mr., IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 10:46:15

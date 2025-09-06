@@ -1,0 +1,19 @@
+Application ID: RICde449c42
+Title: Mechanical signal-induced generation of urine-derived hepatocytes
+Abstract: Urine-derived cells are a non-invasive source for generating hepatocytes; however, conventional approaches face limitations in terms of cost, genomic integration, and efficiency. This proposed study aims to reprogram urine-derived cells into stem-like intermediates through mechanical induction by culturing them on micropatterned fibronectin or collagen islands. Subsequently, small-molecule-based methods will be used to differentiate these cells into hepatocytes, which will be evaluated for their ability to form bile canaliculi, enabling the study of canalicular and polarity dynamics. No experimental work has been conducted; ethical approval for urine sample collection has been applied for, and research will commence upon clearance.
+Keywords: Mechanical reprogramming, iPSC-like stem cells, hepatocyte differentiation, bile canaliculi, personalised medicine 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Priyanka Elangbam, e.priyanka@iitg.ac.in, PhD scholar, JBMSHST, IITG
+Author 2: Kapish Gupta , kapgupta@iitg.ac.in, Assistant Professor , BSBE, IITG 
+
+Corresponding Author: Priyanka Elangbam (e.priyanka@iitg.ac.in)
+
+--- Presenter ---
+Priyanka Elangbam, e.priyanka@iitg.ac.in, PhD scholar, JBMSHST, IITG
+
+Mode of Presentation: poster
+Submitted At: 2025-08-31 06:24:17

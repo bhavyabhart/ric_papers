@@ -1,0 +1,18 @@
+Application ID: RIC37e7cf8c
+Title: Phyto-analytic synthesis of NiO nanoparticles for photocatalytic degradation of Chloroquine
+Abstract: Pharmaceutically active compounds (PhACs) detected in surface and groundwater are considered a major source of water pollution in recent times. In this study, bio-based ferro ferromagnetic nickel oxide (NiO) nanoparticles (NPs) with uniform spherical size morphology with a d-spacing of 0.2 nm (Fig. 1c) were synthesized utilizing plant extract from Mimosa pudica, and tested for photocatalytic degradation of Chloroquine (CLQ).NPs exhibited 76.25 % CLQ degradation in 180 minutes under visible light irradiation at the optimized pH of 7 .
+Keywords: Mimosa pudica bioextract; Bio-based photocatalyst; Chloroquine degradation; Catalyst recovery
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Animes Kumar Golder, animes@iitg.ac.in, Professor, IIT GUWAHATI
+
+Corresponding Author: Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Animes Kumar Golder, animes@iitg.ac.in, Professor, IIT GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-08-31 03:46:01

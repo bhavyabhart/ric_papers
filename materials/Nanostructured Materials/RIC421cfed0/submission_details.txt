@@ -1,0 +1,20 @@
+Application ID: RIC421cfed0
+Title: Mist-CVD Growth Engineering of Mn-Doped β-Ga₂O₃ Thin Films toward Spintronic Devices 
+Abstract: Mn-doped β-Ga₂O₃ thin films were synthesized for the first time using an in-house, cost-effective Mist Chemical Vapor Deposition (Mist-CVD) system. Gallium oxide (Ga₂O₃), an ultra-wide bandgap semiconductor (Eg ≈ 4.8 eV), has gained attention for power, optoelectronic, and emerging spintronic applications . Among its polymorphs, the β-phase is the most stable, and Mn doping has been reported to induce room-temperature ferromagnetism via mechanisms such as bound magnetic polarons (BMPs). While earlier studies largely relied on costly techniques such as pulsed laser deposition (PLD), molecular beam epitaxy (MBE), or ion implantation, Mist-CVD offers a scalable, ambient-pressure route without high-vacuum requirements.
+Keywords: BMPs, RTFM, DMS
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Atul Kumar Singh, atul2004@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Ankush BAG, ankushbag@iitg.ac.in, Associate Professor, IIT Guwahati
+Author 3: Tanmay Dutta, tanmay.dutta@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Atul Kumar Singh (atul2004@iitg.ac.in)
+
+--- Presenter ---
+Atul Kumar Singh, atul2004@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:00:25

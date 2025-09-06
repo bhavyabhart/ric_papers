@@ -1,0 +1,18 @@
+Application ID: RICfc812a88
+Title: ARISE – AI-based Responsive Intelligent System for Education
+Abstract: By leveraging advanced generative AI models, this system delivers a personalized and adaptive learning experience that surpasses the traditional classroom. It dynamically adapts to individual progress, encouraging critical thinking and better conceptual understanding.. Acting as a dedicated tutor, the system helps students across different subjects, from foundation to advanced level. Instead of directly supplying answers, it prompts learners to explain their reasoning, thereby strengthening analytical skills. Additionally, interactive content helps transform static material into dynamic, immersive learning experiences. This AI-powered learning platform leverages Meta’s LLM model and a Retrieval Augmented Generation (RAG) framework to deliver highly personalized, context-aware
+Keywords: Artificial Intelligence (AI), Generative AI, Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP), Adaptive Learning, Personalized Learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Jubeir Jadid, jubeirjadid44@gmail.com, Student (MCA), Depertement of IT, School of Computing Sciences, The Assam Kaziranga University
+
+Corresponding Author: Jubeir Jadid (jubeirjadid44@gmail.com)
+
+--- Presenter ---
+Jubeir Jadid, jubeirjadid44@gmail.com, Student (MCA), Depertement of IT, School of Computing Sciences, The Assam Kaziranga University
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 11:17:37

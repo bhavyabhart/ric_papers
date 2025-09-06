@@ -1,0 +1,23 @@
+Application ID: RIC47ebf594
+Title: Liquid Crystal Droplet Arrays for Label-Free Optical Detection of Bacterial Interactions
+Abstract: Liquid crystal (LC) droplet arrays provide a sensitive, label-free platform for detecting bacterial interactions through surface-induced distortions. When bacteria adhere or release biomolecules, they disrupt the nematic order within droplets, producing distinct texture transitions visible under polarized optical microscopy. These optical patterns generate spatially resolved maps of bacterial activity while maintaining droplet stability. The approach avoids fluorescent labels or antibody recognition, offering a rapid and simple readout requiring minimal instrumentation. With high spatial resolution and real-time responsiveness, LC droplets enable early biofilm detection and have broad applications in environmental monitoring, clinical diagnostics, and microbial behavior studies.
+Keywords: Liquid crystal, bacterial interaction, biosensing, optical detection
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Srijita De, d.srijita@iitg.ac.in, PhD student, Centre for Nanotechnology, IIT Guwahati
+Author 2: Arijit Mohanta, m.arijit@iitg.ac.in, Btech student, Department of Chemical Engineering, IIT Guwahati
+Author 3: Saurabh Dubey, saurabh.dubey@iitg.ac.in, PhD student, Centre for Nanotechnology, IIT Guwahati
+Author 4: Musaddique Mahfuz Ahmed, a.musaddique@iitg.ac.in, PhD student, Department of Chemical Engineering, IIT Guwahati
+Author 5: Rahul Deka, rahul.deka@iitg.ac.in, PhD student, Jyoti and Bhupat Mehta School of Health Sciences and Technology, IIT Guwahati
+Author 6: Dipankar Bandyopadhyay, dipban@iitg.ac.in, Professor, Department of Chemical Engineering, IIT Guwahati
+
+Corresponding Author: Dipankar Bandyopadhyay (dipban@iitg.ac.in)
+
+--- Presenter ---
+Srijita De, d.srijita@iitg.ac.in, PhD student, Centre for Nanotechnology, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:45:54

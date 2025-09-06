@@ -1,0 +1,19 @@
+Application ID: RICf62694a3
+Title: Harnessing Faradaic–Capacitive Interplay in Engineered Wrinkled Graphene Oxide for Enhanced CDI Efficiency
+Abstract: Capacitive deionization (CDI) is a sustainable desalination method with low energy demand and high scalability, but its performance is often limited by electrode materials. Pristine graphene oxide, though promising, suffers from sheet restacking and a lack of electroactive sites. In this work, a iron nanoparticle-modified wrinkled graphene oxide (Fe–WGO) electrode was synthesized via a one-pot method to overcome these limitations. The wrinkled structure prevented restacking, providing open ion channels, while uniformly distributed nickel nanoparticles introduced abundant electroactive sites, enabling a synergistic capacitive–faradaic mechanism. The electrode achieved a salt adsorption capacity of 29.7 mg g⁻¹ at 1.2 V in 1000 mg/L NaCl, along with a specific capacitance of 139 F g⁻¹ and low charge transfer resistance of 13.8 Ω, demonstrating fast ion transport and good conductivity. It retained excellent stability over 50 adsorption-desorption cycles, confirming durability. Structural analyses (XRD, SEM, TEM) verified homogeneous Ni dispersion and redox-active Fe²⁺/Fe³⁺ transitions that enhanced pseudocapacitance. This study offers a scalable and efficient strategy for CDI electrodes, showing that Fe-WGO delivers high ion removal, rapid electrosorption kinetics, and long-term stability, making it a promising candidate for next-generation desalination systems.
+Keywords: Capacitive Deionization; Modified Graphene Oxide; Faradaic–Capacitive Mechanism; Brackish Water, Desalination
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Satish Kumar, satish.k@iitg.ac.in, PhD, Department of Chemical Engineering, IIT Guwahati
+Author 2: Mihir Kumar Purkait, mihir@iitg.ac.in, Professor, Department of Chemical Engineering, IIT Guwahati
+
+Corresponding Author: Mihir Kumar Purkait (mihir@iitg.ac.in)
+
+--- Presenter ---
+Satish Kumar, satish.k@iitg.ac.in, PhD, Department of Chemical Engineering, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-02 17:34:34

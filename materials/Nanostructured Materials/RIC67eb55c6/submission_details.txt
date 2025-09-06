@@ -1,0 +1,29 @@
+Application ID: RIC67eb55c6
+Title: Impact on Optical Properties of Molybdenum Oxide Thin Films via Thickness Control and UV–Ozone Treatment
+Abstract: Transition metal oxides (TMOs) are widely studied because of their versatile electronic, optical, and chemical features, which make them attractive for numerous optoelectronic applications. Their performance can be tuned effectively through oxygen vacancies, which alter both the band structure and chemical activity. Among different TMOs, molybdenum oxide (MoO₃₋ₓ) is a particularly promising material, with properties that are highly sensitive to its stoichiometry and structural state.
+
+MoO₃ is an n-type semiconductor with a relatively large bandgap of about 3–3.5 eV. In heterojunction solar cells, its ability to act as a hole-selective contact is strongly linked to the material’s work function. This parameter depends on the oxidation state of molybdenum and the density of oxygen vacancies, and higher work function values promote efficient hole extraction, thereby improving overall device efficiency.
+
+In the present study, the role of film thickness and oxidation state in determining the optical characteristics of MoO₃₋ₓ was explored. Thin films with thicknesses between 83 ± 5 nm and 94 ± 5 nm were prepared and measured using a profilometer. Optical transmission spectra obtained from UV–visible spectroscopy showed that both films are highly transparent in the visible region (450–800 nm), with average transmittance values of ~83% and ~75%, respectively. To further tailor the oxidation state, ultraviolet–ozone (UVO) treatment was applied. The treated samples exhibited a modest increase in transparency compared to the as-deposited films, indicating that UVO effectively improves the optical response of MoO₃₋ₓ.
+
+Overall, the results highlight that both film thickness and UVO treatment significantly influence the optical performance of MoO₃₋ₓ. These approaches provide practical strategies for optimizing TMO layers in optoelectronic devices, particularly in the development of efficient solar cells.
+Keywords: Transition Metal Oxides, Hole transport layer, treatment
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Keerthana B K, k.keerthana@iitg.ac.in, PhD, IIT Guwahati
+
+Corresponding Author: Keerthana B K (k.keerthana@iitg.ac.in)
+
+--- Presenter ---
+Keerthana B K, k.keerthana@iitg.ac.in, PhD, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:03:24

@@ -1,0 +1,19 @@
+Application ID: RIC2d997ccd
+Title: ITM2A-overexpression inhibits progression of triple negative breast cancer 
+Abstract: Integral membrane protein 2A (ITM2A), a type II transmembrane protein of the BRICHOS superfamily, was studied for its role in triple-negative breast cancer (TNBC). ITM2A was overexpressed in MDAMB-231 cells using lentiviral transduction and validated by real-time PCR. High ITM2A expression correlated with better overall survival in TNBC patients (TCGA). Overexpression reduced proliferation, stemness, migration, and anoikis resistance, accompanied by downregulation of EZH2, CD44, CD24, ABCG2, EpCAM, and CDH2. It also enhanced sensitivity to Doxorubicin. Mechanistically, ITM2A suppressed Notch but not Wnt/β-catenin signalling. ITM2A may serve as a prognostic marker and therapeutic target in TNBC.
+Keywords: ITM2A, TNBC, MIGRATION, CHEMOSENSITIVITY, STEMNESS
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sam Padalumavunkal Mathew, p.sam@iitg.ac.in, PhD, IIT Guwahati
+Author 2: Bithiah Grace Jaganathan, bithiahgj@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Sam Padalumavunkal Mathew (p.sam@iitg.ac.in)
+
+--- Presenter ---
+Sam Padalumavunkal Mathew, p.sam@iitg.ac.in, PhD, IIT Guwahati
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 10:58:05

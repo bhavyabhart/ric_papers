@@ -1,0 +1,25 @@
+Application ID: RIC7629cf56
+Title: An AI Platform for Phytochemical Analysis and Rheumatoid Arthritis Treatment
+Abstract: Rheumatoid arthritis (RA) is a long-lasting autoimmune illness that causes inflammation, joint discomfort, rigidity, and bone damage. This paper talks about ZANGO, a web-based AI model that uses Anaconda-powered Python and the Django framework. ZANGO is made for the phytochemical study of Indian medicinal plants that target the main issues of RA. By mining data from the IMPPAT database, the platform focuses on phytochemicals that can reduce inflammation and control the immune system. It also checks their safety and how well they are absorbed by the body with SwissADME and pkCSM tools. Molecular docking and dynamics simulations are done on important RA targets (JAK/STAT, TNF-α, NF-κB) using AutoDock Vina and GROMACS. With Cytoscape, network pharmacology and pathway mapping find interactions with many targets. The system uses lab data to make predictions better over time. This process uses computer tools that work with macOS to find precise plant-based medicines, creating workflows for drug development that can be expanded and copied. ZANGO uses AI to study medicinal plants, hoping to find better ways to treat RA with less toxicity.
+
+Keywords: Rheumatoid arthritis, phytochemical analysis, AI model, Anaconda, Django, molecular docking, JAK/STAT, TNF-α, network pharmacology, IMPPAT, ADMET, bioinformatics pipeline, medicinal plants, multi-target drug discovery
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: SHIVANGANI KUMARI, shivangani_2521cb08@iitp.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY PATNA
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-06 03:44:29

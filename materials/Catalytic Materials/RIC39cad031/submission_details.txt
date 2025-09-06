@@ -1,0 +1,21 @@
+Application ID: RIC39cad031
+Title: Frustrated Ion Pair Interactions Driven Anion Assisted Concerted Addition of Ketoximes/Aldoximes and Hydroxamic Acids to Glycals 
+Abstract: N-O-linked glycosides exhibit diverse pharmaceutical and biological activities. Moreover, their heightened enzymatic stability makes them intriguing structural mimics of natural glycosides, capturing the interest of researchers. In natural antitumor antibiotics, compounds such as esperamicins A and calicheamicins showcase N-O-linked oligosaccharides. These unique linkages play a pivotal role in controlling the conformation of the molecules, ensuring the selective binding mode to specific DNA sequences. Additionally, the ease of preparation and stability of oximes have led to the widespread adoption of the aminooxy group as a distinctive linker for connecting various biomolecules. Oximes and hydroxylamides are notable for their role as coupling partners in organic synthesis. However, their direct application as acceptors in O-glycosylation with glycal donors remains largely unexplored.
+Herein, we introduce a novel 2-deoxy glycosylation method for synthesizing N-O-linked glycosides facilitated by sterically strained 2,4,6-tri-tert-butylpyridinium salts. This approach offers a broad substrate range, high tolerance for functional groups, and easy scalability, resulting in glycosyl oximes and glycosyloxyamines with exclusive α-selectivity and retention of E/Z geometries with excellent yields. The effectiveness of this method is showcased through site-selective functionalization of glycosylated products, late-stage modification of bioactive drug molecules and disaccharide synthesis. This innovative strategy offers an alternative route and holds promise for wide-ranging applications in the construction of bioactive N-O-linked glycosides in the future.
+
+Keywords: N-O linked glycosides, Oximes, Hydroxylamides, 2-deoxy glycosylation, 2,4,6-tri-tert-butylpyridinium salts, Glycosyloxyamines, Late-stage modification, Disaccharide
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1021/acs.orglett.4c03999
+
+--- Authors ---
+Author 1: Priyanka Pradhan, p.priyanka@iitg.ac.in, Research Scholar, IIT GUWAHATI
+
+Corresponding Author: Priyanka Pradhan (p.priyanka@iitg.ac.in)
+
+--- Presenter ---
+Priyanka Pradhan, p.priyanka@iitg.ac.in, Research Scholar, IIT GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 12:25:03

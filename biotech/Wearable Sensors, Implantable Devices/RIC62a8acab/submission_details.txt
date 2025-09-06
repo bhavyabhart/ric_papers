@@ -1,0 +1,20 @@
+Application ID: RIC62a8acab
+Title: Effect of Electrolyte Concentration on Machining Performance during Micro-ECDM of Nitinol Shape Memory Alloy 
+Abstract: Micro-Electrochemical discharge machining (µ-ECDM) is a hybrid micromachining process that combines electrochemical etching and spark erosion mechanisms, enabling the fabrication of micro-features in electrically conductive and non-conductive, as well as hard-to-machine materials. Unlike conventional techniques, ECDM offers improved flexibility for drilling and milling alloys where thermal and mechanical properties limit accuracy. Nickel–titanium shape memory alloy (Nitinol SMA) has gained wide recognition in industrial and biomedical domains owing to its unique shape memory effect, superelasticity, and corrosion resistance. These multifunctional properties render it highly suitable for implants, stents, micro-actuators, and advanced aerospace components [1]. However, Nitinol exhibits poor machinability due to rapid work hardening, low thermal conductivity, and intermediate electrical conductivity, which cause tool wear, burr formation, and dimensional inaccuracy during conventional subtractive machining methods [2]. Consequently, non-traditional techniques such as micro-electrochemical discharge machining (µ-ECDM) offer a viable alternative for producing micro-holes and complex 3D features in Nitinol with enhanced accuracy and reduced damage to the surface integrity. Potassium hydroxide (KOH) is widely utilized because of its high ionic conductivity and ability to promote stable sparking. However, the electrolyte concentration strongly governs machining stability and surface characteristics: excessively dilute solutions may lead to unstable discharges, while highly concentrated solutions promote aggressive etching and defects [3]. Experiments were conducted in a potassium hydroxide (KOH) electrolyte under different concentrations, whereas fixed input parameters are Voltage (V), Duty cycle (%), and current (A). The output responses, including material removal rate (MRR) and dimensional deviation (DD), were analyzed as performance parameters. The fabricated micro holes ' surface morphology and elemental mapping were analyzed using field emission scanning electron microscopy (FESEM) and energy dispersive spectroscopy (EDS). A machined surface characteristics analysis was performed. Results demonstrate that electrolyte concentration substantially affects machining accuracy and performance, and the most suitable concentration is identified for micro-drilling of Nitinol SMA.
+
+
+Keywords: Micro-ECDM, Nitinol SMA, Concentration, MRR, DD
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Satish Chauarsia, p22me008@nitm.ac.in, Research Scholar, National Institute of Technology Meghalaya
+
+Corresponding Author: Satish Chauarsia (p22me008@nitm.ac.in)
+
+--- Presenter ---
+Satish Chauarsia, p22me008@nitm.ac.in, Research Scholar, National Institute of Technology Meghalaya
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:24:34

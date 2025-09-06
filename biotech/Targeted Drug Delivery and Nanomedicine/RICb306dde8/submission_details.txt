@@ -1,0 +1,23 @@
+Application ID: RICb306dde8
+Title: Biomedical Engineering: Transforming Healthcare Through Innovation
+Abstract: Biotechnology, a multidisciplinary field that merges technology and biology, finds applications in various fields like environment, healthcare, industry, agriculture, pharmacology, animal biotechnology, and molecular biotechnology. It involves genetic manipulations and biotransformation to create beneficial products. Bioprocess engineering optimises production and reduces waste, fostering bio entrepreneurship. Biotechnology has revolutionised healthcare with personalised medicine, cancer treatments, disease diagnosis, and targeted drug delivery. New wound healing and regenerative medicine techniques show promise. Computational biology and bioinformatics use computer science, statistics, and mathematics to solve complex problems and develop theoretical models. Biotechnology’s integration with engineering transforms the world through innovation and technology.
+Keywords: Biomedical engineering, healthcare, biomaterials, personalised medicine, robotic surgeries
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Yashika Gahlaut, yashika.gahlaut2025@vitstudent.ac.in, student, Vellore Institute of Technology, Chennai
+
+Corresponding Author: Yashika Gahlaut (yashika.gahlaut2025@vitstudent.ac.in)
+
+--- Presenter ---
+Yashika Gahlaut, yashika.gahlaut2025@vitstudent.ac.in, student, Vellore Institute of Technology, Chennai
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:44:14

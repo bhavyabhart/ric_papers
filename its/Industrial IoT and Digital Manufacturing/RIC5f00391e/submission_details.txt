@@ -1,0 +1,20 @@
+Application ID: RIC5f00391e
+Title: Indigenous Development of Diamond Turning Machine
+Abstract: This work presents indigenous development of a diamond turning machine (Fig. 2) to achieve superior surface quality. This DTM has a stage with linear motor, granite structure, a ceramic ball bearing spindle in place of costly aerostatic spindle and in this spindle. Additionally, ultra precision linear stages with linear motor are used. Single point diamond turning insert with sharp cutting edge radius of 0.05 µm, nose radius 0.5mm has been used to perform the experiment with speed 10000 rpm to 30000 rpm and depth of cut 5 µm, feed rate 1.5 µm/rev. Measurement shows roughness value (Sa) of 7 nm.
+Keywords: Diamond turning machine, roughness,  diamond tool
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: PRINCE ANAND, 22dr0316@iitism.ac.in, Research Scholar, IIT (ISM) Dhanbad
+Author 2: Vivek Bajpai, vivek@iitism.ac.in, Associate Professor, IIT (ISM) Dhanbad
+Author 3: Rakesh G Mote, rakesh.mote@iitb.ac.in, Professor, IIT Bombay
+
+Corresponding Author: PRINCE ANAND (22dr0316@iitism.ac.in)
+
+--- Presenter ---
+PRINCE ANAND, 22dr0316@iitism.ac.in, Research Scholar, IIT (ISM) Dhanbad
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 13:34:29

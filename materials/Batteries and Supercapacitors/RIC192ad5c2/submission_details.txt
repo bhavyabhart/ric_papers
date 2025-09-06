@@ -1,0 +1,25 @@
+Application ID: RIC192ad5c2
+Title: Effect of Sc^{3+} Doping on Na^{+} Ion Transport in NASICON: A Molecular Dynamics Study
+Abstract: NASICON-type materials, characterized by their open framework and high Na^{+} conductivity, have gained significant attention as promising solid electrolytes for all-solid-state sodium-ion batteries. These materials exhibit excellent ionic transport properties, making them potential candidates for next-generation energy storage technologies. Among various NASICON compositions, Na3Zr2Si2PO12 (x = 2) is particularly notable due to its superionic conduction in the rhombohedral phase. However, at room temperature, this composition predominantly stabilizes in the monoclinic phase, which is known to have lower ionic conductivity. Structural modifications through doping have been explored as a means to enhance the conductivity and stabilize the desired rhombohedral phase at lower temperatures. Recent
+experimental studies suggest that Sc^{3+} doping at Zr^{4+} sites leads to an increase in the fraction of the rhombohedral phase while coexisting with the monoclinic phase. This indicates that although the monoclinic phase remains present, Sc^{3+} incorporation promotes the stabilization of the rhombohedral structure, which is expected to facilitate better Na-ion transport. In this work, molecular dynamics simulations are employed to investigate the influence of Sc^{3+} doping on Na-ion transport in the rhombohedral phase of NASICON. The study systematically explores the effect of dopant concentration on key transport properties, including Na-ion mobility, diffusion coefficients, and migration energy barriers. The Na-ion conduction mechanism is analyzed by examining the preferred diffusion pathways and their dependence on the dopant-induced structural modifications. The insights obtained from this study will help in understanding how Sc^{3+} incorporation influences the Na-ion transport dynamics in NASICON and provide a basis for further optimization of solid-state electrolytes for sodium-ion battery applications.
+Keywords: NASICON, Solid-State Electrolyte, Molecular Dynamics 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Likun Pradhan, lpradhan@iitg.ac.in, Research Scholar, IIT Guwahati, India
+Author 2: Prof. Padma Kumar Padmanabhan, padmakumarp@iitg.ac.in, Professor, IIT Guwahati, India
+
+Corresponding Author: Likun Pradhan (lpradhan@iitg.ac.in)
+
+--- Presenter ---
+Likun Pradhan, lpradhan@iitg.ac.in, Research Scholar, IIT Guwahati, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 17:49:45

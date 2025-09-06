@@ -1,0 +1,27 @@
+Application ID: RIC1f4f93a2
+Title: Biopolymer nanocomposite with improved aroma retention / aroma adsorption capability for sustainable packaging application
+Abstract: The massive consumption of fossil fuel derived plastic material has led to a massive waste disposal is-sues and critical environmental pollution. Most plastics take years to degrade, accumulating as micro plastic in ecosystem. As a result, recycling systems fails to address the food packaging waste effective-ly. In modern world, packaging plays a crucial role in food protection, transportation, and shelf life en-hancement. The current market is highly dependent on petroleum based plastics, which are non-biodegradable and environmentally harmful. Once they are released, they stays in the environment and causes various ecological damage. This has created a global demand for sustainable and biodegradable packaging alternatives which is safe for both humans and the environment. Food packaging must ensure both food safety and environmental responsibility. Due to this, biopolymers have gained much attention because they are biodegradable, renewable, and have the ability to reduce plastic waste.
+This work focuses on the development of biopolymer based nanocomposites with enhanced aroma retention properties for the use in sustainable packaging. This study focuses on using environmental friendly biodegradable materials such as polylactic acid (PLA), cellulose nanofibers (CNF), and tannic acid (TA) to create multilayer films through thermal adhesion using hot pressing technique. Several film samples were prepared using different combinations of PLA, CNF, and TA. Several characterization techniques were used to study the structural morphology and chemical properties of the films. Later an essential oil vapour permeability test was done to observe the aroma retaining capability of the films. All materials used in the experiment were biodegradable, and these are the components present in the final layers of the film, so the prepared film is also biodegradable and sustainable.
+
+Keywords: Biopolymer, Cellulose Nanofiber, Polylactic Acid, Tannic Acid, Aroma, Packaging material.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: No
+Plagiarism Confirmation: No
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Bishal Aich, bishalaich42@gmail.com, Undergraduate Student, Abhayapuri College , Gauhati University
+Author 2: Prof. Devasish Chowdhury, devasish@iasst.gov.in, Professor 1, Institute of Advanced Study in Science and Technology, Guwahati
+Author 3: Mandira Thakur, mandira8135@gmail.com, Research Scholar, Institute of Advanced Study in Science and Technology, Guwahati
+
+Corresponding Author: Bishal Aich (bishalaich42@gmail.com)
+
+--- Presenter ---
+Bishal Aich, bishalaich42@gmail.com, Undergraduate Student, Abhayapuri College , Gauhati University
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 12:48:41

@@ -1,0 +1,26 @@
+Application ID: RICd900d423
+Title: Phytochemical Profiling, Antioxidant Activity, and Total Phenolic Content Evaluation of Methanolic Extract of Moringa oleifera Leaves
+Abstract: Moringa oleifera, or the Miracle Tree, has many nutritional and medicinal uses. This work looked at the phytochemicals, total phenolic content (TPC), and antioxidant potential in the methanolic extract from M. oleifera leaves. Testing showed key bioactive compounds like flavonoids, alkaloids, and phenols were present, which are all known to be good for health. The total phenolic content was 19.24 mg GAE/g of dry extract, as measured by the Folin-Ciocalteu method. The extract had a good reducing ability in the Ferric Reducing Antioxidant Power (FRAP) test, shown by a change in color from green to blue, suggesting it can neutralize free radicals. This antioxidant action is linked to the phenolic and flavonoid content. These results agree with earlier studies that found Moringa is a good source of natural antioxidants, which may aid in dealing with health problems like cancer, heart issues, and inflammation that are caused by oxidative stress. Moringa oleifera can be utilised for the production of nutraceutical products and plant-based medicines. More research is needed to isolate particular active compounds and understand how they work, which could open the door to developments in phytopharmaceuticals.
+
+Keywords: Moringa oleifera; Phytochemical analysis; Total phenolic content; Antioxidant activity; Methanolic extract; FRAP assay; Natural antioxidants; Secondary metabolites
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: ANSHIKA TIWARI, anshikat857@gmail.com, DEPARTMENT OF CHEMICAL ENGINEERING AND TECHNOLOGY, INDIAN INSTITUTE OF TECHNOLOGY BHU
+Author 3: INDRANI TRIVEDI, indranitrivedi987@gmail.com, ASSISTANT PROFESSOR, PATNA SCIENCE COLLEGE PATNA UNIVERSITY
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:24:43

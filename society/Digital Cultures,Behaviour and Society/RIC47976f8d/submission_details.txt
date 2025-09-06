@@ -1,0 +1,25 @@
+Application ID: RIC47976f8d
+Title: From Adoption to Adaptation: Rethinking Technology Use in Labour-Intensive Industries through Human-Centric Design
+Abstract: As digital technologies become increasingly prevalent across labour-intensive manufacturing sectors in developing countries, existing models of technology integration (centered on adoption and implementation) often fail to account for the complexities of the real-world. These models typically assume top-down control, structured rollouts and uniform usage, overlooking the situated user-driven processes that reshape technologies on the ground. This paper positions technology adaptation as a distinct and critical phenomenon in the post-implementation phase, particularly in contexts where standardised systems meet informal practices, resource constraints and diverse user capabilities. Deriving from human-centric design, sociotechnical systems (STS) theory and affordance-based design practices, the study reframes adaptation not as a deviation, but as a creative and essential process that enables technologies to function meaningfully within complex environments.
+Empirical data from ethnographic sources in the Indian apparel manufacturing sector, supported by comparative case studies, process tracing and user interviews, reveals how frontline workers adapt digital tools through repurposing, workarounds and peer-based learning. These adaptations resolve mismatches between design intent and operational realities, by enhancing usability and influencing long-term system sustainability. Building on these findings, the paper proposes a three-stages spiral model containing adoption (decision and intent), implementation (organisational rollout) and adaptation (situated reconfiguration by users), where feedback loops inform future systems designs and deployment strategies.
+By highlighting adaptation as both a human-centric and knowledge-driven process, this research contributes to the advancement of inclusive design methods, sustainable technology integration and practice-sensitive innovation in industrial (production) engineering. The study supports the strategic commitment towards designing for real-world complexity i.e., bridging formal design intent with informal system evolution on the factory floor.
+Keywords: technology adaptation, labour-intensive manufacturing, post-implementation practices, design in resoruce-constrained environments, practice-based design
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Vidyotama Sandal, s.vidyotama@iitg.ac.in, PhD Scholar (Sem-8), Department of Design, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Vidyotama Sandal (s.vidyotama@iitg.ac.in)
+
+--- Presenter ---
+Vidyotama Sandal, s.vidyotama@iitg.ac.in, PhD Scholar (Sem-8), Department of Design, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 06:26:50

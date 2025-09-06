@@ -1,0 +1,33 @@
+Application ID: RICc047558c
+Title: Floods, Games and Children: From Play to Preparedness
+Abstract: Floods are a recurring crisis in India and globally, with children among the most vulnerable due to heightened susceptibility to risk-taking behaviours and long-term disruptions to health, education, and well-being. To address these challenges, we developed ‘Sahakarya’, an educational game designed to teach flood preparedness and community resilience to individuals aged 10 and above. The game simulates rural and semi-urban flood-prone environments in Northeast India, incorporating diverse topographies and flood propagation patterns.
+We tested ‘Sahakarya’ with 20 children, aged 10 to 12 at a Kendriya Vidyalaya in North Guwahati, an area affected annually by seasonal floods. Participants were divided into two groups, each facilitated by moderators and observers. Data collection focused on player behaviour, group dynamics and engagement with flood mitigation strategies.
+Findings revealed that children often delayed strategic thinking, relying instead on hope that the flood would not reach them. Even so, participants demonstrated learning of key survival and mitigation techniques, particularly when guided by moderators. Social learning played a central role: children often collaborated, showed empathy and extended help to one another. While social distractions and varying reading comprehension levels occasionally hindered learning, facilitator support helped maintain focus and reinforce lessons.
+Overall, ‘Sahakarya’ successfully engaged children in experiential learning about floods, fostering empathy, cooperation and community responsibility. The observed pro-social behaviours suggest that games can be powerful tools for disaster education. Beyond imparting knowledge, ‘Sahakarya’ highlights the potential of playful, collaborative learning to cultivate social resilience, a critical capacity for communities facing climate-driven crises.
+
+Keywords: floods, games, children, risk, social learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ami Pachaury, a.pachaury@iitg.ac.in, 2nd year Undergraduate Student, Department of Design, IIT Guwahati
+Author 2: Hanseka Amitt, a.hanseka@iitg.ac.in, 2nd year Undergraduate Student, Department of Design, IIT Guwahati
+Author 3: Anushka Mittal, m.anushka@iitg.ac.in, 4th year Undergraduate Student, Department of Design, IIT Guwahati
+Author 4: Farhan Shaikh, s.farhan@iitg.ac.in, 4th year Undergraduate Student, Department of Design, IIT Guwahati
+Author 5: Iha Gupta, g.iha@iitg.ac.in, 4th year Undergraduate Student, Department of Design, IIT Guwahati
+Author 6: Pallavi Sarkar, s.pallavi@iitg.ac.in, PhD Scholar, Department of Design, IIT Guwahati
+Author 7: Sharmistha Banerjee, sharmistha@iitg.ac.in, Assistant Professor, Department of Design, IIT Guwahati
+
+Corresponding Author: Hanseka Amitt (a.hanseka@iitg.ac.in)
+
+--- Presenter ---
+Ami Pachaury, a.pachaury@iitg.ac.in, 2nd year Undergraduate Student, Department of Design, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 13:45:05

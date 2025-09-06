@@ -1,0 +1,18 @@
+Application ID: RIC354f75e3
+Title: TeaLeafGuard: An AI-Genomics Platform for Climate-Resilient Tea Cultivation in Assam
+Abstract: Assam’s tea industry faces increasing climate variability and fungal outbreaks, threatening both yield and quality. TeaLeafGuard is an AI-driven predictive platform integrating leaf image analysis, soil microbiome data, and weather anomalies to forecast disease risk and recommend eco-friendly interventions. Using transformer-based spatiotemporal modeling and explainable AI (SHAP maps, saliency overlays), the system provides a 7–10 day action queue optimized for reduced chemical use and water savings. By fusing artificial intelligence, biotechnology, and sustainable agriculture, TeaLeafGuard safeguards a globally important cash crop while promoting climate resilience and responsible innovation, strongly aligning with RIC’s biotechnology theme.
+Keywords: Tea biotechnology, Climate resilience, Explainable AI, Sustainable agriculture
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Komal Dudam, komal_2403res39@iitp.ac.in, Student, IIT Patna
+
+Corresponding Author: Komal Dudam (komal_2403res39@iitp.ac.in)
+
+--- Presenter ---
+Komal Dudam, komal_2403res39@iitp.ac.in, Student, IIT Patna
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 10:45:22

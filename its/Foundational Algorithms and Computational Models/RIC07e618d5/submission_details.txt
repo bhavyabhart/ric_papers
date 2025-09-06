@@ -1,0 +1,24 @@
+Application ID: RIC07e618d5
+Title: Discontinuous Galerkin Methods for Singularly Perturbed Degenerate Parabolic Problems
+Abstract: We present a numerical framework for singularly perturbed degenerate parabolic problems. Time
+discretization uses Backward Euler, Crank–Nicolson, and discontinuous Galerkin schemes, while space is
+treated with the Nonsymmetric Interior Penalty Galerkin method on Shishkin meshes refined near bound-
+ary layers. The method achieves nearly order k convergence in the energy norm and superconvergence of
+almost order (k+1) in a discrete energy norm. Numerical experiments confirm the theoretical results,
+highlighting the accuracy and robustness of the proposed approach.
+Keywords: Singularly perturbed degenerate parabolic problem, Shishkin mesh, NIPG method, Stability analysis, Uniform convergence, Superconvergence.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Suraj Kumar, suraj_k@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Natesan Srinivasan , natesan@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Suraj Kumar (suraj_k@iitg.ac.in)
+
+--- Presenter ---
+Suraj Kumar, suraj_k@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-25 09:43:23

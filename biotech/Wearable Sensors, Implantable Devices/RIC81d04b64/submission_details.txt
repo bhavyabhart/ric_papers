@@ -1,0 +1,29 @@
+Application ID: RIC81d04b64
+Title: Bioinspired Electrochemical Platform Based on ZnO Nanostructures for Ultrasensitive Sodium Azide Detection
+Abstract: Sodium azide is an extremely toxic substance utilised across various sectors, including automotive, pharmaceutical, and chemical manufacturing, along with military uses. The hazardous nature of sodium azide necessitates effective and rapid detection to safeguard public health and safety. Therefore, the sensing and quantification of sodium azide is highly warranted. Conventional detection techniques are efficient and highly sensitive, but require intricate procedures, costly reagents or the application of dangerous chemicals. This study introduces a novel electrochemical sensing platform for the detection of sodium azide, utilising green-synthesized ZnO nanostructures. This approach provides a sustainable, cost-effective, and highly sensitive solution for monitoring in both environmental and industrial contexts.
+The synthesis of ZnO nanostructures was achieved via an eco-friendly bioinspired protocol, employing plant extracts to serve as both reducing agents and stabilisers. This approach effectively eliminates the reliance on harmful chemicals while yielding nanoparticles that are both highly stable and environmentally friendly. The bioinspired synthesis method offers significant benefits for large-scale production and is in harmony with the increasing need for eco-friendly materials in sensing technologies. Various techniques were employed to characterize ZnO nanostructures showing high-purity, well-crystallinity, uniform sizes, and improved surface area and electrochemical activity. 
+The electrocatalytic behaviour of sodium azide using ZnO nanostructures was studied through electrochemical impedance spectroscopy (EIS), cyclic voltammetry (CV), and square wave voltammetry (SWV). The ZnO-based sensor showed exceptional electrocatalytic activity, enabling fast and precise sodium azide detection. The sensor also showed excellent stability, repeatability, and selectivity. Its features make it a promising candidate for real-time and on-site sodium azide monitoring. 
+
+Keywords: Green synthesis, ZnO nanostructures, Electrochemical, Cyclic voltammetry, Square wave voltammetry
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sourav Maity, sourav92@rnd.iitg.ac.in, Institute Postdoctoral Research Fellow, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Chandra Bhan, bchandra@iitg.ac.in, PhD Research Fellow, Indian Institute of Technology Guwahati, Assam, India
+Author 3: Chandan Mukherjee, cmukherjee@iitg.ac.in, Professor, Indian Institute of Technology Guwahati, Assam, India
+Author 4: Animes Kumar Golder, animes@iitg.ac.in, Professor, Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Sourav Maity, sourav92@rnd.iitg.ac.in, Institute Postdoctoral Research Fellow, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 13:36:47

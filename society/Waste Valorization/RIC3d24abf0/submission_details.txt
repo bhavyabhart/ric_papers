@@ -1,0 +1,21 @@
+Application ID: RIC3d24abf0
+Title: Valorization of polycarbonate waste by ultrasound-assisted methanolysis: Optimization using an artificial neural network and kinetic investigation
+Abstract: This study presents an integrated approach combining experimental optimization, machine learning, kinetic modeling, and product characterization for ultrasound-assisted methanolysis of polycarbonate (PC) waste using KOH catalyst. Response Surface Methodology achieved 98.56% conversion under optimal conditions, while an ANN-GA model provided superior prediction (R² = 0.9740). Sensitivity analysis identified solvent ratio and catalyst dosage as dominant variables. Kinetic modeling with GA-optimized parameters showed excellent agreement with experiments, confirming ultrasound-enhanced depolymerization via mass transfer and barrier reduction. Characterization (HPLC, FTIR, GC, NMR) validated Bisphenol A and Dimethyl Carbonate, demonstrating a sustainable route for PC waste valorization.
+Keywords: Artificial Neural Network, Bisphenol A, Central Composite Design, Dimethyl Carbonate, Genetic Algorithm, Ultrasound
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Divyansh Adha, a.divyansh@iitg.ac.in, student, IIT Guwahati
+Author 2: Avinash Anand, avinash.a@iitg.ac.in, Research scholar, IIT Guwahati
+Author 3: Arjita Roy, r.arjita@iitg.ac.in, Research scholar, IIT Guwahati
+Author 4: Vijayanand Suryakant Moholkar, vmoholkar@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Vijayanand Suryakant Moholkar (vmoholkar@iitg.ac.in)
+
+--- Presenter ---
+Avinash Anand, avinash.a@iitg.ac.in, Research scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 07:10:58

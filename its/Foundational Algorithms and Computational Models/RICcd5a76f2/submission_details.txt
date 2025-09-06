@@ -1,0 +1,31 @@
+Application ID: RICcd5a76f2
+Title: Modelling of Hybrid Electric Vehicle for Fuel Efficiency Optimisation and Motor Sizing using Novel Energy Management System
+Abstract: Hybrid Electric Vehicles (HEVs) are a promising pathway toward reducing fossil fuel consumption while maintaining vehicle performance. The objective of this work is to optimize the fuel consumption of an HEV while ensuring drivability under standard driving cycles. A forward modeling approach was adopted, using MATLAB’s Virtual Vehicle Composer to establish the base vehicle architecture. The P3 hybrid powertrain configuration was selected, and its major components — engine, electric motor, battery, and transmission — were represented with data-driven models. For each subsystem, multiple candidate models were identified and parameterized, creating a library of component alternatives with differing specifications in terms of size, efficiency, and performance.
+
+In parallel, energy management strategies (EMS) were considered as a second axis of variation. By combining component alternatives with different EMS parameterizations, a design space of vehicle models was generated. Each candidate model was evaluated under standard driving cycles, ensuring compliance with performance and state-of-charge constraints. Fuel consumption was used as the primary objective metric, while maintaining acceptable vehicle performance in terms of acceleration, adherence to drive cycle velocity and drivability.
+
+
+Simulation results indicate that for systematic exploration of the design space enables measurable gains in efficiency. Specifically, comparative analysis of baseline and optimised configurations demonstrated a reduction in fuel consumption of minimum of 0.8% across the tested cycles, without degrading vehicle performance. This confirms the potential of combining component sizing with tunable EMS strategies for improving hybrid vehicle efficiency.
+
+The study establishes a foundation for a structured optimization framework, where advanced search algorithms will be used to navigate larger component libraries and EMS design variables. Future work will extend this approach to multi-objective optimization, capturing trade-offs between fuel consumption, cost, and emissions across diverse real-world driving profiles.
+Keywords: Hybrid Electric Vehicle (HEV), Energy Efficiency, Energy Management, Mobility, Modelling
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Vibhanshu Ingale, v.ingale@iitg.ac.in, Student, IIT Guwahati
+Author 2: Saket Verma, saket@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Vibhanshu Ingale (v.ingale@iitg.ac.in)
+
+--- Presenter ---
+Vibhanshu Ingale, v.ingale@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:38:39

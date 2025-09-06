@@ -1,0 +1,24 @@
+Application ID: RIC772b3f88
+Title:  Smart Agriculture Ecosystems:  Harnessing IoT-Driven Advanced Plant Monitoring Technologies for Sustainable Farming Practices
+Abstract: The rapid evolution of the Internet of Things (IoT) has revolutionized the way humans interact with their environment, enabling real-time intelligence and autonomous decision-making across multiple domains. In an era where smart agriculture is becoming a necessity, efficient and sustainable plant health monitoring remains a critical challenge.
+
+This project presents a next-generation IoT-enabled Smart Plant Monitoring and Irrigation System that leverages an integrated network of intelligent sensors, cloud connectivity, and data-driven automation. The system is powered by NodeMCU as the central microcontroller, interfaced with multi-modal sensors including temperature, soil moisture, and humidity sensors to continuously acquire precise environmental and soil parameters. The collected data is transmitted to a secure cloud server, where a machine-curated algorithm analyzes patterns to assess plant health status and water requirements in real time.
+
+A web-based dashboard provides users with intuitive remote monitoring and control capabilities, ensuring minimal human intervention while optimizing water utilization. By supplying irrigation on-demand, the system eliminates water wastage, reduces manual effort, and promotes sustainable agricultural practices.
+
+With its scalable architecture and seamless IoT-cloud integration, this model sets the stage for future-ready precision agriculture, making plant care smarter, autonomous, and resource-efficient.
+Keywords: IOT, Monitoring, Temperature, Humidity, Moisture
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: AMAN RAJ, raj.academic8@gmail.com, Student, Indian Institute of Technology, Guwahati
+
+Corresponding Author: AMAN RAJ (raj.academic8@gmail.com)
+
+--- Presenter ---
+AMAN RAJ, raj.academic8@gmail.com, Student, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-07-31T17:53:59.970359

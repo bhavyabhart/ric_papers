@@ -1,0 +1,25 @@
+Application ID: RICd1e09a6a
+Title: Expandable 4D-Printed Gastric Retention Capsules for Controlled Metronidazole Delivery
+Abstract: This study introduces an innovative expandable gastric retention system using extrusion-based 3D printing of Metronidazole (MTZ)-loaded mini capsules composed of pharmaceutical-grade polyurethane and Eudragit S100, a pH-sensitive copolymer ionized above pH 7.0. Advancing toward four-dimensional (4D) printing, where time serves as the fourth dimension, the system leverages the shape memory behavior of the materials to enable time-dependent configuration changes in response to physiological stimuli such as temperature and pH. Upon exposure to aqueous fluids at 37 °C, the mini capsules expand, promoting gastric retention and controlled drug release. The capsules were fabricated using a fused deposition modeling (FDM)-based extrusion 3D printer with optimized parameters including temperature, printing speed, and pressure, and a rectilinear infill pattern of 70% was employed. Physicochemical and structural characterizations were conducted using DSC, FTIR, SEM, and chromatographic methods. In vitro studies showed complete drug release in gastric pH within 24 hours, while in vivo pharmacokinetic analysis via LC-MS/MS revealed a 9-fold improvement in oral relative bioavailability (RBA) of the 3D-printed capsules (Cmax 263.16 ± 47.85 ng/mL) compared to pristine MTZ (Cmax 64.79 ± 13.99 ng/mL). By integrating the responsiveness of 4D printing with the precision of extrusion-based fabrication, this approach offers a promising strategy for site-specific, time-controlled drug delivery in the gastrointestinal tract, enhancing therapeutic efficacy while reducing systemic side effects.
+Keywords: 4D printing, Gastric retention system, Metronidazole delivery, Shape memory polymer
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pankaj Kumar, pankaj.iitg2@gmail.com, PhD, Indian Institute of Technology Guwahati
+Author 2: Prof. Santosha Kumar Dwivedy, dwivedy@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+Author 3: Dr. Subham Banerjee, banerjee.subham@yahoo.co.in, Professor, National Institute of Pharmaceutical Education and Research (NIPER) Guwahati
+
+Corresponding Author: Pankaj Kumar (pankaj.iitg2@gmail.com)
+
+--- Presenter ---
+Pankaj Kumar, pankaj.iitg2@gmail.com, PhD, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 18:04:46

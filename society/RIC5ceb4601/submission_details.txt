@@ -1,0 +1,26 @@
+Application ID: RIC5ceb4601
+Title: BOX wing BWB UAV
+Abstract: The combination of box-wing and blended wing layouts in UAVs shows promise for reducing induced drag, enhancing stability, and improving payload integration, with early design studies on VTOL and transport UAVs confirming aerodynamic and structural advantages . 
+
+
+Keywords: BOX Wing, BWB
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Reni Varghese, vreni@iitg.ac.in, PhD Student, IITG
+Author 2: None, None, None, None
+
+Corresponding Author: Reni Varghese (vreni@iitg.ac.in)
+
+--- Presenter ---
+Reni Varghese, vreni@iitg.ac.in, PhD Student, IITG
+
+Mode of Presentation: model
+Submitted At: 2025-08-20 14:50:29

@@ -1,0 +1,19 @@
+Application ID: RIC15ee0c2d
+Title: Development of recombinant humanized monoclonal antibody Ibalizumab biosimilar in Pichia pastoris
+Abstract: This study addresses the efficient and cost-effective production of humanized Ibalizumab monoclonal antibody for advanced HIV therapy using Pichia pastoris. HIV continues to be a global health concern, with 40.8 million people living with the virus at the end of 2024. Ibalizumab, a USFDA-approved IgG4 monoclonal antibody, blocks HIV-1 entry by targeting the CD4 receptor. Here, its full-length and fragment genes were optimized, cloned into secretion vectors, and expressed in P. pastoris. Protein yields were confirmed via SDS-PAGE, ELISA, western blot, and RP-HPLC. Recombinant Ibalizumab produced in P. pastoris offers a promising biosimilar alternative for affordable HIV treatment.
+Keywords: Ibalizumab, Human immunodeficiency viruse, Expression, Pichia pastoris
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Debajyoti Saha, debajyotisaha@iitg.ac.in, PhD Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Venkata Dasu Veeranki, veeranki@iitg.ac.in, Professor, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Venkata Dasu Veeranki (veeranki@iitg.ac.in)
+
+--- Presenter ---
+Debajyoti Saha, debajyotisaha@iitg.ac.in, PhD Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 12:07:34

@@ -1,0 +1,24 @@
+Application ID: RIC7550ad94
+Title: “Smart Multifunctional Bilayer Hydrogels: 3D Printed Natural Polymer Constructs for Intelligent Wound Care”
+Abstract: This project proposes a 3D-printed multifunctional bilayer construct for advanced wound healing. The hydrogel layer, composed of natural polymers, is intended to provide intrinsic antioxidant, anti-inflammatory, and antimicrobial activity to modulate the wound microenvironment without external drugs. The scaffold layer is designed to offer mechanical support, porosity for tissue regeneration, and localized therapeutic delivery. Inspired by smart wound care technologies that allow non-invasive monitoring, the system aims to integrate biological activity with structural functionality. It is expected to accelerate healing compared to conventional dressings and provide a customizable solution for chronic ulcers, burns, and non-healing wounds, with strong translational potential.
+Keywords: “3D Printing, Multifunctional Bilayer Hydrogel, Natural Polymers, Bioactive Scaffold, Advanced Wound Healing, Non-Invasive Monitoring, Tissue Regeneration”
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dr. Ruchi Chawla, rchawla.phe@iitbhu.ac.in, Associate Professor, IIT (BHU) Varanasi
+Author 2: Ajay Pandey, pandeyajaysanjay.rs.phe24@itbhu.ac.in, PhD, Research Scholar, IIT (BHU), Varanasi
+
+Corresponding Author: Dr. Ruchi Chawla (rchawla.phe@iitbhu.ac.in)
+
+--- Presenter ---
+Ajay Pandey, pandeyajaysanjay.rs.phe24@itbhu.ac.in, PhD, Research Scholar, IIT (BHU), Varanasi
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:30:12

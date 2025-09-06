@@ -1,0 +1,19 @@
+Application ID: RIC4faf5998
+Title: Role of CXCR4 in Breast Cancer Progression and NK Cell Interaction
+Abstract: CXCR4, a GPCR overexpressed in breast cancer, regulates migration, survival, and therapy resistance. We silenced CXCR4 in MDA-MB-231 and MCF-7 cells and observed reduced proliferation, migration, anoikis resistance, and EMT gene expression. CXCR4 knockdown sensitized cells to doxorubicin and paclitaxel, with downregulation of p-AKT, p-ERK1/2, and β-catenin. NK co-culture showed enhanced cytotoxicity against CXCR4-silenced cells. CD73 expression, linked to immune suppression, was also reduced. These findings position CXCR4 as a key regulator of breast cancer aggressiveness and immune evasion, suggesting that targeting CXCR4 may improve outcomes by enhancing chemosensitivity and promoting NK cell-mediated tumor clearance.
+Keywords: CXCR4, Breast Cancer, Chemosensitivity, NK cell, Cytotoxicity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Soumik Pal, p.soumik@iitg.ac.in, Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India.
+Author 2: Bithiah Grace Jaganathan, bithiahgj@iitg.ac.in, Professor, 1. Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India. 2. Jyoti and Bhupat Mehta School of Health Science and Technology, IIT Guwahati, India.
+
+Corresponding Author: Soumik Pal (p.soumik@iitg.ac.in)
+
+--- Presenter ---
+Soumik Pal, p.soumik@iitg.ac.in, Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India.
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-04 08:56:17

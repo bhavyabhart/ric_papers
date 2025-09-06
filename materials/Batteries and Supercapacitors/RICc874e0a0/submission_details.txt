@@ -1,0 +1,24 @@
+Application ID: RICc874e0a0
+Title: Decoding Interfacial Evolution in Graphite Anodes of Lithium-Ion Batteries via Staged Electrochemical Impedance Spectroscopy
+Abstract: Electrochemical impedance spectroscopy (EIS) is a powerful tool for diagnosing interfacial and transport phenomena in lithium-ion batteries. In this study, staged EIS measurements were performed on graphite–Li half-cells to understand the evolution of electrochemical processes across the lithiation-delithiation window (0.01 V to 1.5 V). Graphite undergoes well-defined staging transitions (LiC → LiC₁₂ → LiC₆), and the associated kinetics, interfacial resistance, and ion diffusion behavior change significantly with electrode potential. Mapping impedance responses at different voltages helps identify voltage regions where charge-transfer is most hindered, diffusion is slowest, or resistance from solid electrolyte interface layer is dominant, thereby correlating electrochemical performance with underlying material transformations. In this study, EIS was conducted in the frequency range of 1MHz to 10 kHz at different charging and discharging voltages during formation stages (at C/20) as well as later stages (at C/5) of a graphite half cell (vs Li/Li+). Analysis of Nyquist plots and equivalent circuit models revealed distinct contributions from the solid electrolyte interphase (SEI), charge-transfer processes, and diffusion resistance. Early formation cycles showed a rapid rise in SEI resistance followed by stabilization, confirming progressive surface passivation. Staged measurements further revealed strong state-of-charge dependence, with higher impedances observed near fully lithiated and delithiated conditions. Such staged EIS studies offer valuable insights for optimizing electrode design and validating mechanistic models which are necessary for the development of stable, high-performance lithium-ion batteries.
+Keywords: Lithium-ion batteries, electrochemical impedance spectroscopy, graphite anode, solid electrolyte interface
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Vijaya, vijaya19@iitg.ac.in, Research Scholar, School of Energy Science and Engineering IIT Guwahati
+Author 2: Pankaj Kalita, pankajk@iitg.ac.in, Associate Professor, School of Energy Science and Engineering IIT Guwahati
+
+Corresponding Author: Pankaj Kalita (pankajk@iitg.ac.in)
+
+--- Presenter ---
+Vijaya, vijaya19@iitg.ac.in, Research Scholar, School of Energy Science and Engineering IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:59:50

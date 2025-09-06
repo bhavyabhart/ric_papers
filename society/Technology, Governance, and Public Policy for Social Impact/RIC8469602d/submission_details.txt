@@ -1,0 +1,42 @@
+Application ID: RIC8469602d
+Title: Challenges in Internet of Things (IoT) Security 
+Abstract: The paper is a survey and analysis of the current state and concerns regarding security in 
+the Internet of Things (IoT). The IoT is a framework that aims to connect anything with anyone 
+anywhere, and is typically divided into three layers: Perception, Network, and Application. To ensure 
+a secure implementation of IoT, a number of security principles should be enforced at each layer. The 
+authors emphasize that the future of the IoT can only be guaranteed if security issues are addressed 
+and resolved. 
+To this end, many researchers have attempted to address security concerns specific to IoT layers and 
+devices by implementing corresponding countermeasures. The paper presents an overview of the 
+security principles, technological and security challenges, proposed countermeasures, and future 
+directions for securing the IoT. The authors identify several challenges and concerns such as lack of 
+standardization, insufficient security measures, and potential risks to privacy and confidentiality. They 
+also discuss various countermeasures that have been proposed such as secure communication 
+protocols, intrusion detection systems, and access control mechanisms. 
+Overall, the paper highlights the importance of security in the IoT and the need for a comprehensive 
+approach to address the challenges and risks associated with it. The authors suggest that continued 
+research and development of security measures are necessary to ensure the success and safety of the 
+IoT in the future. 
+Keywords: IOT2.0
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: AMAN RAJ, amanraj95vs@gmail.com, Student, IIT Guwahati
+Author 2: TBD, , , 
+Author 3: TBD, , , 
+Author 4: TBD, , , 
+
+Corresponding Author: AMAN RAJ (amanraj95vs@gmail.com)
+
+--- Presenter ---
+AMAN RAJ, amanraj95vs@gmail.com, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-07-31T18:43:10.975235

@@ -1,0 +1,19 @@
+Application ID: RICc0ea9e79
+Title: Investigating the cell functions of heat shock factor 1 in the model filamentous fungus Neurospora crassa
+Abstract: All organisms show tolerance to thermal stress by activating a gene expression program regulated by stress-responsive transcription factors. The heat shock transcription factor 1 (HSF1), a transcription factor, evolutionarily conserved from yeasts to humans, governs the expression of a set of proteins called heat shock proteins (HSPs). Hsf1 plays role in virulence and filamentation in Candida albicans, Aspergillus fumigatus and other pathogenic fungi. So, N. crassa is chosen in this study as a non-pathogenic, filamentous model organism to study virulence and filamentation caused by other pathogenic fungi.
+Keywords: Thermo-tolerance, HSF1, HSPs, Transcription factor, virulence and filamentation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Prof. Ranjan Tamuli, ranjantamuli@iitg.ac.in, Professor, IIT Guwahati
+Author 2: Shomina Dehury, d.shomina@iitg.ac.in, PhD, IIT Guwahati
+
+Corresponding Author: Prof. Ranjan Tamuli (ranjantamuli@iitg.ac.in)
+
+--- Presenter ---
+Shomina Dehury, d.shomina@iitg.ac.in, PhD, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-01 07:19:51

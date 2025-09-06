@@ -1,0 +1,19 @@
+Application ID: RICa14cfd9a
+Title: Organelle Architectural Remodelling in VPS35 Deletion Strain: Insights Into the Mitochondria–Peroxisome–Vacuole Axis
+Abstract: Intricate control of organelle morphology and dynamics is essential for cellular homeostasis. The retromer complex protein Vps35 functions as a central modulator in these processes. It is essential for protein sorting and quality control across the mitochondria–peroxisome–vacuole axis. Recent studies highlight its role in mitochondrial-derived vesicle formation and trafficking, yet the molecular aspects guiding cargo selection and organelle dynamics maintenance remain unclear. To address this, extensive fluorescence microscopy-based analysis was performed to study the effect of VPS35 deletion on the morphology of this organelle triad. VPS35 deletion resulted in altered organelle morphology, highlighting its role in inter-organelle communication. 
+Keywords: Vps35, Retromer complex, Organelle morphology, Mitochondria–peroxisome–vacuole axis, Gene Deletion, Fluorescence Microscopy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Soham Basu, soham.basu@iitg.ac.in, Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati (IITG) 
+Author 2: Shirisha Nagotu, snagotu@]iitg.ac.in, Assistant Professor, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati (IITG) 
+
+Corresponding Author: Shirisha Nagotu (snagotu@]iitg.ac.in)
+
+--- Presenter ---
+Soham Basu, soham.basu@iitg.ac.in, Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati (IITG) 
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:42:05

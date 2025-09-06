@@ -1,0 +1,25 @@
+Application ID: RIC6825fb11
+Title: Hybrid Possibilistic–Spatial Fuzzy Clustering with Multi-Index Optimization for Ovarian Cancer Image Segmentation
+Abstract: Accurate histopathology image segmentation is vital for ovarian cancer diagnosis, yet conventional clustering methods rely on fixed cluster numbers and are sensitive to noise. Building upon adaptive fuzzy clustering, this study introduces a Hybrid Possibilistic–Spatial Fuzzy Clustering (HPSFCM) framework that integrates fuzzy and possibilistic memberships with spatial constraints. To ensure robust adaptability, the optimal cluster number is automatically determined by a multi-index optimization combining the Xie–Beni, Davies–Bouldin, and Dunn indices. Experiments were conducted on the publicly available Kaggle Ovarian Cancer Subtypes dataset. Evaluation metrics included cluster compactness, inter-cluster variance, silhouette coefficient, runtime, and stability. Statistical validation using paired t-tests, ANOVA, and effect sizes confirmed significant improvements over FCM, SFCM, PFCM, and A-FCM. The results demonstrate that HPSFCM yields higher inter-cluster variance (avg. 3125.4), lower compactness (avg. 92.6), and improved silhouette scores (avg. 0.74), while maintaining stability across images. This work contributes a reproducible, annotation-free segmentation pipeline, offering practical value in digital pathology workflows where large annotated datasets are unavailable.
+
+Keywords: Ovarian cancer, histopathology segmentation, fuzzy clustering, possibilistic clustering, multi-index optimization, unsupervised learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: DR. DIBYA JYOTI BORA, research4dibya@gmail.com, Dean, School of Computing Sciences, The Assam Kaziranga University, Jorhat, The Assam Kaziranga University, Jorhat
+Author 2: Ms. Rimpa Deka, rimpa@kzu.ac.in, Assistant Professor Computer Science & Engineering , School Of Engineering And Technology ,The Assam Kaziranga University Jorhat, The Assam Kaziranga University, Jorhat
+
+Corresponding Author: DR. DIBYA JYOTI BORA (research4dibya@gmail.com)
+
+--- Presenter ---
+Ms. Rimpa Deka, rimpa@kzu.ac.in, Assistant Professor Computer Science & Engineering , School Of Engineering And Technology ,The Assam Kaziranga University Jorhat, The Assam Kaziranga University, Jorhat
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:06:52

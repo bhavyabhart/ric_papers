@@ -1,0 +1,23 @@
+Application ID: RIC9a8811fc
+Title: Demonstration of a Mist-CVD Grown α-Ga₂O₃ Ultraviolet Photodetector with High Spectral Responsivity
+Abstract: This work demonstrates a high-performance solar-blind metal-semiconductor-metal (MSM) photodetector based on a phase-pure α-Ga₂O₃ thin film synthesized via mist chemical vapor deposition on c-plane sapphire. Comprehensive structural and optical characterization confirmed the formation of a high-quality film with a bandgap of ~5.24 eV. The fabricated device exhibited exceptional deep-UV sensitivity with a peak responsivity of 2.34 A/W at 220 nm and a high photo-to-dark current ratio exceeding 10³. These properties are attributed to significant photoconductive gain. While the device showed a strong spectral selectivity in the UV-C region, the temporal response revealed rise and fall times on the order of seconds, indicating persistent photoconductivity. The results affirm mist-CVD as a promising, scalable technique for developing high-performance α-Ga₂O₃ solar-blind photodetectors.
+Keywords: α-Ga₂O₃, Mist-CVD, epitaxial growth, sapphire substrate, high-power electronics, solar-blind photodetection, high responsivity.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Shiv Kumar, shivkumar@iitg.ac.in, Research Scholar, EEE department IIT Guwahati
+
+Corresponding Author: Shiv Kumar (shivkumar@iitg.ac.in)
+
+--- Presenter ---
+Shiv Kumar, shivkumar@iitg.ac.in, Research Scholar, EEE department IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 07:09:29

@@ -1,0 +1,24 @@
+Application ID: RIC179d4dee
+Title: Elucidating the Fungal Metabolite Gliotoxin to Combat EMT and Drug Resistance in Triple-Negative Breast Cancer
+Abstract: Triple-negative breast cancer (TNBC) is a highly aggressive subtype of breast cancer characterized by the absence of three major hormone receptors, which limits the scope of targeted therapies. Chemoresistance and epithelial to mesenchymal transition (EMT) remain a major barrier in TNBC management, as overexpression of drug resistance–associated proteins drive tumor recurrence and therapeutic failure. The identification of novel molecules capable of modulating these resistance pathways and restoring sensitivity to treatment is urgently needed. Gliotoxin, a small-molecule fungal metabolite, has recently attracted attention for its ability to modulate cellular stress responses and apoptosis; however, its role in counteracting drug resistance and EMT in TNBC remains largely unexplored.
+In this study, we performed a comprehensive preclinical evaluation of gliotoxin, rationally optimized for improved stability and tumor selectivity. TNBC cells treated with gliotoxin exhibited a robust, dose-dependent reduction in viability, accompanied by elevated reactive oxygen species (ROS) generation, mitochondrial membrane depolarization, and enhanced apoptosis. Mechanistic investigations revealed that gliotoxin suppresses the expression of drug resistance–associated proteins, including key regulators implicated in EMT and chemoresistance, while simultaneously promoting pro-apoptotic signaling. Computational analyses supported strong binding interactions between gliotoxin and the molecular targets associated with resistance and EMT pathways.
+To address the limitations of native gliotoxin, a water-dispersible formulation was developed, which significantly improved its aqueous stability, solubility, and dispersion, thereby enhancing its pharmacological suitability. Notably, this optimized formulation maintained potent bioactivity while offering translational advantages for therapeutic application.
+Overall, this pre-clinical study showed that gliotoxin acts as a potent modulator of resistance-associated proteins and EMT, sensitizing TNBC cells to apoptosis through ROS generation and mitochondrial dysfunction. Targeting drug resistance and EMT with gliotoxin represents a promising therapeutic avenue, which demands further investigation for TNBC treatment.
+
+Keywords: Triple-negative breast cancer, Drug resistance, Gliotoxin, Apoptosis
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sujisha S Nambiar, n.sujisha@iitg.ac.in, Student, IIT Guwahati
+Author 2: Siddhartha Sankar Ghosh, sghosh@iitg.ac.in, Professor, IIT Guwahati
+Author 3: Gurvinder Kaur Saini, gurvinder@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Gurvinder Kaur Saini (gurvinder@iitg.ac.in)
+
+--- Presenter ---
+Sujisha S Nambiar, n.sujisha@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-03 09:06:40

@@ -1,0 +1,22 @@
+Application ID: RICbad651aa
+Title: Dual role of FAM72A in neuronal proliferation and differentiation
+Abstract: Neuronal stem cell (NSC) proliferation and differentiation are critical for brain development, repair, plasticity, synaptic connectivity, and human cognition. FAM72A is a novel gene that regulates NSC proliferation, differentiation and also controls cell proliferation (mainly overexpressed in cancer), DNA repair. Although the role of FAM72A in cancer is being significantly explored, few information is available on its role in neurogenesis. Previously, a study indicated that overexpression of Fam72a in mice predominantly promotes neuronal proliferation while its knockdown induces differentiation. However, the exact mechanism by which FAM72A regulates the downstream signaling pathways to determine whether NSCs will undergo proliferation or differentiation remains elusive. In this study, using bioinformatics approach and databases analysis, e.g., Brain RNA-Seq, HippoSeq, Human Protein Atlas (HPA), etc., we aim to understand the brain-region-specific expression of FAM72A and its function in neuronal proliferation and differentiation. Brain RNA-Seq reveals higher FAM72A expression in fetal astrocytes and microglia whereas, HippoSeq shows enrichment in hippocampus, amygdala, and basal ganglia, highlighting its possible role in neuronal differentiation, immune response, neurodevelopment, plasticity, and neurodegenerative diseases. Additionally, RNA-Seq analysis indicates increased FAM72A in cerebellum exploring its potential involvement in differentiation, maturation and proliferation of cerebellar neurons. In conclusion, FAM72A plays a pivotal role in neuronal development by promoting proliferation and differentiation, influencing brain region-specific functions, and can be used as a potential biomarker for neurodevelopment and neurodegenerative diseases. 
+Keywords: FAM72A, NSCs, neuronal proliferation, neuronal differentiation, neurodegeneration
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sreemoyee SenSharma, s.sreemoyee@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 2: Sidharth Dash Sharma, d.sidharth@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 3: Erwin Fuhrer, erwin@iitg.ac.in, Assistant Professor, IIT Guwahati
+Author 4: Klaus Hesse, klaus@hanyang.ac.kr, Professor, Hanyang University, South Korea
+Author 5: Subrata Pramanik, subrata.pramanik@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Subrata Pramanik (subrata.pramanik@iitg.ac.in)
+
+--- Presenter ---
+Sreemoyee SenSharma, s.sreemoyee@iitg.ac.in, PhD Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-13T11:42:02.998420

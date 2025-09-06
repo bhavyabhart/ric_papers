@@ -1,0 +1,44 @@
+Application ID: RICcecb86b3
+Title: Hydrogen Production from H2S through Sulphur-Iodine Thermochemical  Process: Separation of SO2 and N2 through Adsorption 
+Abstract: H2 is a future fuel that enables us to shift from carbon-based energy sources to a more
+environmentally clean system. H2 is one of the most promising alternative energy carriers. H2
+is present in ample amounts on the surface of the earth. However, it is present in a combined
+form with oxygen and carbon. But, the current hydrogen production techniques, such as steam
+methane reforming and coal gasification, releases a significant amount of CO2.
+Thermochemical H2O splitting is one of the methods to produce H2. H2 can be produced using
+a partially open loop S-I cycle. Open-loop S-I cycle consists of 3 sections- H2S incineration,
+Bunsen reaction, and HI decomposition. This process also has some critical challenges. One of
+the challenges is to establish the continuous supply of pure SO2 from H2S incineration to Bunsen
+reaction.
+The gas mixture released from the H2S incinerator consists of SO2, O2, and N2. Pure SO2 is
+needed for the Bunsen reaction; otherwise, it will affect the Bunsen reaction; that is why it is
+essential to separate SO2 from the mixture. There are several ways to separate this mixture.
+In this work, we have focused on separating SO2 and N2 through the adsorption technique. This
+adsorption is studied through experiments in a packed bed reactor at room temperature. The
+adsorbed SO2 was desorbed at temperature ranges from room temperature to 100°C.
+We found that the rate of desorption of SO2 from the adsorbent is maximum at 100°C.
+The total moles of SO2 adsorbed are 6.92 x 10-4.
+The total moles of SO2 desorbed from the adsorbent are 3.92 x 10-4, approximately 57% of the
+total moles of SO2 adsorbed.
+Keywords: Aborption, H2 Production, Bunsen reaction, Thermochemical 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Abhishek Shrivastava, abhisheks7001@iitg.ac.in, Student, IIT Guwahati
+Author 2: Mangal, m.mangal@iitg.ac.in, Student, IIT Guwahati
+Author 3: Tamal Banerjee, tamalb@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Tamal Banerjee (tamalb@iitg.ac.in)
+
+--- Presenter ---
+Abhishek Shrivastava, abhisheks7001@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-25 06:38:23

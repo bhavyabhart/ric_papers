@@ -1,0 +1,27 @@
+Application ID: RIC03757d6c
+Title: Comparative Assessment of PLA–PBAT and PLA–PCL Blends for Packaging Applications: Experimental and Computational Studies
+Abstract: Blending polylactic acid (PLA) with other biodegradable polymers has emerged as a promising strategy over the past decade to overcome its inherent brittleness and enhance its applicability in sustainable packaging. In this work, two blends, PLA with polybutylene adipate terephthalate (PBAT) and PLA with polycaprolactone (PCL), were prepared and systematically compared to optimize their suitability for food packaging applications. The study focuses on evaluating and comparing their mechanical performance, supported by structural and morphological characterization using scanning electron microscopy (SEM), Fourier transform infrared spectroscopy (FTIR) and other related techniques. The results indicate that incorporating PBAT or PCL into PLA reduces tensile strength but significantly improves flexibility, which is a critical requirement for flexible packaging materials. To complement the experimental findings, molecular dynamics simulations were carried out using the CVFF force field implemented in LAMMPS. Molecular models of PLA chains, packed in a simulation box, with diffusing oxygen and water molecules are shown in Fig. 1. At the atomic scale, barrier properties were assessed by calculating the diffusion coefficients of oxygen and water molecules through the polymer 
+
+matrix. The results provide insights into the molecular structure, interactions, and dynamics of small-molecule diffusion within PLA- PBAT and PLA-PCL blends.
+Keywords: PLA blends, Mechanical properties, Molecular dynamics simulation, food packaging
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: KUMAR SHANU, kshanu@iitg.ac.in, Student , Indian Institute of Technology Guwahati
+Author 2: Manoj Kumar Dhal, manojkumar@iitg.ac.in, Student , Indian Institute of Technology Guwahati
+Author 3: Amit Kumar, amitkumar@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Amit Kumar (amitkumar@iitg.ac.in)
+
+--- Presenter ---
+KUMAR SHANU, kshanu@iitg.ac.in, Student , Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 09:02:40

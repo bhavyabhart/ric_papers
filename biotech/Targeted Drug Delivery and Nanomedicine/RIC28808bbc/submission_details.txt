@@ -1,0 +1,21 @@
+Application ID: RIC28808bbc
+Title: Multimodal Therapeutic Approach Using Donor-Engineered AIE Photosensitizer to Combat Multifaceted Aspects of Alzheimer's Disease
+Abstract: Alzheimer's disease (AD) is a progressive neurodegenerative disorder marked by cognitive decline and the accumulation of amyloid-β (Aβ) plaques, with current treatments offering only limited efficacy. Targeted photo-oxygenation of Aβ using small-molecule photosensitizers has emerged as a promising strategy to modulate amyloid aggregation and mitigate associated toxicity. In this work, the rational design and synthesis of donor-engineered, benzimidazole-functionalized aggregation-induced emission (AIE) photosensitizer with optimized photophysical and morphological properties for multimodal theranostic applications in AD is analyzed and reported. Among the synthesized probes, BI-TPA demonstrates selective binding to Aβ aggregates, effective inhibition of Aβ40 fibril formation, and efficient photo-oxygenation with
+Keywords: Alzheimer's Disease; AIE; Photosensitizer; Amyloid-β Aggregation; Multipotent Theranostic Probe; Reactive Oxygen Species
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Prof. Parameswar K. Iyer, pki@iitg.ac.in, Professor, IIT Guwahati
+Author 2: Priyam Ghosh, priyamghosh@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 3: Sayantani Mukhopadhyay, m.syanatani@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 4: Mrinalini Singh, s.mrinalini@iitg.ac.in, PhD Scholar, IIT Guwahati
+
+Corresponding Author: Prof. Parameswar K. Iyer (pki@iitg.ac.in)
+
+--- Presenter ---
+Priyam Ghosh, priyamghosh@iitg.ac.in, PhD Scholar, IIT Guwahati
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-05 06:00:50

@@ -1,0 +1,24 @@
+Application ID: RICff88f371
+Title: A Breakthrough in Green Chemistry: One-Pot Hydrogenation of Furfural using a Novel Hydrazine-reduced Pd-decorated Nano-catalyst.
+Abstract: The sustainable valorization of biomass-derived platform molecules into value-added chemicals is a cornerstone of green chemistry. In this work, we report a breakthrough in the design and synthesis of a high-performance, palladium-decorated nano-catalyst. This catalyst was prepared via a novel, low-temperature reduction using hydrazine and was developed for the one-pot conversion of furfural to tetrahydrofurfuryl alcohol. Featuring ultra-small palladium nanoparticles (~4 nm) uniformly anchored onto a robust, high-surface-area γ-alumina support, the catalyst was synthesized via an inexpensive and scalable method. Under optimized and remarkably mild reaction conditions (50 °C,10 bar H2), the catalyst exhibited exceptional performance, achieving furfural conversion (100%) with an outstanding selectivity towards THFA (>91%). Detailed characterization studies suggest that the unique synergistic properties of the Pd nanoparticles and the support material, combined with the effects of the low-temperature hydrazine reduction, are crucial for preventing the formation of intermediates like furfuryl alcohol (FA) and 2-methyl furan (2-MF). This unique combination promotes the complete hydrogenation pathway. Furthermore, the catalyst demonstrated excellent stability and reusability over five consecutive cycles, showcasing its potential for industrial application. This work presents a highly efficient and atom-economical strategy, paving the way for the sustainable and cost-effective industrial production of THFA from renewable resources.
+Keywords: One-Pot Synthesis; Biomass Valorization; Furfural Hydrogenation; Palladium Nano-catalyst; Hydrazine Reduction.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Arnab Kumar Roy, arnab.kr@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Prof. Mahuya De, mahuya@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Prof. Mahuya De (mahuya@iitg.ac.in)
+
+--- Presenter ---
+Arnab Kumar Roy, arnab.kr@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 10:32:37

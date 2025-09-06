@@ -1,0 +1,20 @@
+Application ID: RIC1bc3c52d
+Title: NUMERICAL SIMULATION AND EXPERIMENTAL OPTIMIZATION OF MINING-INDUCED STRUCTURAL VIBRATIONS AND ASSESSMENT OF ASSOCIATED NATURAL FREQUENCIES
+Abstract: Mining-induced blasting generates high-frequency ground vibrations that can cause resonance and damage in nearby structures. Current standards rely mainly on generalized PPV limits and neglect structural stiffness, natural frequency, and site conditions. This work integrates field monitoring using seismographs with finite element simulations in ANSYS to evaluate structural response under blasting. Results indicate that resonance significantly amplifies deformation when blast frequency matches structural natural frequency, and soil conditions strongly influence PPV. The proposed empirical model shows good agreement with field data, offering improved predictive capability for vibration safety limits.
+Keywords: Mining-induced vibrations, Blast loading, Peak Particle Velocity (PPV), Natural frequency, Resonance, Finite Element Analysis (FEA), Seismograph monitoring, Structural response, Vibration safety limits
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Maneesh Vishvakarma, 24mt0228@iitism.ac.in, Student, Indian Institute of Technology (ISM), Dhanbad
+Author 2: Prosanta Kumar Khan, khanprosanta1966@iitism.ac.in, Professor, Indian Institute of Technology (ISM), Dhanbad
+Author 3: Vivek Kumar Himanshu, vivekbit07@gmail.com, Principal Scientist, Department of Rock Excavation Engineering, CSIR-CIMFR, Dhanbad, India.
+
+Corresponding Author: Maneesh Vishvakarma (24mt0228@iitism.ac.in)
+
+--- Presenter ---
+Maneesh Vishvakarma, 24mt0228@iitism.ac.in, Student, Indian Institute of Technology (ISM), Dhanbad
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:49:05

@@ -1,0 +1,18 @@
+Application ID: RICcceb9875
+Title: Generalised patch dynamics scheme for homogenisation problems
+Abstract: The equation-free framework offers a robust suite of techniques, including projective integration, gap-tooth scheme, and patch dynamics scheme. Its versatility makes it highly effective for a wide range of applications, especially in contexts where traditional numerical methods prove inadequate—such as homogenisation problems, which are explored in this study. We have efficiently solved the nonlinear, heterogeneous problem using our proposed ‘Generalised Patch Dynamics (GPD) Scheme’, where the macroscopic equation is unavailable on macroscopic time and length scales. GPD scheme demonstrates a balance between accuracy and computational feasibility (i.e., a significant reduction in memory constraint and computational time).
+Keywords: multiscale modelling, equation-free framework, patch dynamics scheme, heterogeneous problems
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Tanay Kumar Karmakar, tanay.kumar@iitg.ac.in, Research scholar, IIT Guwahati
+
+Corresponding Author: Tanay Kumar Karmakar (tanay.kumar@iitg.ac.in)
+
+--- Presenter ---
+Tanay Kumar Karmakar, tanay.kumar@iitg.ac.in, Research scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 06:13:29

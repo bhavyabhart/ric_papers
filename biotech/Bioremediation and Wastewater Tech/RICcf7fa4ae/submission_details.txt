@@ -1,0 +1,25 @@
+Application ID: RICcf7fa4ae
+Title: Ameliorated Biosurfactant Production: Characterization and Application in Detergent Formulations
+Abstract: Sustainable solutions are needed since synthetic surfactants and builders are causing eutrophication in aquatic systems. Biosurfactants (BS) from Bacillus subtilis IS5, a marine isolate, are investigated as an eco-friendly alternative. Optimal process parameters: pH 8, 40°C, 7% (w/v) glycerol, and 5 days of incubation yielded the highest BS concentration (2.33 ± 0.4 g/L). The BS decreased water surface tension from 72.15 ± 0.8 to 26.32 ± 0.6 mN/m and achieved a low critical micelle concentration of 125 ppm. BS is a lipopeptide with surfactin-like molecular weight. The BS was stable across pH, temperature, and salinity and effective against a broad spectrum of pathogenic bacteria. The produced BS improved surface wettability by reducing water contact angle from 107.52º to 49.21º and increasing surface energy from 30 to 33 ± 0.6 mJ m-2, crucial for detergent industries. To obtain BS in bulk amounts for carrying out washing studies, the bioreactor was operated at an optimal concentration. Major factors contributing to oil washing study experiments were optimized including BS concentration (0, 0.1, 0.2, 0.3, 0.4 % (w/v)), pH (5 to 9), stirrer speed (0, 50,100, 150, 200 rpm), temperature (30, 40, 50, 60, 70°C), and washing time (10, 20, 30, 40, and 50 minutes). The highest oil removal efficiency (53.57 ± 1.6%) was achieved at 0.2% BS, pH 7, 50 °C, 150 rpm, 40 min. The synergistic impact of detergency with commercial detergent increased washing efficiency to 85.8± 0.6%. BS improved seed germination, demonstrating its non-phytotoxic characteristics, and was determined to be biodegradable. These findings highlight the potential of this BS as a sustainable and efficient agent for detergent applications.
+Keywords: Biosurfactants, Biodegradable, Detergents, Eutrophication, Germination, Surface Tension
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dheepak Ravichandran, dheepakravichandran1701@gmail.com, Maters student, Indian Institute of Technology Guwahati
+Author 2: Smrity Sonbhadra, s.smrity@iitg.ac.in, Research scholar, Indian Institute of Technology Guwahati
+Author 3: Lalit Mohan Pandey, lalitpandey@iitg.ac.in, Associate Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Lalit Mohan Pandey (lalitpandey@iitg.ac.in)
+
+--- Presenter ---
+Smrity Sonbhadra, s.smrity@iitg.ac.in, Research scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 05:12:38

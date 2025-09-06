@@ -1,0 +1,27 @@
+Application ID: RIC15b0450d
+Title: Experimental and Numerical Analyses of Li-ion Battery Pack for Thermal Management
+Abstract: This project looks at how to keep lithium-ion batteries safe and cool, especially during fast charging, which causes them to heat up. Lithium-ion batteries are widely used in electric vehicles (EVs) and gadgets, but they can get too hot, making them unsafe and reducing their life. The project’s main goal is to design and check a simple, cost-effective battery thermal management system (BTMS) using both simulation (computer modeling) and real experiments.
+
+A small battery pack made of four cells in series (4S1P) was modeled using Simulink and Simscape software. The model was used to see how much heat is created during charging and discharging at two different current rates: 1C (2.5 A per cell) and 2C (5 A per cell). In actual tests, the surface temperature of the battery pack started from about 27 °C and rose to around 30 °C at 1C, and up to about 35–37 °C at 2C. Voltage and current were recorded throughout charging and discharging cycles.
+
+For example, during 1C charging and discharging, the mean battery temperature increased from 27.45 °C to 30.25 °C, while in 2C operation, it increased faster, reaching about 37.6 °C at the end of the cycle. The simulation results matched the experimental data closely. This means the model can be trusted to predict how hot batteries get and helps pick better and safer cooling methods. The findings can help make future EV batteries run cooler and last longer, even with fast charging.
+Keywords: Project Focus: Studying how to manage the temperature of lithium-ion batteries during fast charging and discharging, Need for Thermal Management: High battery temperatures can cause safety issues and shorten battery lifespan, BTMS (Battery Thermal Management System): Important for keeping batteries safe and efficient, especially in electric vehicles, Approach Used:  Developed both a simulation model (Simulink/Simscape) and did real experiments.  Tested a 4S1P battery pack (4 cells in series, 2.5Ah each), Cooling Methods Discussed:  Air cooling, liquid cooling, PCM (phase change material), heat pipes, and hybrid methods, Experimental Data Highlights:  At 1C (2.5A) charging/discharging, temperature rose from around 27.5°C to 30.2°C.  At 2C (5A), temperature rose faster, reaching about 37.6°C, Simulation vs. Experiment: Simulation results closely matched the real experimental data, showing the model is reliable, Key Findings:  Higher charging rates create more heat.  Effective BTMS is needed, especially for fast charging and tough climates.  Liquid or hybrid cooling works best for heavy-duty use, Identified Research Gaps:  Need for combined electrical and thermal management (electro-thermal BMS).  Lack of studies on advanced cooling materials (nanofluids, graphene) for practical use.  Not enough real-time, AI-based control solutions, Skills & Outcomes:  Learned battery modeling, setup, and validation.  Gained hands-on practice with MATLAB and experimental tools
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pappu Kumar, pkeducation277@gmail.com, MSR, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Pappu Kumar (pkeducation277@gmail.com)
+
+--- Presenter ---
+Pappu Kumar, pkeducation277@gmail.com, MSR, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 13:18:49

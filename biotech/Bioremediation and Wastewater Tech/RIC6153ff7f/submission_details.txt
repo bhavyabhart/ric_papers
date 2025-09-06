@@ -1,0 +1,25 @@
+Application ID: RIC6153ff7f
+Title: Syngas Fermentation for the Production of Microbial Protein by Rhodopseudomonas spp. Employing Simplex Lattice Experimental Design
+Abstract: The rising global protein demand calls for innovative and sustainable production strategies beyond conventional agriculture. Single Cell Protein (SCP) derived from microorganisms offers a high-value alternative with significant potential for food and feed applications. Recent studies demonstrate that purple phototrophic bacteria (PPB) can utilize H₂ and CO₂ for their biomass growth and achieve protein yields exceeding 50% of their cell dry weight, with amino acid profiles and essential nutrient contents. However, the utilization of syngas, a renewable and versatile feedstock composed of CO, CO2, and H2, for SCP production is not known. Its utilization for microbial SCP production allows for recycling of carbon and hydrogen sources from non-food stocks. Hence, this study aimed at evaluating the effect of syngas composition on the production of SCP by Rhodopseudomonas spp., a purple non-sulphur photosynthetic bacterium, employing the Simplex lattice experimental design method. A total of 7 experiments were designed and conducted in duplicate using 14 serum bottles. All bottles were kept at room temperature under static conditions for 30 days. Gas and liquid samples were analysed after every 5 days. The cultures were grown at a light intensity of 2400 Wm⁻², with the medium pH maintained at 8.0. High-resolution mass spectrometry was performed on the intracellular, cell-free extract. Cell pellets were washed, lysed by brief sonication on ice in 80% methanol–water, centrifuged and the clarified supernatant was filtered using 0.2 µm PTFE membrane prior to HR-MS analysis. The results revealed the presence of five essential amino acids (valine, threonine, phenylalanine, isoleucine and tryptophan); five non-essential amino acids (glutamic acid, glycine, proline, serine and tyrosine) and histidine as the semi-essential amino acid. These findings conclude a reasonable establishment for Rhodopseudomonas spp. as a promising microbial platform for sustainable SCP production from syngas, offering a dual advantage of protein generation and carbon recycling.
+Keywords: Single Cell Protein, Rhodopseudomonas spp., Syngas
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Barasha Sarma, s.barasha@iitg.ac.in, MTech Student, IIT Guwahati
+Author 2: Naorem Bela Devi, n.bela@iitg.ac.in, PhD Scholar, IIT Guwhati
+Author 3: Kannan Pakshirajan, pakshi@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Barasha Sarma (s.barasha@iitg.ac.in)
+
+--- Presenter ---
+Barasha Sarma, s.barasha@iitg.ac.in, MTech Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:55:38

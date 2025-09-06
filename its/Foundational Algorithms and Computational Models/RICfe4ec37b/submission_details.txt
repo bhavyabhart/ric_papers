@@ -1,0 +1,31 @@
+Application ID: RICfe4ec37b
+Title: Leveraging AI and Machine learning to Decipher Ancient Scripts
+Abstract: Artificial intelligence (AI) is emerging as a “Digital Rosetta Stone,” offering new ways to interpret and reconstruct undeciphered ancient scripts. Many writing systems such as the Indus script, Linear A, Rongorongo, and Proto-Elamite remain unreadable due to the absence of bilingual records, unknown linguistic roots, and the fragmentary state of surviving inscriptions. Traditional methods, though invaluable, often struggle with these limitations. Our study explores how an integrated AI framework can augment human expertise by combining computational modeling, linguistic analysis, and archaeological context.
+
+We employ generative models, including Transformers and LSTMs, to restore damaged inscriptions by predicting plausible continuations of missing text. Graph-based neural models represent symbols as networks, enabling the detection of co-occurrence patterns and potential grammatical structures. Probabilistic methods, particularly Bayesian inference, are used to estimate sound–symbol correspondences, narrowing uncertainty in phonetic interpretation. In parallel, cross-lingual embeddings and statistical co-occurrence analysis align unknown scripts with known languages when contextual parallels exist, creating probabilistic mappings between characters and meanings.
+
+Results demonstrate that AI meaningfully contributes to the reconstruction of ancient texts. Generative models produced contextually coherent restorations, while graph-based approaches uncovered structural regularities otherwise hidden from manual analysis. Probabilistic techniques further provided consistent hypotheses regarding phonetic values. When combined, these methods revealed recurring symbolic patterns across inscriptions, offering clearer pathways toward understanding undeciphered systems.
+
+This research highlights that AI cannot replace human interpretation but instead acts as a collaborative partner—accelerating hypothesis testing, reducing ambiguity, and amplifying insights. By weaving together archaeological knowledge, linguistic expertise, and computational inference, AI extends the reach of historians and linguists. Ultimately, this hybrid approach not only brings us closer to deciphering humanity’s oldest texts but also revives voices from the past that might otherwise remain silent.
+Keywords: AI, Machine learning, LSTMs, Ancient scripts, Bayesian inference
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Panshul sharma, panshuls03@gmail.com, Student, Vellore Institute of Technology
+Author 2: Akshat Shukla, akshatshukla58800@gmail.com, Student, Vellore Institute of Technology
+Author 3: Bharath Venkat Gooturu, bharathgooturu1@gmail.com, Student, Vellore Institute of Technology
+
+Corresponding Author: Akshat Shukla (akshatshukla58800@gmail.com)
+
+--- Presenter ---
+Panshul sharma, panshuls03@gmail.com, Student, Vellore Institute of Technology
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 10:38:38

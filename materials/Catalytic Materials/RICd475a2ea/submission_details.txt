@@ -1,0 +1,19 @@
+Application ID: RICd475a2ea
+Title: Designing Donor−Acceptor Interfaces with Built-In Electric Potential Using Hierarchically Grown NiTe−CeO2 Heterostructure for Efficient Water Oxidation
+Abstract: Hydrogen is regarded as a promising energy carrier for future demands, and water electrolysis stands out as a highly effective and practical approach for its production. However, the overall efficiency of water electrolysis is hindered by the sluggish kinetics of the oxygen evolution reaction (OER), a complex four-electron transfer process that significantly limits the reaction rate. Therefore, developing highly efficient electrocatalysts with low overpotentials is crucial to accelerate the reaction rate, thereby enhancing the overall process. Noble metal oxides such as IrO2 and RuO2 have been recognized as benchmark electrocatalysts for the OER in both acidic and alkaline environments. However, their limited availability and high cost significantly hinder large-scale application. Hence, the development of cost-effective and readily available catalysts is essential to address this challenge and enable large-scale hydrogen production. Herein, we developed a NiTe/CeO2 heterojunction catalyst for oxygen evolution reaction utilizing a donor–acceptor strategy, where CeO2 serves as the electron donor and NiTe acts as the electron acceptor. Kelvin probe force microscopy (KPFM) measurements indicated that the work functions of NiTe and CeO2 promote charge transfer during their interfacial coupling. This interfacial interaction generates a built-in electric field within the heterojunction, which strongly tunes the surface electronic structure of NiTe through its coupling with CeO2, delivering an overpotential of 263 mV at 10 mA cm-2 and a Tafel slope of 81 mV dec-1 for the OER. The heterojunction formation enhanced the electrochemically active surface area (Cdl of 10.5 μF cm-2) and lowered the charge-transfer resistance (1 Ω), leading to a higher turnover frequency (3 s-1) compared to the pristine material.
+Keywords: electrocatalyst, oxygen evolution reaction, donor−acceptor, Fermi level, built-in electric field, Kelvin probe force microscopy
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1021/acsami.5c12080 
+
+--- Authors ---
+Author 1: Mohammad Qureshi, mq@iitg.ac.in, Professor,  Indian Institute of Technology Guwahati, Guwahati
+
+Corresponding Author: Mohammad Qureshi (mq@iitg.ac.in)
+
+--- Presenter ---
+Mohammad Qureshi, mq@iitg.ac.in, Professor,  Indian Institute of Technology Guwahati, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-03 09:58:28

@@ -1,0 +1,30 @@
+Application ID: RIC1efb8371
+Title: PRAMAAN: A Portable Device for Vehicle Identity Fraud Detection
+Abstract: Vehicle identity fraud through the use of duplicate or cloned number plates has become a growing concern in India, enabling offenders to evade penalties, conduct unlawful activities, and impersonate legitimate vehicle ownership. Conventional Automatic Number Plate Recognition (ANPR) systems, while technically effective, are typically fixed at toll booths or traffic intersections, restricting their usefulness for mobile enforcement in crowded urban settings. Recognizing this gap, the present work introduces PRAMAAN —a portable, low-cost device designed to enable real-time detection of duplicate number plates.
+
+The project began with contextual research involving direct interactions with law enforcement personnel to identify key challenges in field operations. Officers emphasized the need for a compact solution offering instant verification, minimal training requirements, and reliability under diverse environmental conditions. Based on these insights, functional requirements were mapped, and multiple concepts were evaluated for ergonomics, usability, and technical feasibility.
+
+The chosen solution was implemented on a Raspberry Pi 4B platform with a 3.5-inch touchscreen and glove-friendly physical buttons. A core feature of PRAMAAN is one-touch image capture, where vehicle photographs are processed through a cloud-based AI system that extracts the number plate, vehicle make, model, and colour. This information is then cross-referenced with the official registration database to determine authenticity. Results are displayed instantly as either Vehicle Verified or Duplicate Plate Detected. All entries are locally stored with timestamps for later review and audit.
+
+Prototype testing indicated improved speed and accuracy of verification compared to paper-based methods, with enhanced usability in congested field conditions. PRAMAAN demonstrates the potential of AI-integrated embedded systems to extend fraud detection and verification capabilities beyond fixed infrastructure. By supporting real-time, mobile decision-making, the device can strengthen traffic enforcement, assist investigations, and contribute to road safety and regulatory compliance.
+Keywords: Duplicate number plate detection, vehicle identity verification, portable embedded systems, AI-assisted recognition, computer vision, OCR, real-time processing, traffic enforcement, fraud prevention.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: RAVI RISHAV, design.ravirishav@gmail.com, Student,  Indian Institute of Technology Guwahati 
+Author 2: PANKAJ UPADHYAY, pankaj.upadhyay@iitg.ac.in, Assistant Professor,  Indian Institute of Technology Guwahati 
+
+Corresponding Author: RAVI RISHAV (design.ravirishav@gmail.com)
+
+--- Presenter ---
+RAVI RISHAV, design.ravirishav@gmail.com, Student,  Indian Institute of Technology Guwahati 
+
+Mode of Presentation: model
+Submitted At: 2025-09-04 17:11:57

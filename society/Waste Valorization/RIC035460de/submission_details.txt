@@ -1,0 +1,19 @@
+Application ID: RIC035460de
+Title: Integrated Valorization of Waste Cooking Oil into Biodiesel and Polyhydroxybutyrate: A Circular Bioeconomy Approach
+Abstract: The conversion of waste cooking oil (WCO) into biodiesel represents a sustainable strategy for renewable energy production; however, the process yields crude glycerol as a significant by-product, which often poses disposal challenges. Rather than being treated as waste, this glycerol can serve as a low-cost carbon substrate for microbial fermentation. In the present study, WCO was transesterified to obtain biodiesel, and the crude glycerol fraction was subsequently employed for the cultivation of Bacillus megaterium. The bacterium demonstrated efficient assimilation of glycerol, leading to the accumulation of polyhydroxybutyrate (PHB), a biodegradable and biocompatible polymer with the potential to replace petroleum-based plastics. 
+Keywords: Valorization, Waste Cooking Oil, Biodiesel, Polyhydroxybutyrate, Circular Bioeconomy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Vijayanand Suryakant Moholkar, vmoholkar@iitg.ac.in, HAG Professor, IIT Guwahati
+Author 2: Arjita Roy, r.arjita@iitg.ac.in, PhD, IIT Guwahati
+
+Corresponding Author: Vijayanand Suryakant Moholkar (vmoholkar@iitg.ac.in)
+
+--- Presenter ---
+Arjita Roy, r.arjita@iitg.ac.in, PhD, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-01 07:15:51

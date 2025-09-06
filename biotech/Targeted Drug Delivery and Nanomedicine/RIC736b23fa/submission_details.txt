@@ -1,0 +1,20 @@
+Application ID: RIC736b23fa
+Title: RNA-Binding Proteins in Cancer: From molecular Mechanisms to Liquid Biopsy applications
+Abstract: According to statistics of 2022, published by the American Cancer Society, cancer caused by uncontrolled proliferation and defect in normal cellular function is the second leading cause of death worldwide [1-3]. Being the most heterogenous disease, it has been widely accepted that cancer is mainly dictated by genetic and epigenetic alterations of tumor suppressor genes in response to an environmental or intrinsic stimuli [4]. However, the recent advancements have revealed that along with genetic variations post-transcriptional regulation also plays a major role [4]. This includes processes such as RNA splicing, mRNA stability, localization, and polyadenylation. Factors like circular RNAs, long non-coding RNAs, and microRNAs along with RNA-binding proteins (RBPs) play central roles in normal and pathological processes. Genome-wide studies have identified ~1,500 RBPs targeting about 7.5% of human protein-coding genes. Given that RBPs control expression of several genes, any dysregulation in its expression levels can lead to many severe diseases like neurodegenerative diseases, cardiovascular diseases including cancer [4]. For instance, RBPs like LIN28A/B, CPEB, CPEB4, SRSF3, SRSF1, RBM4, HuR are either upregulated or downregulated during breast cancer [4]. Other RBPs like eIF4E, TIAR, SAM68, LARP7, RBM 38/39 are either upregulated or downregulated in Colon, Ovary, Lung, Lymphoma, Liver cancer respectively [4]. These findings highlight RBPs as potential biomarkers for cancer diagnosis. Recent advances in non-invasive diagnostics have introduced liquid biopsy as a transformative tool for molecular profiling. Liquid biopsies analyze circulating tumor cells, RNAs, and exosomes from body fluids such as blood, urine, and cerebrospinal fluid in real-time and provide insight into tumor dynamics [5]. Although still an area of active investigation, the detection of circulating RNAs, including RBP-related mRNAs, holds promise for studying molecular signatures in cancer diagnosis. This review highlights
+Keywords: RNA Binding Proteins, cancer development, cancer therapy, liquid biopsy, cancer biomarkers
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Silpi Sikha Borah, b.silpi@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+Author 2: Jebasingh Winston R, r.jebasingh@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+Author 3: Kusum Kumari Singh, kusumsingh@iitg.ac.in, Assistant Professor, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Kusum Kumari Singh (kusumsingh@iitg.ac.in)
+
+--- Presenter ---
+Silpi Sikha Borah, b.silpi@iitg.ac.in, Student, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:45:26

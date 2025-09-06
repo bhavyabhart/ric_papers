@@ -1,0 +1,26 @@
+Application ID: RICa5ab742c
+Title: The Brownian Dance of Tracers: Deciphering Biomolecular Network Mechanics through Size-Tuned Microrheology
+Abstract: Microrheology quantifies microscale viscoelasticity of biomaterials, informing biomedical design. We used diffusing wave spectroscopy to probe three hydrogels—HA, mucin, and mucin–BSA—using nine tracer beads (510, 816, 2350 nm; carboxyl, amine, PEGylated). We evaluated how bead size and surface chemistry shape mechanics. Mean-squared displacement and power-law exponents showed that small bead samples, with low-viscosity voids, diffuse freely, whereas larger beads are hydrodynamically confined by the polymer mesh. Charged surfaces produced matrix-dependent shifts consistent with electrostatic interactions; in entangled networks, size effects dominated. The results clarify how probe properties bias microrheological readouts and guide tracer selection for diagnostics, drug delivery, and tissue
+Keywords: HA, BSA, DWS, viscoelasticity, MSD
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rahul Deka, rahul.deka@iitg.ac.in, Student, JBMSHST
+Author 2: Nayanjyoti Kakati, nayanjyotikakati@iitg.ac.in, Student, CL
+Author 3: Saurabh Dubey, saurabh.dubey@iitg.ac.in, Student, CFN
+Author 4: Srijita De, d.srijita@iitg.ac.in, Student, CFN
+Author 5: Musaddique M. Ahmed, a.musaddique@iitg.ac.in, Student, CL
+Author 6: Aman Paul, amanpaul21@iitg.ac.in, Student, CL
+Author 7: Debashreeta Singha, s.debashreeta@iitg.ac.in, Student, CL
+Author 8: Omkar Suresh Deshmukh, o.deshmukh@iitg.ac.in, Assistant Professor, CL
+Author 9: Dipankar Bandyopadhyay, dipban@iitg.ac.in, Professor, CL
+
+Corresponding Author: Dipankar Bandyopadhyay (dipban@iitg.ac.in)
+
+--- Presenter ---
+Rahul Deka, rahul.deka@iitg.ac.in, Student, JBMSHST
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:10:25

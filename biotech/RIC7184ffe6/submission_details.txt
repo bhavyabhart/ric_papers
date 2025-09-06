@@ -1,0 +1,28 @@
+Application ID: RIC7184ffe6
+Title: PfLDH-Based Malaria Detection: A Critical Review of Detection Strategies for Malaria
+Abstract: Plasmodium falciparum is responsible for the most severe infections in malaria, which continues to be a dangerous worldwide health concern. Early diagnosis and efficient disease management depend heavily on quickly and accurately identifying parasite biomarkers. The enzyme activity, high abundance, and species-specificity of Plasmodium falciparum lactate dehydrogenase (PfLDH) have made it a crucial diagnostic target. Deletions of the pfhrp2/3 gene do not affect PfLDH, unlike histidine-rich protein 2 (HRP2) [2]. This makes PfLDH a robust target for next-generation diagnostic platforms. This review critically assesses the various approaches developed for the detection of PfLDH, from traditional antibody-based assays and rapid diagnostic tests (RDTs) to sophisticated biosensing platforms that use not only molecularly imprinted polymers, aptamers, paper-based microfluidics, multi-modal approaches, but also big data, and machine learning to analyse large clinical datasets [1,3]. Although biosensors are frequently only prototypes, they can achieve extremely low detection limits. Comparative analysis reveals how different detection techniques differ in sensitivity, specificity, and field applicability. Although there has been a lot of progress, there are still issues with maintaining sensor stability, enabling multiplexed detection for malaria species differentiation, and striking a balance between sensitivity and affordability. This review highlights prospects to combine new materials, nanotechnology, and point-of-care platforms to enhance PfLDH-based diagnostics and offer more accurate and non-invasive detection methods. 
+
+References: 
+1. Ogunmolasuyi, A. M., Fogel, R., Hoppe, H., Goldring, D., & Limson, J. (2022). A microfluidic paper analytical device using capture aptamers for the detection of PfLDH in blood matrices. Malaria journal, 21(1), 174. 
+2. Poti, K. E., Sullivan, D. J., Dondorp, A. M., & Woodrow, C. J. (2020). HRP2: Transforming Malaria Diagnosis, but with Caveats. Trends in parasitology, 36(2). 
+Keywords: Malaria, PfLDH, Biosensors, Plasmodium falciparum, Malaria diagnostics
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mugdha Hota, h.mugdha@iitg.ac.in, M.Tech Student, IIT Guwahati
+Author 2: Dr. Pranab Goswami, pgoswami@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Dr. Pranab Goswami (pgoswami@iitg.ac.in)
+
+--- Presenter ---
+Mugdha Hota, h.mugdha@iitg.ac.in, M.Tech Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 11:20:24

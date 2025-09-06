@@ -1,0 +1,33 @@
+Application ID: RIC116d4e5c
+Title: Determination of Electron Energy Distribution Function (EEDF) and Magnetic Confinement in Low-Temperature Plasmas using Single Langmuir Probe
+Abstract: Plasma, often referred to as the fourth state of matter, is made up of freely moving electrons, ions, and neutral particles that respond strongly to electric and magnetic fields. In this work, plasma was generated using a filament-assisted DC discharge method. A heated filament emitted electrons through thermionic emission, which helped ionize the surrounding gas and maintain a low-temperature plasma. To study this plasma in detail, a Planar Langmuir probe was used as a diagnostic tool. This device measures current-voltage (I-V) characteristics, from which plasma parameters, such as, plasma density, electron temperature and plasma potential have been determined. 
+A major focus of this study was on the Electron Energy Distribution Function (EEDF), which describes the
+energy-dependent population of electrons within a plasma system. In low-temperature or non-equilibrium
+plasmas, the EEDF often differs from the usual Maxwellian distribution, making experimental measurement
+essential. By analyzing the second derivative of the experimentally obtained Langmuir probe’s I-V curve, the EEDF was estimated, providing valuable information about plasma characteristics, i.e., electron temperature, plasma density, plasma potential etc.
+This report gives a clear experimental picture of the EEDF in a filament-assisted DC discharge setup.
+The results help to improve our understanding of the energy distribution of the electron population. These
+insights are useful for better controlling plasma processes used in applications such as material coating, surface treatment, and chemical processing. Two parameters typically, plasma density and temperature are estimated from EEDF. And they both have been compared with the values estimated directly from the I-V
+characteristics. Overall, this study supports the development of reliable plasma diagnostics and the modeling of non-equilibrium plasma systems.
+Keywords: Plasma, Planar Langmuir Probe, Electron Energy Distribution Function (EEDF), DC Discharge, Plasma Diagnostics.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pallab Gogoi, gogoipallab001@gmail.com, Undergraduate Student, Moran College, Dibrugarh University
+Author 2: Aritra Tarafder, tarafderaritra@gmail.com, Research Scholar, Institute of Advanced Study in Science and Technology(IASST), Guwahati
+Author 3: Subir Biswas, subirb@iasst.gov.in, Associate Professor -I, Institute of Advanced Study in Science and Technology (IASST), Guwahati
+
+Corresponding Author: Pallab Gogoi (gogoipallab001@gmail.com)
+
+--- Presenter ---
+Pallab Gogoi, gogoipallab001@gmail.com, Undergraduate Student, Moran College, Dibrugarh University
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 13:40:09

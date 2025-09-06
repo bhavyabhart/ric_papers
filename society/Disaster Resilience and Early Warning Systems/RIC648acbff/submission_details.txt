@@ -1,0 +1,24 @@
+Application ID: RIC648acbff
+Title: AI automated Disaster Resilience
+Abstract: Disaster resilience is the ability of communities or societies to prevent, withstand, recover from, and adapt to the harmful effects of hazards on people and places, while protecting long-term development. It saves lives, protects infrastructure and livelihoods, reduces economic losses, and enables faster recovery after disasters. Current disaster resilience efforts focus on incorporating risk reduction into planning, infrastructure, governance, finance, community engagement, and technology. However, these approaches often miss addressing the root causes of risk. Artificial intelligence enhances all phases of disaster management, contributing to more resilient and better-prepared communities. AI analyses vast datasets, including weather patterns, satellite imagery, and seismic activity, to predict disasters such as earthquakes, hurricanes, floods, and tsunamis with greater accuracy and earlier warnings, allowing for timely evacuation and preparation [1]. During disasters, AI-powered drones, sensors, and satellites quickly map affected areas and detect hazards, providing real-time information. This helps emergency teams make better decisions and deliver aid more efficiently [2]. Machine learning also helps by predicting where medical supplies, rescue teams, and other resources are needed most, so they can be allocated effectively. Meanwhile, AI chatbots and social media tools keep people informed with live updates, answer questions, and combat misinformation, helping communities stay connected and work together better. After disasters, AI assists with damage assessment through satellite imagery, supports rebuilding efforts with predictive modelling, and even helps identify individuals needing mental health support [3]. In conclusion, AI helps make disaster response faster, smarter, and more organized. It also gives local communities the tools to take part in reducing risks and recovering after disasters, ensuring efforts are more inclusive and impactful. This paper shows how AI plays a vital role in creating a safer and more resilient future. 
+Keywords: Disaster Resilience, Artificial Intelligence, Risk reduction, Damage Assessment, Real-time Data, Machine Learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Saanvi Reddy P, saanvireddy.psr@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai, India.
+Author 2: Kudari Prisha Lorena, prisha.kudari@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai, India.
+
+Corresponding Author: Saanvi Reddy P (saanvireddy.psr@gmail.com)
+
+--- Presenter ---
+Saanvi Reddy P, saanvireddy.psr@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai, India.
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:27:58

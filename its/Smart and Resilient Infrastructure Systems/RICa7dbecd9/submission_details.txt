@@ -1,0 +1,20 @@
+Application ID: RICa7dbecd9
+Title: Evaluation of Liquefaction Instances in Soil Based on Standard Penetration Testing Data and Explainable Artificial Intelligence Techniques
+Abstract: Liquefaction of soil is a important geotechnical engineering problem involving complex mechanism and random nature. Several empirical and semi-empirical methods have been proposed to access liquefaction potential of soil using in-situ tests. The in-situ tets such as standard penetration test (SPT) and cone penetration test (CPT) have been crucial in developing these relationships. The present work utilizes a comprehensive data of SPT, collected during the Chi-Chi earthquake, 1999. The occurrence of liquefaction is predicted using a series of ensemble machine learning methods. The novelty of the work lies in the utilization of explainable artificial intelligence (XAI) techniques to explain developed models in greater depth. These methods were found to be very effective in classification of instances and to provide greater insight into feature engineering. This study concludes that boosting based methods are the most effective methods for liquefaction instances prediction and the input parameters peak ground acceleration (αmax) and groundwater level (GWL) have the most influence on the model prediction.
+Keywords: Ensemble methods, Liquefaction, Explainable Artificial Intelligence 
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1007/s40515-025-00628-2
+
+--- Authors ---
+Author 1: Satyam Tiwari, satyamtiwarinits@gmail.com, Research Scholar, Indian Institute of Technology (ISM) Dhanbad
+Author 2: Sarat Kumar Das, saratdas@iitism.ac.in, Professor, Indian Institute of Technology (ISM) Dhanbad
+
+Corresponding Author: Satyam Tiwari (satyamtiwarinits@gmail.com)
+
+--- Presenter ---
+Satyam Tiwari, satyamtiwarinits@gmail.com, Research Scholar, Indian Institute of Technology (ISM) Dhanbad
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 16:19:16

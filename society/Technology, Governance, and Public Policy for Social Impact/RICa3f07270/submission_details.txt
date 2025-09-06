@@ -1,0 +1,23 @@
+Application ID: RICa3f07270
+Title: Systematic Review of Probiotic Bacillus Species for Animal and Human Nutrition
+Abstract: The ability of probiotic Bacillus species to produce heat-resistant spores, endure harsh gastrointestinal conditions, and have positive impacts on host health has made them useful tools in both human nutrition and animal husbandry. These microorganisms promote feed efficiency, immunological regulation, microbiota balance, and nutrient digestibility. While animal feed usually incorporates spores into pelleted diets or coated preparations to withstand processing stress and digestive enzyme activity, human formulations frequently rely on encapsulated or freeze-dried supplements made to withstand gastric acidity. The effectiveness of probiotics is further influenced by host-specific gut physiology; humans have longer intestinal transit and comparatively stable microbial communities, while livestock species either have prolonged fermentation in ruminants or quick digestion in poultry. Nutritional benefits have been noted in a variety of circumstances, such as the reduction of antibiotic reliance in animals and the treatment of gastrointestinal disorders in people. The use of well-characterized strains is regularly supported by safety assessments; nonetheless, the possibility of toxic Bacillus species highlights the necessity of strict strain selection and regulatory monitoring. When combined, probiotic Bacillus species offer a flexible and sustainable means of enhancing nutrition and health outcomes, so long as their uses are properly adapted to the biology and dietary systems of their hosts.
+Keywords: Bacillus probiotics, gut microbiota, nutrition, formulation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sonali pradhan, sonali.pradhan@iitg.ac.in, Student, School of Agro and Rural Technology
+
+Corresponding Author: Sonali pradhan (sonali.pradhan@iitg.ac.in)
+
+--- Presenter ---
+Sonali pradhan, sonali.pradhan@iitg.ac.in, Student, School of Agro and Rural Technology
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 13:52:46

@@ -1,0 +1,27 @@
+Application ID: RIC57f5f639
+Title: Optimising LiG5O8 Thin Film Growth: Impact of Mist CVD Deposition Temperature 
+Abstract: LiGa5O8 has emerged as a p-type ultra-wide band gap semiconductor material with promising optoelectronic properties. However, the growth of LiGa5O8 depends on several parameters, such as processing temperature, flow rate of carrier gas, and deposition techniques. In this work, we have fabricated LiGa5O8 thin films using the cost-effective Mist Chemical Vapor Deposition (Mist-CVD) technique at different processing temperatures ranging from 400 °C to 900 °C. Further, the deposited thin films were characterized using various techniques such as X-ray diffraction (XRD), UV-Vis spectrophotometer, and field emission scanning electron microscope (FESEM) to investigate their structural and optical properties, and surface morphologies. The XRD confirms the growth of LiGa5O8 thin films. At a lower temperature below 600 °C, mixed phases of LiGa5O8 along with LiGaO2 and κ-Ga2O3 form, which diminish at higher processing temperatures. The optical band gap of the deposited films was calculated to be between 4.9 to 5.3 eV. The surface morphology of the LiGa5O8 film deposited at 800 °C exhibits a granular structure. The current findings of our work highlight the role of processing temperature on the growth of LiGa5O8 thin films. 
+Keywords: Ultra-wide bandgap semiconductors, β-Ga2O3, LiGa5O8, growth, phase, optoelectronics
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: lalit katariya, l.katariya@iitg.ac.in, PhD Scholar, Centre for Nanotechnology IIT Guwahati
+Author 2: Shiv Kumar, shivkumar@iitg.ac.in, PhD Scholar, Department of  Electronics and Electrical Engineering
+Author 3: Anand Pandey, anandpandeyau@gmail.com, Research Associate 1, Centre for Nanotechnology IIT Guwahati
+Author 4: Arnab Mondal, arnab.iitmandi@gmail.com, Project Associate, Department of  Electronics and Electrical Engineering
+Author 5: Ankush Bag, ankushbag@iitg.ac.in, Associate professor, Department of  Electronics and Electrical Engineering Centre for Nanotechnology IIT Guwahati
+
+Corresponding Author: lalit katariya (l.katariya@iitg.ac.in)
+
+--- Presenter ---
+lalit katariya, l.katariya@iitg.ac.in, PhD Scholar, Centre for Nanotechnology IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:40:50

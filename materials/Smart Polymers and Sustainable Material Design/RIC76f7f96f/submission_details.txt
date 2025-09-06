@@ -1,0 +1,19 @@
+Application ID: RIC76f7f96f
+Title: Experimental Investigations on the Mechanical Behaviour of Al6063 Hybrid Composites Reinforced with SiC and Aluminium Solid Waste
+Abstract: This study investigates the mechanical behaviour of Al6063-based hybrid composites reinforced with silicon carbide (SiC) and aluminium solid waste. Al6063 is chosen as the matrix for its formability and industrial use, while SiC and aluminium waste serve as reinforcements to enhance properties and support sustainable recycling. The composites are fabricated via liquid metallurgy with varying reinforcement proportions for uniform dispersion. Mechanical characterization, including tensile, hardness, and impact tests, evaluates performance. Results show notable improvements in strength and hardness with acceptable ductility. The work demonstrates the potential of hybrid reinforcement and efficient utilization of industrial waste in value-added materials.
+Keywords: Al6063 alloy, Hybrid composites, Silicon carbide (SiC), Aluminium solid waste, Liquid metallurgy, Mechanical behavior, Tensile strength, Hardness, Impact strength & Sustainable materials.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: G. Deeba , deebapec84@gmail.com, Research Scholar, Puducherry Technological University
+Author 2: Dr. R. Elansezhian, elansezhianr@ptuniv.edu.in, Professor, Puducherry Technological University
+
+Corresponding Author: G. Deeba  (deebapec84@gmail.com)
+
+--- Presenter ---
+G. Deeba , deebapec84@gmail.com, Research Scholar, Puducherry Technological University
+
+Mode of Presentation: poster
+Submitted At: 2025-09-01 04:38:14

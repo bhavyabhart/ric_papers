@@ -1,0 +1,26 @@
+Application ID: RIC99b77cee
+Title: A Comprehensive Framework for Real-Time Driver Distraction Detection
+Abstract: Driver distraction is a major cause of road accidents. We propose a real-time system that detects visual, cognitive, and manual distractions using a dashboard mounted camera based on our datasets [1]. The method combines face and landmark detection, head pose estimation, iris tracking, gaze fusion, and hand wheel analysis. A temporal state machine with smoothing and hysteresis reduces false alarms. The visual distraction is flagged by head and gaze deviation while cognitive distraction is detected from fixation and low eye motion. Manual distraction is identified when hands leave the wheel. The quality gates and adaptive thresholds make the system robust in different conditions. The proposed model tests show that the framework improves accuracy, IoU, and MSE by up to 5\% over state-of-the-art methods that highlights its potential as a reliable solution for enhancing road safety through real-time multi-modal distraction detection.
+Keywords: Driver Distraction, Deep Learning, Computer Vision, Real-Time Detection, Road Safety.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rahimul I. Mazumdar, rahimulislam@iitg.ac.in, PhD Scholar, IIT GUWAHATI
+Author 2: Anirban Dasgupta, anirban.dasgupta@iitg.ac.in, Assistant Professor, IIT Guwahati
+Author 3: Ashish Jha, ashish.jha@iitg.ac.in, Project Staff, IIT Guwahati
+Author 4: Parijat Bhowmick, parijat.bhowmick@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Rahimul I. Mazumdar (rahimulislam@iitg.ac.in)
+
+--- Presenter ---
+Rahimul I. Mazumdar, rahimulislam@iitg.ac.in, PhD Scholar, IIT GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-08-27 18:33:24

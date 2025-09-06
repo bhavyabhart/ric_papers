@@ -1,0 +1,25 @@
+Application ID: RICed41845d
+Title: Stacking Ensemble Learning with XGBoost for Automated Dysarthria Detection Using Acoustic Features
+Abstract: Dysarthria, a motor speech disorder caused by neurological impairments such as Parkinson’s disease, cerebral palsy, and stroke, results in unclear articulation, making early diagnosis and classification a critical challenge in clinical settings. Recent studies have explored machine learning techniques such as CNNs, BLSTMs, and SVMs, along with acoustic feature extraction methods like Mel Frequency Cepstral Coefficients (MFCCs), yet most traditional approaches still rely on restricted feature sets and single classifiers, limiting their accuracy and generalizability. To overcome these shortcomings, this study proposes a stacking ensemble framework that integrates Support Vector Machines (SVM), Decision Trees (DT), and K-Nearest Neighbors (KNN) as base learners, while employing Extreme Gradient Boosting (XGBoost) as a meta-learner for final decision-making. The TORGO database, a publicly available dysarthric speech corpus developed by the University of Toronto in collaboration with Holland–Bloorview Kids Rehab Hospital and the Ontario Federation for Cerebral Palsy, is used with all recordings standardized at 16 kHz to ensure data uniformity. From this dataset, we extracted a wide range of acoustic features including MFCCs, Zero Crossing Rate (ZCR), Root Mean Square (RMS), Spectral Bandwidth, and temporal features to capture both spectral and prosodic variations. The dataset was split into 80% training and 20% testing, with 7-fold cross-validation applied to enhance model robustness. Experimental results demonstrate that the stacking ensemble consistently outperformed individual classifiers, achieving an accuracy of 0.89 compared to SVM (0.86), KNN (0.85), DT (0.76), and XGBoost alone (0.87). Additionally, the stacking model obtained a precision of 0.88, a recall of 0.87, and an F1-score of 0.88, reflecting a strong balance between sensitivity and specificity. Confusion matrix analysis further highlighted its effectiveness, correctly identifying 78% of dysarthric and 92% of control samples. Overall, the proposed stacking ensemble framework with XGBoost as a meta-learner offers a robust and reliable solution for automated dysarthria detection.
+Keywords: Dysarthria, Speech Disorder, Acoustic Features, Machine Learning, Ensemble Learning, XGBoost, Speech Classification
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Prabhmeet Kaur, meet.prabh09@gmail.com, BSc Student, Delhi Skill and Entrepreneurship University
+Author 2: Subhash Pratap, subhash18@iitg.ac.in, PhD Student, Indian Institute of Technology Guwahati
+Author 3: Jyotindra Narayan, jnarayan@iitp.ac.in, Assistant Professor, Indian Institute of Technology Patna
+
+Corresponding Author: Jyotindra Narayan (jnarayan@iitp.ac.in)
+
+--- Presenter ---
+Prabhmeet Kaur, meet.prabh09@gmail.com, BSc Student, Delhi Skill and Entrepreneurship University
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 15:06:15

@@ -1,0 +1,24 @@
+Application ID: RIC2467eead
+Title: Rotary Drum Composting: Unlocking Sustainable Waste-to-Resource Strategy for Urban Organic Waste Management
+Abstract: The management of organic waste has become a critical environmental issue in the 21st century, mainly due to population growth and rapid urbanization. Practical methods, such as composting, are available for locally processing organic waste into useful products. The most common and effective method for handling organic waste is composting, which is easier to implement in enclosed spaces as long as a high-quality product is managed properly. In this study, a rotary drum composter (550 L) was used to assess the effectiveness of enhanced biodegradation techniques. The two mixtures tested were Run A (Water Hyacinth, Cow Dung, and Sawdust: ratio 6:3:1) and Run B (Vegetable Waste, Cow Dung, and Sawdust: ratio 5:4:1), both reaching temperatures of 55–60 °C, indicating standard sterilization capacity. The latter showed the greatest moisture reduction (14%) and the highest increase in Total Kjeldahl Nitrogen (58%). All of the runs (A and B) experienced organic matter losses that followed a first-order kinetic equation, with Run B having the greatest loss. Run B reduced organic matter the most (54%) and increased the baseline value of micronutrients (20%) more than Run A. Additionally, the study found that all runs produced compost suitable for agricultural use due to its high nutrient content.
+Keywords: Rotary Drum Composting; Water Hyacinth; Vegetable Waste; Organic matter; Kinetic modelling.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sagar Aditya, sagar.aditya@iitg.ac.in, PhD research Scholar, School of Agro nd Rural Technology, IIT Guwahati, Assam,781039
+Author 2: Ajay S. Kalamdhad, kajay@iitg.ac.in, Professor, Department of Civil Engineering, IIT Guwahati, Assam,781039
+
+Corresponding Author: Sagar Aditya (sagar.aditya@iitg.ac.in)
+
+--- Presenter ---
+Sagar Aditya, sagar.aditya@iitg.ac.in, PhD research Scholar, School of Agro nd Rural Technology, IIT Guwahati, Assam,781039
+
+Mode of Presentation: oral
+Submitted At: 2025-08-27 07:26:45

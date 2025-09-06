@@ -1,0 +1,19 @@
+Application ID: RIC3d685740
+Title: Therapeutic potential of Mesenchymal Stem Cells in the context of Alzheimer’s Disease 
+Abstract: Alzheimer’s disease (AD) remains an immense challenge with limited therapeutic success. Mesenchymal stem cells (MSCs) have emerged as a revolutionary approach due to their ability to home to injury sites, cross the blood-brain barrier, and target multiple AD pathologies, including amyloid-β, tau hyperphosphorylation, neuroinflammation, and synaptic dysfunction. Preclinical and clinical studies have demonstrated MSCs’ remarkable neuroprotective effects, largely mediated through paracrine signaling and extracellular vesicles carrying bioactive molecules. Building upon this foundation, our study aims to enhance MSC therapeutic potential through precise genome editing, thereby augmenting neuroprotection and microglial modulation to develop an effective disease-modifying therapy for AD.
+Keywords: Alzheimer's Disease, Mesenchymal Stem Cells, Neurodegenerative diseases
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rishaanko Pyne, p.rishaanko@iitg.ac.in, Research Scholar (Ph.D.), Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Prof Bithiah Grace Jaganathan, bithiahgj@iitg.ac.in, Professor, 1Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India.
+
+Corresponding Author: Rishaanko Pyne (p.rishaanko@iitg.ac.in)
+
+--- Presenter ---
+Rishaanko Pyne, p.rishaanko@iitg.ac.in, Research Scholar (Ph.D.), Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 11:29:53

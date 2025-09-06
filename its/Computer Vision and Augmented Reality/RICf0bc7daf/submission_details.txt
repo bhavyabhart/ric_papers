@@ -1,0 +1,28 @@
+Application ID: RICf0bc7daf
+Title: InDrone -  Vision-Based Autonomous Navigation System for GPS-Denied Environments
+Abstract: With autonomous systems increasingly deployed in complex settings, there is a critical need for navigation solutions that do not rely on external positioning. Conventional GPS-based methods fail in indoor environments, underground facilities, and areas with signal obstruction, compromising mission-critical operations. Moreover, GPS-denied spaces such as buildings, tunnels, and industrial sites contain dense obstacles and lack open-sky conditions, making reliable positioning and navigation challenging.
+To address these limitations, we propose a vision-based navigation system that operates at the sensor level without satellite dependency. Using the Intel RealSense D435i RGB-D camera—which integrates RGB imaging, depth sensing, and an IMU—we capture rich visual–inertial data for environmental perception. SLAM is implemented via the RTAB-Map ROS package, which processes synchronized RGB-D and IMU streams to build detailed 3D maps and localize the drone in real time. 
+By focusing on relationships among visual features rather than external signals, our approach captures spatial context more effectively and filters out dependency on GPS. The resulting 3D point clouds enable obstacle and free-space detection, allowing a path planning module to compute safe trajectories, while control algorithms translate these into flight commands. This vision-centric strategy reduces system complexity and enhances robustness in GPS-denied environments by leveraging meaningful visual–inertial relationships within the immediate surroundings.
+Keywords: autonomous systems, drone navigation, GPS-denied environments, vision-based navigation, Intel RealSense D435i, RGB-D camera, SLAM, RTABMAP, ROS, 3D mapping, obstacle detection, trajectory planning, environmental perception, indoor inspection, real-time localization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mir Maiti, mir.maiti@iitg.ac.in, Student, Department of EEE, Indian Institute of Technology Guwahati, Assam, India.
+Author 2: Gugaloth Anuroop Sintgh, s.gugaloth@iitg.ac.in, Student, Department of Mathematics, Indian Institute of Technology Guwahati, Assam, India
+Author 3: Prantik Sinha, s.prantik@iitg.ac.in, Student, Department of Bioscience & Bioengineering, Indian Institute of Technology Guwahati, Assam, India.
+Author 4: Samiksha Mitra, m.samiksha@iitg.ac.in, Student, Department of Civil Engineering, Indian Institute of Technology Guwahati, Assam , India
+
+Corresponding Author: Gugaloth Anuroop Sintgh (s.gugaloth@iitg.ac.in)
+
+--- Presenter ---
+Gugaloth Anuroop Sintgh, s.gugaloth@iitg.ac.in, Student, Department of Mathematics, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:26:14

@@ -1,0 +1,19 @@
+Application ID: RIC7ede1b57
+Title: Predicting Bitcoin price direction using linear direction
+Abstract: PREDICTING BITCOIN PRICES USING LINEAR REGRESSION A digital currency that only exists online, created by an anonymous person in 2009 using the name Satoshi Nakamoto. Bitcoin is used as a digital form of money to buy goods and services also called by many as “digital gold”. Unlike the physical currency , Bitcoin isn’t controlled by any government, bank or company, instead it uses blockchain , a public ledger type technology. This work investigates the application of technical indicators and the algorithm of linear regression to predict the upcoming Bitcoin prices. Utilising the daily closing price data. The study constructs SMA(Simple
+Keywords: KEYWORDS: Bitcoin Price Detection, Technical Indicators, Linear Regression, Directional movement, Cryptocurrency Forecasting
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Subungshri Basumatary, subungshri_cse@gcuniversity.ac.in, Assistant Professor, Girijananda Chowdhury University
+Author 2: Karma Sangey, sangeykarma42@gmail.com, Student, Girijananda Chowdhury University
+
+Corresponding Author: Subungshri Basumatary (subungshri_cse@gcuniversity.ac.in)
+
+--- Presenter ---
+Karma Sangey, sangeykarma42@gmail.com, Student, Girijananda Chowdhury University
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 09:40:20

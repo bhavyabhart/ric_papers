@@ -1,0 +1,20 @@
+Application ID: RIC0e236999
+Title: Electron-donor–acceptor (EDA) complex-driven regioselective vicinal and oxidative geminal functionalization of alkynes
+Abstract: A visible-light-initiated electron-donor–acceptor (EDA) complex-driven regioselective vicinal and oxidative geminal thiosulfonylation of alkynes is presented. Organic thiosulfonates act as an acceptor, producing either sulfonyl (RSO2 .) or thiyl (RS.) radicals under base and solvent switchable conditions. Simultaneous installation of three different functionalities, viz carbonyl, sulfonyl, and thiyl, takes place under one condition, while another condition leads to vicinal thiolation and sulfonylation.
+Keywords: electron-donor–acceptor (EDA) complex,  visible-light, Trifunctionalization, Difunctionalization, 
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: 10.1039/d4cc04610b
+
+--- Authors ---
+Author 1: Dinabandhu Barik, d.barik@iitg.ac.in, Mr., Research Scholar
+Author 2: Bhisma Kumar Patel, patel@iitg.ac.in, Prof., Professor
+
+Corresponding Author: Bhisma Kumar Patel (patel@iitg.ac.in)
+
+--- Presenter ---
+Dinabandhu Barik, d.barik@iitg.ac.in, Mr., Research Scholar
+
+Mode of Presentation: poster
+Submitted At: 2025-09-01 06:19:19

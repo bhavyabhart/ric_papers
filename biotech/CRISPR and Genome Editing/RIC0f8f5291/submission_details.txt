@@ -1,0 +1,18 @@
+Application ID: RIC0f8f5291
+Title: CRISPR-Cas9 Mediated Genome Editing in Mulberry Silkworm to Improve Silk Yield and Quality
+Abstract: CRISPR (Clustered Regularly Interspaced Short Palindromic Sequence)-Cas9 (CRISPR- associated) represented as one of the most powerful genome editing technique. By using this genome editing technique the genomic DNA of every living organism can be altered by means of deletions, addition, and sequence substitutions. The mulberry silkworm have been domesticated for more than 5000 years as one of the most economically important insects. The silkworm is not only used for silk production but also for numerous scientific research areas. Mulberry silkworm has been used as a bioreactor, for recombinant proteins synthesis. The silk produce by it is known as mulberry silk which has been extensively used to produce extraordinary silk-based biomaterials that shows a great importance in the medical field. In Mulberry silkworm the CRISPR-Cas genome editing is frequently used in order to perform gene analyses. Moreover, it is also used as an imaging tool or to increase the resistance against certain pathogens. Due to the reprogrammable features of CRISPR-Cas it has been extensively exploited as a versatile tool in the scientific community. This system is also used to edit the genomes of various organisms, such as bacteria, insects, plants, or human cells. Nowadays, CRISPR Cas is also been popularly used in silkworms for genetically manipulating the genome (mulberry silkworm), major progress is being made for a better understanding of the process of fibroin and sericin synthesis. CRISPR-Cas in mulberry silkworm refers to the development of enhanced silk fibers and the production of recombinant proteins that exhibit importance for various scientific fields. By using this modern technology of genome editing the disease free silkworms has been produced for better silk yield.
+Keywords: genome editing, mulberry silkworm, silk, protein, fibroin
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Aditya Das, aditya.das.amj24@aau.ac.in, Post graduate scholar ,Department of Sericulture, Assam Agricultural University, Jorhat, Assam
+
+Corresponding Author: Aditya Das (aditya.das.amj24@aau.ac.in)
+
+--- Presenter ---
+Aditya Das, aditya.das.amj24@aau.ac.in, Post graduate scholar ,Department of Sericulture, Assam Agricultural University, Jorhat, Assam
+
+Mode of Presentation: poster
+Submitted At: 2025-08-19 15:04:39

@@ -1,0 +1,21 @@
+Application ID: RIC88720b7c
+Title: Exploring the role of FAM168B in neurodegeneration and cancer.
+Abstract: FAM168B, also known as MANI, is a CNS-specific protein that inhibits axonal outgrowth and may contribute to neurodegeneration. Using databases like Hippo Seq, HPA, and Brain-RNA Seq, this study shows elevated Fam168b mRNA in the basal ganglia of mice and humans, while protein levels are higher in the cortex and cerebellum. In lower-grade gliomas, FAM168B expression is upregulated, with glioblastomas showing mutations such as A45V, R88Q, and G147S. These findings suggest FAM168B plays a role in neuronal regulation and proliferation, linking it to both neurodegenerative disorders and cancer.
+Keywords: FAM168B, MANI, neurite outgrowth, neuron, transcriptomics, neurodegenerative diseases 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sidharth Dash Sharma, d.sidharth@iitg.ac.in, PhD scholar, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+Author 2: Sreemoyee SenSharma, s.sreemoyee@iitg.ac.in, PhD scholar, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+Author 3: Erwin Fuhrer, erwin.fuhrer@iitg.ac.in, Assistant Professor, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+Author 4: Subrata Pramanik, subrata.pramanik@iitg.ac.in, Assistant Professor, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+
+Corresponding Author: Subrata Pramanik (subrata.pramanik@iitg.ac.in)
+
+--- Presenter ---
+Sidharth Dash Sharma, d.sidharth@iitg.ac.in, PhD scholar, Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-07T04:22:58.980447

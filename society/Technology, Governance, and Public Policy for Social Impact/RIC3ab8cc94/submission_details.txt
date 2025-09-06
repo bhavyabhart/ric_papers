@@ -1,0 +1,18 @@
+Application ID: RIC3ab8cc94
+Title: Entrepreneurship, Governance and Technology Ethics
+Abstract: This research explores the topic of ethics and governance within technology startups, focusing on how new businesses address ethical challenges like data privacy, fairness, and responsible innovation. The study uses a literature review methodology, analyzing recent articles and case examples from technology startups to identify common ethical issues and governance practices. Key findings reveal that many startups struggle to consistently apply ethical standards, and current governance frameworks are often inadequate or still evolving. The research highlights the need for clearer guidelines and stronger governance to support ethical decision-making in the fast-paced startup environment. Moreover, the study discusses the potential consequences
+Keywords: Technology Ethics, Entrepreneurship, Governance, Startups, Ethical Challenges, Responsible Innovation
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: TEJKARAN MAIDA , TEJKARANMAIDA@GMAIL.COM, STUDENT , VIT CHENNAI 
+
+Corresponding Author: TEJKARAN MAIDA  (TEJKARANMAIDA@GMAIL.COM)
+
+--- Presenter ---
+TEJKARAN MAIDA , TEJKARANMAIDA@GMAIL.COM, STUDENT , VIT CHENNAI 
+
+Mode of Presentation: poster
+Submitted At: 2025-09-02 13:55:36

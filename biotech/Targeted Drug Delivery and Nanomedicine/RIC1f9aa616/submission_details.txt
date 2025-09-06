@@ -1,0 +1,23 @@
+Application ID: RIC1f9aa616
+Title: Advances in the Pathophysiology and Therapeutic Strategies of Rheumatoid Arthritis
+Abstract: Rheumatoid arthritis (RA) involves persistent inflammation of the joints, abnormal tissue proliferation within the joints, and progressive deterioration. The condition stems from how immune cells like T cells, B cells, and macrophages interact. These cells create inflammatory cytokines and specific autoantibodies like rheumatoid factor and anti-citrullinated protein antibodies (ACPAs). ACPA bind to citrullinated proteins, and this potentially begins and pushes its progression further. Genetic elements, like the shared epitope in HLA-DR4, raise the risk of getting RA. Environmental factors such as smoking, gum disease, and changes in the gut bacteria also have a part, showing a link between gut health and joint health in RA. Current treatments involve disease-modifying antirheumatic drugs (DMARDs) such as methotrexate and leflunomide that lower inflammation and slow joint damage. Biologic agents that target inflammatory mediators like TNF-alpha and IL-6 have made patient results better, along with small-molecule inhibitors like JAK inhibitors. But, many patients don't get lasting relief, showing that needs are not being met. New studies focus on other pathways, like the JAK-STAT signalling and IL-23/Th17 axis. The goal is to create better, more specific treatments. Using new data in genomics, immunology, and biomarkers, it is very important to personalise treatments. Studying RA’s molecular ways and how it relates to genes and outside factors is key to creating new treatments that give better disease control and quality of life for patients in the long run.
+Keywords: Rheumatoid arthritis, autoimmune disease, inflammation, ACPAs, HLA-DR4, gut-joint axis, DMARDs, biologics, JAK-STAT pathway, personalised medicine
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 14:38:42

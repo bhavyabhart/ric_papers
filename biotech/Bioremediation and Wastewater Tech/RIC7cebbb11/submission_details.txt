@@ -1,0 +1,25 @@
+Application ID: RIC7cebbb11
+Title: Heterologous expression and characterization of Bacillus drentensis laccase in Pichia pastoris: Statistical optimization via ANN and purification
+Abstract: Laccase has gained more interest in environmental applications because of its broad substrate range and high redox potential. Bacterial laccase, also called versatile laccase has higher stability. Hence, in this study, a B.drentensis laccase which was previously isolated is heterologously expressed in eukaryotic host which Pichia pastoris. The positive colonies were expressed&purified through Ni-NTA column which showed molecular weight of ≃59KDa. After media and process parameters optimization through Plackett Burman Design, Central Composite Design and Genetic Algorithm, 2.4-fold increased laccase activity of 1.476 U/mL was obtained. Also, after purification, the specific enzyme activity of 13.86 U/mL which is 9.39-fold increase. 
+Keywords: Bioremediation, Enzyme, Statistical optimization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Jothika Jeyabalan, j.jothika@iitg.ac.in, PhD Research scholar, Indian Institute of Technology Guwahati
+Author 2: Ajithkumar Veluchamy, v.ajithkumar@iitg.ac.in, PhD Research scholar, Indian Institute of Technology Guwahati
+Author 3: Selvaraju Narayanasamy, selva@iitg.ac.in, Associate Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Selvaraju Narayanasamy (selva@iitg.ac.in)
+
+--- Presenter ---
+Jothika Jeyabalan, j.jothika@iitg.ac.in, PhD Research Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-19 07:16:22

@@ -1,0 +1,23 @@
+Application ID: RIC0d908ce9
+Title: Quantifying Ionic Dynamics in MAPbBr₃ PeLEDs: Modulus Peaks, Split Arrhenius Kinetics, and CBH Transport
+Abstract: We present a unified dielectric/impedance study of MAPbBr₃ perovskite LEDs (ITO/PEDOT:PSS/MAPbBr₃/TPBi/LiF/Al) spanning 4 Hz–1 MHz and 100–380 K to disentangle interfacial polarization from bulk response and quantify ionic kinetics relevant to device operation. Frequency–temperature maps of permittivity separate a large, temperature-sensitive low-frequency component (ε′ rises from ~17 to ~502; ε″ from ~204 to ~1228 at 4 Hz) from a weakly temperature-dependent high-frequency plateau (ε′ ≈ 0.51→0.27; ε″ ≈ 2.3→1.6 near 10⁵ Hz). In the electric-modulus view (4–2000 Hz) a single relaxation band shifts from 51.13 Hz (τ=3.113 ms, 100 K) to 1216.50 Hz (τ=0.131 ms, 380 K); a two-regime Arrhenius analysis reveals a low-T localized mode (Eₐ ≈ 10.0 meV) and a high-T long-range ionic-hopping mode (Eₐ ≈ 350 meV) with a crossover near ~310 K. AC-conductivity follows Jonscher’s law with s(T) decreasing with T; a CBH fit yields WM ≈ 0.643 eV. Split Arrhenius fits of ln σ_ac at fixed frequency further show very small Eₐ below 300 K and substantially larger, frequency-dependent Eₐ above 300 K, consistent with thermally activated hopping. The extracted figures-of-merit (fmax/τ, Eₐ/f₀, s(T), WM) translate directly into design levers—interface passivation, ion-blocking interlayers, microstructure/compositional tuning, and drive/thermal co-design—to guide iterative improvement of MAPbBr₃ and related PeLEDs toward high performance.
+Keywords: Perovskite LEDs (PeLEDs), MAPbBr₃, Dielectric spectroscopy, Electric modulus, Correlated barrier hopping (CBH).
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Abinash Baruah, abaruah@iitg.ac.in, PHD Scholar, IIT Guwahati
+
+Corresponding Author: Abinash Baruah (abaruah@iitg.ac.in)
+
+--- Presenter ---
+Abinash Baruah, abaruah@iitg.ac.in, PHD Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 08:26:32

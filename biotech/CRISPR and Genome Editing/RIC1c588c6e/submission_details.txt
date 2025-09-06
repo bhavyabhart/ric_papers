@@ -1,0 +1,20 @@
+Application ID: RIC1c588c6e
+Title: Effect of Piezo1 Silencing on Glioblastoma Proliferation and Survival: A U87MG Model Study
+Abstract: Glioblastoma multiforme (GBM) is a grade IV (according to WHO), astrocytic, aggressive, and malignant brain tumor found in adults, with poor prognosis. In light of ion channels being studied, as regulators of cancer progression, Piezo1, a non-selective cation channel, was seen to regulate proliferation, migration, and therapy resistance in some cancers, but its precise role in glioblastoma is still underexplored.
+We carried out functional assays, chemosensitivity test and pharmacological activation to study the effect of silencing Piezo1. The results suggest that Piezo1 may affect glioblastoma cell growth, survival, and migration.
+Keywords: U87MG, Yoda1, Piezo1, Glioblastoma
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Remalle Ruth Blessy , rrbblessy@gmail.com, Research Scholar, Dept of Biosciences and Bioengineering
+Author 2: Bithiah Grace Jaganathan , bithiahgj@iit.ac.in, Professor , Dept of Biosciences and Bioengineering
+
+Corresponding Author: Remalle Ruth Blessy  (rrbblessy@gmail.com)
+
+--- Presenter ---
+Remalle Ruth Blessy , rrbblessy@gmail.com, Research Scholar, Dept of Biosciences and Bioengineering
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 11:21:11

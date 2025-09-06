@@ -1,0 +1,24 @@
+Application ID: RIC3a6388e6
+Title: Evaluating the impact of ADAS on driver behaviour in heterogeneous traffic conditions
+Abstract: The global adoption of Advanced Driver Assistance Systems (ADAS) is accelerating, including functionalities like adaptive cruise control, lane-keeping assistance, and forward collision warnings to enhance road safety and mitigate crash risk. Previous research has predominantly focused on ADAS effectiveness in uniform roadway circumstances, with scant information regarding its efficacy in heterogeneous traffic settings, particularly in developing regions characterized by poor lane discipline and diverse vehicle composition. This study examines the impact of Advanced Driver Assistance Systems (ADAS) on driver behaviour, specifically on braking frequency and deceleration traits. Driving tests were performed with 10 licensed drivers on similar journeys, both with and without ADAS. Before testing, participants underwent orientation and instruction on ADAS functionality. Kinematic data from vehicles were used from an instrumented vehicle, and braking occurrences along with deceleration trends were analysed. A paired t-test was conducted to compare the performance between two conditions (with and without ADAS). The findings show that ADAS significantly decreases the frequency of braking occurrences (mean 248.8 vs. 291.2, p = 0.016) and diminishes the average deceleration magnitude (0.44 m/s2 vs. 0.51 m/s2, p = 0.036). These findings indicate that ADAS facilitates smoother and more anticipatory driving, minimizing excessive braking and improving comfort. However, the disparity among drivers underscores the necessity for personal adaptation, as certain individuals depend more significantly on the system than others. The study indicates that ADAS positively influences safety-related driving behaviours in mixed-traffic settings, but its effectiveness is contingent upon individual driver responses. Future studies should investigate long-term adaptability and system calibration for diverse traffic environments.
+Keywords: ADAS, driver behaviour, heterogeneous traffic, road safety
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ritesh Kumar Rao, r.rao@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Nipjyoti Bharadwaj, nbharadwaj@iitg.ac.in, Assistant Professor, Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Ritesh Kumar Rao (r.rao@iitg.ac.in)
+
+--- Presenter ---
+Ritesh Kumar Rao, r.rao@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:24:21

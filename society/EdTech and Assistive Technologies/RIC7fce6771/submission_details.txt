@@ -1,0 +1,32 @@
+Application ID: RIC7fce6771
+Title: Look, Play, Revive: An Eye-Exergame Approach to Digital Wellness
+Abstract: Prolonged screen exposure is a primary cause of digital eye strain (DES), with prevalence estimates ranging from 69% globally to as high as 90% among frequent computer users . Symptoms such as blurred vision, dryness, and headaches are typically assessed using validated instruments like the CVS-Q and DESQ , as well as physiological parameters such as reduced blink rates during smartphone use . Conventional approaches, including the 20-20-20 rule and micro-break schedules , show partial effectiveness but often suffer from low adherence.
+
+We developed an augmented reality (AR) eye-exergame developed in Unity. This application  integrates ocular rotation exercises into an engaging virtual game format. Virtual balloons appear in multiple spatial orientations such as ceiling, floor, left, and right. The participants are instructed to keep their neck fixed while using only their eyes to locate and burst the balloons. This gamified approach promotes rotational eye movements, extending prior evidence that structured eye exercises can alleviate asthenopic symptoms .
+
+The system records both performance-related measures (reaction time, accuracy, time to target) and qualitative feedback on comfort and visual experience. Data are stored via Firebase and visualized on a mobile dashboard. In the random controlled trial, two experiments were performed parallely. In the first experiment, the participants were asked to perform similar rotational viewing exercises without any external motivation. In the second experiment, the participants were asked to play the exergame. The participants after using the exergame reported higher adherence, improved blink frequency, and significant reductions in DES symptoms compared to those receiving general reminders.
+
+Our findings confirm that combining pattern recognition of eye-movement behavior with user-centered exergame design creates a scalable digital wellness tool. Beyond individual health benefits, this approach has societal implications for encouraging healthier screen-use practices in students, professionals, and remote workers.
+Keywords: Digital Eye Strain, Eye-Exergames, Augmented Reality, Gamification, Human–Computer Interaction, Pattern Recognition, User Experience, Oculomotor Exercises, Digital Wellness, Screen Fatigue
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: HRITAM SARKAR, h.sarkar@iitg.ac.in, PhD Scholar , IIT GUWAHATI 
+Author 2: Sandipan Datta, d.sandipan@iitg.ac.in, PhD Scholar, IIT GUWAHATI 
+Author 3: Diptarka Mandal, m.diptarka@iitg.ac.in, PhD Scholar, IIT GUWAHATI 
+Author 4: Gyaneshwar Krishna, k.gyaneshwar@iitg.ac.in, PhD Scholar , IIT GUWAHATI 
+
+Corresponding Author: Diptarka Mandal (m.diptarka@iitg.ac.in)
+
+--- Presenter ---
+HRITAM SARKAR, h.sarkar@iitg.ac.in, PhD Scholar , IIT GUWAHATI 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:55:53

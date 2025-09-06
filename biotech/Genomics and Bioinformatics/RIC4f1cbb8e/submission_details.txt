@@ -1,0 +1,19 @@
+Application ID: RIC4f1cbb8e
+Title: Investigating the cellular roles of protein kinase C, cutinase G-box binding protein and conidial separation-1 in Neurospora crassa
+Abstract: Protein Kinase C (PKC) is a highly conserved serine-threonine kinase. PKC performs as a secondary messen-ger in signal transduction for a wide range of cellular processes like cell proliferation, differentiation, and activation, cell cycle control, autophagy, and apoptosis, hence, it has been studied widely. Protein kinase C in Neurospora crassa is encoded by a single putative gene and it is Ca2+ independent, hence it has properties like novel PKC. PKC in N. crassa has a very unique role of regulating blue light sensing. The White Collar-1 (WC-1) protein, a blue light photoreceptor, is phosphorylated by PKC, which regulates blue light
+Keywords: cellular role, protein kinase C, cutinase G-box binding protein, conidial separation-1, Neurospora crassa
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: MEGHA RASAILY, r.megha2iitg.ac.in, PhD student, IIT Guwahati
+Author 2: Ranjan Tamuli, ranjantamuli@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Ranjan Tamuli (ranjantamuli@iitg.ac.in)
+
+--- Presenter ---
+MEGHA RASAILY, r.megha2iitg.ac.in, PhD student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 05:54:02

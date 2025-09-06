@@ -1,0 +1,23 @@
+Application ID: RICc3722f65
+Title: Harnessing the synergistic effect of Cordycepin and Beauvericin in breast cancer therapy
+Abstract: Breast cancer remains a pressing global health challenge with a high mortality rate, underscoring the urgent need for novel therapeutic strategies that are both effective and safe. Natural bioactive compounds could be promising alternatives for the development of improved anticancer strategies due to their structural diversity, biological activity, and relatively lower systemic toxicity. Beauvericin, a previously studied fungal metabolite, has exhibited potent cytotoxicity but its therapeutic efficacy is limited by its high toxicity profile.  On the other hand, cordycepin being a potent anti-cancer compound or metabolite has exhibited a lower toxicity. To address this limitation, we analysed the synergistic anti-cancer effects of cordycepin in combination with beauvericin on breast cancer progression. 
+This study employed both computational studies and in vitro validations. The in-silico analysis primarily focused on cordycepin, as beauvericin’s activity has already been extensively analysed in prior studies. SuperPred and UALCAN were used to predict the potential molecular targets of cordycepin related to breast cancer progression while molecular dynamics simulations indicated stable interactions between cordycepin and the predicted targets, strongly supporting its potential anticancer role. 
+In vitro cytotoxicity assays revealed enhanced inhibition of breast cancer cell growth with combination treatment compared to individual compounds, showing synergistic effects and reduced adverse effects. This synergy suggests that beauvericin boosts cordycepin’s anti-cancer efficacy,  enabling lower doses of beauvericin  and cordycepin. The molecular dynamics results and IC50 data together support a mechanistic complementarity between the two compounds. 
+In conclusion, these findings highlight cordycepin-beauvericin co-treatment as a promising approach for safer and more effective breast cancer therapy that warrants further detailed investigation.
+Keywords: synergistic study, beauvericin, cordycepin, breast cancer
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ashma Parveen, ashma.parveen@iitg.ac.in, Student, IIT Guwahati
+Author 2: Sujisha S. Nambiar, n.sujisha@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 3: Gurvinder Kaur Saini, gurvinder@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Gurvinder Kaur Saini (gurvinder@iitg.ac.in)
+
+--- Presenter ---
+Ashma Parveen, ashma.parveen@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 10:38:10

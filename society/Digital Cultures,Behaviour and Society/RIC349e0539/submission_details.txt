@@ -1,0 +1,20 @@
+Application ID: RIC349e0539
+Title: Rekha, Aakar, Aakriti: Visual Learning Framework for Motif Derivation in Assam’s Handloom Craft
+Abstract: Knowledge retention remains a persistent challenge in the handloom sector, where artisans often struggle to recall and apply training content once formal sessions conclude. The barriers including limited formal education, language constraints, lack of revision resources, and minimal post-training support continue to hinder long-term learning. Based on ethnographic research, this study develops Shilp Katha, a storytelling-based poster simplifying motif design into three steps (Rekha, Aakar, Aakriti). User testing showed improved recall, higher motivation, and greater willingness to experiment with new designs. The findings highlight how culturally grounded, digital-visual tools can strengthen creative
+Keywords: Craft education, Storytelling pedagogy, Visual learning, Design training, Artisan Empowerment
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Shivram Kumar, shivramkumar@iitg.ac.in, Student, IIT Guwahati
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+
+Corresponding Author: Shivram Kumar (shivramkumar@iitg.ac.in)
+
+--- Presenter ---
+Shivram Kumar, shivramkumar@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-26 05:44:11

@@ -1,0 +1,19 @@
+Application ID: RICe1b05b08
+Title: Chimeric Antigen Receptor (CAR)-NK Cells as a Promising Treatment Approach for Triple Negative Breast Cancer 
+Abstract: Triple-Negative Breast Cancer (TNBC) is a highly aggressive subtype of cancer that does not have standard therapeutic targets, resulting in low patient survival rates. Chimeric antigen receptor (CAR)-engineered natural killer (NK) cell therapy is a groundbreaking immunotherapeutic strategy exhibiting considerable potential. Compared to CAR-T cells, CAR-NK cells are safer and could be used "off-the-shelf." This treatment modifies NK cells so that they can find and kill TNBC cells that have certain antigens, like Mesothelin and TROP2. Even though there are still problems like the immunosuppressive tumour microenvironment and poor infiltration, researchers are working on ways to make treatments more effective.
+Keywords: cancer, breast cancer, immunotherapy, CAR-NK, natural killer cells, triple negative breast cancer
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Astha Sarmah, s.astha@iitg.ac.in, Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India.
+Author 2: Bithiah Grace Jaganathan, bithiahgj@iitg.ac.in, Professor, Department of Biosciences and Bioengineering and Jyoti and Bhupat Mehta School of Health Sciences and Technology, Indian Institute of Technology Guwahati, Assam, India. 
+
+Corresponding Author: Astha Sarmah (s.astha@iitg.ac.in)
+
+--- Presenter ---
+Astha Sarmah, s.astha@iitg.ac.in, Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India.
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 11:34:29

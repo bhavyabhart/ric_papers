@@ -1,0 +1,23 @@
+Application ID: RIC8efe06ec
+Title: Enhanced Stealth properties by introduction of ZnO Nanostructures in Fiber Reinforced Composites 
+Abstract: The addition of ZnO nanostructure to the CFRP composites can improve the modulus of elasticity, tensile strength, in-plane shear strength and impact energy up to 46.44%, 48.63%,20.79% and 76% respectively . 
+These nanostructured composites can absorb radio waves along with increasing the mechanical properties of the parent material. Thus, enhancing stealth properties.
+Unlike FSS materials ZnO nanostructures can be proved to be a better solution for making stealth technology aircraft.
+
+Keywords: Stealth Technology, Radio wave absorption, hydrothermal synthesis, ZnO, CFRP
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Abhipsa Kar, 22dr0005@iitism.ac.in, Research Scholar, Indian Institute of Technology (Indian School of Mines), Dhanbad, India. 
+Author 2: Vijay Kumar Sutrakar, vks.ade@gov.in, Scientist, Aeronautical Development Establishment Defence Research and Development Organization, Bangaluru, India. 
+Author 3: Vivek Bajpai, vivek@iitism.ac.in, Associate Professor, Indian Institute of Technology (Indian School of Mines), Dhanbad, India. 
+
+Corresponding Author: Abhipsa Kar (22dr0005@iitism.ac.in)
+
+--- Presenter ---
+Abhipsa Kar, 22dr0005@iitism.ac.in, Research Scholar, Indian Institute of Technology (Indian School of Mines), Dhanbad, India. 
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 18:30:18

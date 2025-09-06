@@ -1,0 +1,18 @@
+Application ID: RIC0324a71d
+Title: Detection of Circulating Tumour Cells in Human Blood
+Abstract: This study presents a non-invasive strategy for detecting circulating tumor cells (CTCs) in blood using vimentin antibody-tagged magnetic nanoparticles (MNPs) within a PDMS microfluidic channel. Bimetallic MNPs were synthesized, characterized (UV-Vis, SEM, TEM, VSM, XRD, EDX, XPS), and functionalized with MUA–EDC/NHS chemistry for antibody conjugation. Unlike EpCAM-based methods, vimentin targeting enables efficient capture of CTCs undergoing epithelial–mesenchymal transition. Magnetic immunoaffinity separation and microfluidic trapping facilitated CTC isolation under an external field. Validation with MDA-MB-231 cells highlights the potential of this method for cancer diagnosis and therapeutic monitoring.
+Keywords: CTC, EpCAM, Vimentin, MUA-EDC/NHS
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Kumari Tejaswini, t.kumari@iitg.ac.in, Student, IIT Guwahati
+
+Corresponding Author: Kumari Tejaswini (t.kumari@iitg.ac.in)
+
+--- Presenter ---
+Kumari Tejaswini, t.kumari@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 13:38:15

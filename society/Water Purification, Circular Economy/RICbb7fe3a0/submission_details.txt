@@ -1,0 +1,27 @@
+Application ID: RICbb7fe3a0
+Title: Closing the Loop: Recovery and Reuse of Photocatalytic Nanomaterials in Environmental Remediation
+Abstract: Photocatalytic nanomaterials have emerged as highly efficient materials for environmental remediation, particularly in wastewater treatment, air purification, and renewable energy sectors. Their high surface-to-volume ratio, tunable bandgap (2.0–3.2 eV), and ability to produce reactive oxygen species make them effective for degrading persistent pollutants-such as pharmaceuticals, dyes, and pesticides under light irradiation [1]. Despite this remarkable performance, large-scale deployment is restricted by recovery challenges, as nanomaterials often remain suspended in treated effluents. Inefficient recovery not only risks secondary contamination but also reduces reusability, undermining the economic feasibility of photocatalytic systems. Therefore, developing efficient recovery strategies is essential for the transition from laboratory-scale into real-world applications [2].
+Several methods have been investigated for the efficient recovery of photocatalysts (Fig. 1). Centrifugation achieves >95% recovery but it is energy-intensive and less suitable for continuous operation. Magnetic separation enables rapid recovery of magnetic photocatalysts [3]. However, stability of magnetic nanomaterials remains a concern. Electrophoresis allows charge-based separation with yields of 85-90%, though the requirement of high voltage limits scalability. Chromatography provides selective recovery (>90%) but it is considered to be costly for large-scale use. Membrane-based separations are particularly promising, while dead-end filtration offers nearly complete recovery, it suffers from fast fouling. In contrast, cross-flow configurations exhibit stable performance, with reported studies demonstrating >90% recovery of metal-doped photocatalysts such as TiO2 without significant loss of photocatalytic activity across multiple cycles [4].
+Comparative evaluations suggest that utilization of hybrid approaches-such as magnetic-assisted membrane separation could be a potential technique for scalable recovery with minimal performance loss. Advanced recovery methods that balance efficiency (>90–98%), energy input, cost, and catalyst stability are critical for the sustainable implementation of photocatalytic nanomaterials. This review systematically discusses recovery strategies, evaluates their advantages and limitations, and emphasizes their role in enabling photocatalysis as a viable solution for environmental protection. 
+Keywords: Photocatalytic Nanomaterials, Recovery and Reusability, Magnetic Separation, Membrane System
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ravi, r.vashist@iitg.ac.in, Research Scholar, Centre for the Environment, IIT Guwahati
+Author 2: Sabarna Halder, sabarna@iitg.ac.in, B. Tech, Department of Chemical Engineering, IIT Guwahati
+Author 3: Animes Kumar Golder, animes@iitg.ac.in, Professor, Department of Chemical Engineering, IIT Guwahati
+
+Corresponding Author: Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Sabarna Halder, sabarna@iitg.ac.in, B. Tech, Department of Chemical Engineering, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 16:36:26

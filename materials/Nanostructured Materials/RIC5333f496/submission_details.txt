@@ -1,0 +1,20 @@
+Application ID: RIC5333f496
+Title: Biogenic Fabrication of Zinc Oxide Nanoparticles Using Mentha piperita: A Green Approach
+Abstract: Green synthesis of zinc oxide nanoparticles (ZnO NPs) using plant extracts offers an eco-friendly alternative to conventional methods. In this study, ZnO NPs were synthesized using zinc acetate as precursor and aqueous mint (Mentha sp.) extract as reducing and stabilizing agent. UV–visible spectroscopy showed absorption at 280 and 320 nm, confirming nanoparticle formation. DLS indicated particle sizes of 120–150 nm with a zeta potential of –15.5 mV, signifying stability. SEM revealed predominantly spherical morphology, while FTIR confirmed phytochemical capping. EDX verified Zn and O as major elements, establishing the purity of the synthesized ZnO NPs.
+Keywords: Green Synthesis, Zinc Oxide Nanoparticles, Plant Extracts, Characterization, Sustainable Nanotechnology
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Hassan Mahmood Akhtar, rgb.amu@gmail.com, Research Scholar, Department of Interdisciplinary Biotechnology Unit, Aligarh Muslim University, Aligarh, 202002 - India
+Author 2: Raghibul Hussain, r.hussain@iitg.ac.in, Research Scholar, Department of Chemical Engineering, Indian Institute of Technology, Guwahati, Assam, 781039- INDIA
+Author 3: Mohammad Owais , owais_lakhnawi@yahoo.com, Professor, Department of Interdisciplinary Biotechnology Unit, Aligarh Muslim University, Aligarh, 202002 - India
+
+Corresponding Author: Raghibul Hussain (r.hussain@iitg.ac.in)
+
+--- Presenter ---
+Hassan Mahmood Akhtar, rgb.amu@gmail.com, Research Scholar, Department of Interdisciplinary Biotechnology Unit, Aligarh Muslim University, Aligarh, 202002 - India
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 15:12:36

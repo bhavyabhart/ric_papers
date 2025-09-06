@@ -1,0 +1,19 @@
+Application ID: RICa123d597
+Title: Cloning, expression and purification of alginate lyase of polysaccharide lyase family 39 (BoPL39) from Bacteroides ovatus ATCC 8483
+Abstract: Alginate lyases are polysaccharide-degrading enzymes that cleave the glycosidic linkages of alginate. Alginate is a linear acidic polysaccharide composed of β-D-mannuronic acid (M) and its C5 epimer α-L-guluronic acid (G), arranged in homopolymeric (polyM or polyG) and heteropolymeric (MG) blocks. Alginate is a major extracellular polymeric substance in the biofilms of Pseudomonas aeruginosa, where it enhances its resistance to antibiotics and host immune clearance, particularly in lung infections and catheter-associated infections. Alginate lyases have emerged as promising antibiofilm agents with therapeutic relevance, as they depolymerizes alginate into oligosaccharides. In this study, we report the cloning, biochemical and structural characterization, and potential biomedical application of a putative alginate lyase (Gene ID: ALJ44697.1) of the polysaccharide lyase family 39 from Bacteroides ovatus ATCC 8483 (BoPL39). The molecular architecture of BoPL39 comprises two domains: one is the alginate lyase domain at the N-terminal, and the other is the heparin lyase domain at the C-terminal. The target gene (1.4kb) was PCR-amplified from the genomic DNA of Bacteroides ovatus ATCC8483, using an optimized annealing temperature of 57 °C, and analyzed using a 0.8% (w/v) agarose gel. The amplified DNA was subjected to restriction digestion using Nhel and Xho1 restriction enzymes and ligated into the pET28a(+) vector. Selection of the positive E. coli Escherichia coli DH5α transformants was conducted using culture PCR, which showed desired amplification at 1.4 kb. Multiple sequence alignment revealed conservation of key catalytic residues, Tyr206 and His359 indicating structural and functional similarity with previously characterized alginate lyases from Defluviitalea phaphyphila. Structural modeling was carried out using AlphaFold3 and I-TASSER, providing initial insights into the overall fold and active-site architecture of the enzyme. Further refinement through energy minimization, structural validation, and docking with alginate substrates will be performed to confirm stability, active-site geometry, and substrate-binding interactions. This ongoing work will contribute to understanding
+Keywords: Biofilm disruption, Antibiofilm, Pseudomonas aeruginosa, carbohydrate-binding protein
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Kamalpreet Singh, s.kamalpreet@iitg.ac.in, Phd scholar, IIT Guwahati
+Author 2: Arun Goyal, arungoyl@iitg.ac.in, Professor, IIT Guwahati
+
+Corresponding Author: Kamalpreet Singh (s.kamalpreet@iitg.ac.in)
+
+--- Presenter ---
+Kamalpreet Singh, s.kamalpreet@iitg.ac.in, Phd scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 13:24:07

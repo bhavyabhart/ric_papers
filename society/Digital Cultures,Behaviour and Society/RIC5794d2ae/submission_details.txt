@@ -1,0 +1,20 @@
+Application ID: RIC5794d2ae
+Title: Tracking Student’s Emotional Footprints in the selected Social Media Platform
+Abstract: Advancements in digital media have transformed communication and emotional expression, particularly among students who are highly vulnerable to emotional concerns. This study aims to assess emotional injury through social media posts and comments among students aged 17–35 in India. Using the Emotional Injury Assessment Scale (EIAS) and Visual Analogue Scales, emotional vulnerability, negative appraisal, and inverse resilience were measured in a sample of 163. Findings revealed significant gender differences, with females showing higher vulnerability and injury scores. Thematic analysis of social media content highlights emotional patterns, offering potential for machine learning models in emotional injury monitoring. 
+Keywords: Keywords: emotional injury, social media, mixed-methods, thematic analysis, psychological assessment, emotional vulnerability, digital mental health 	
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rebecca Ramhuoltling Hmar, rebeccarhmar@rnd.iitg.ac.in, NPTEL Pre-Doc Fellow, School of Business, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Sarath C J, s24hs09006@iitbbs.ac.in, PhD Scholar, School of Humanities, Social Sciences, and Management, Indian Institute of Technology Bhubaneswar, Odisha, India
+Author 3: Rupa Rani Sonowal, rupasonowal@cuk.ac.in, Assistant Professor, Central University of Karnataka
+
+Corresponding Author: Rupa Rani Sonowal (rupasonowal@cuk.ac.in)
+
+--- Presenter ---
+Rebecca Ramhuoltling Hmar, rebeccarhmar@rnd.iitg.ac.in, NPTEL Pre-Doc Fellow, School of Business, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 06:34:40

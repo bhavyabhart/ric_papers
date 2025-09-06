@@ -1,0 +1,23 @@
+Application ID: RIC41aff40c
+Title: AI, Ethics and Data Feminism: Who is Failing to Mitigate Biased Gender Representations?
+Abstract: The widespread adoption of Artificial Intelligence (AI) systems for everyday life, even for basic tasks, has raised concerns regarding the FEAT principles i.e fairness, ethics, accountability and transparency. AIs might reproduce and amplify gender, racial, ethnic, political, social and other biases present in the training data, inherited by such systems as they learn from data. Ulrich Beck, German sociologist, stated that ethics nowadays “plays the role of a bicycle brake on an intercontinental airplane” owing to the absence of reinforcement mechanisms for ethics. Ethics are shaped by the culture, religion, beliefs, law, human psychology, circumstances and potential outcomes which might be comprehensively understood by machines only when they gain moral consciousness. Therefore, it becomes crucial to train AI systems on ethical sensitivity and morality at every stage of its designing. The goal is to cultivate a moral character that comprises technomoral virtues such as honesty, justice, empathy, civility, etc. which will act as the foundation for ethically bounded truly unbiased artificially intelligent machines. At present AIs are unable to self-correct as they lack moral agency by virtue of its mathematical models and ‘designer’ algorithms. It doesn't have any human-like understanding of language, commonsense, personal memory and emotions, thereby making current AI enabled systems “ethically blind.” To overcome this and formulating ethical standards, continual monitoring and testing of AI performance is required. This can be achieved when the engineers, developers and users first understand these ethical principles in-depth and implement true morality since machines rely on them, from their creation, administration to their maturation and advancement. But we must first answer the critical question - can we ensure human created training datasets to be completely ethical? Are developers putting data sets to some kind of ‘ethical-filters’ before training of the AI models- just like a child is provided with curated content
+Keywords: AI, Ethics, Data Feminism, Gender bias in AI, Technomoral virtues, 
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: NIKITA POONIA, 2025rhs9061@mnit.ac.in, Research Scholar, Department of Humanities and Social Sciences, Malviya National Institute of Technology, Jaipur, Rajasthan, India
+
+Corresponding Author: NIKITA POONIA (2025rhs9061@mnit.ac.in)
+
+--- Presenter ---
+NIKITA POONIA, 2025rhs9061@mnit.ac.in, Research Scholar, Department of Humanities and Social Sciences, Malviya National Institute of Technology, Jaipur, Rajasthan, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 18:57:37

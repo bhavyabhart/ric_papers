@@ -1,0 +1,25 @@
+Application ID: RICaf8e8039
+Title: Design of a Visibly Transparent Radiative Cooler for Efficient Smart Window Cooling
+Abstract: Passive radiative cooling offers a sustainable and energy-efficient way to cool surfaces, contributing significantly to global energy savings. Here, we demonstrate cooling performance of two types of daytime passive radiative coolers: (i) an opaque radiative cooler (ORC) and (ii) a visibly transparent radiative cooler (VTRC). Both coolers achieve excellent thermal emission in the atmospheric window (8-13 µm) while suppressing the solar absorption in solar window (0.3-2.5 µm). Spectral analysis indicates our designed VTRC achieves an average visible transmission > 55%, average reflection (R ̅) of 40%, and average emissivity (ɛ ̅) ~ 88.3% comparable to ORC (ɛ ̅ ~ 88.7 %). Thermal modeling under solar irradiance 1000 W/m2 with convective heat-transfer coefficient hc = 6 Wm-2K-1 predicts net cooling power of ~ 170.4 W/m2 which is comparable to that of ORC (~171.1 W/m2). Moreover, equilibrium cooling temperature for VTRC (10.8 oC) is similar to ORC (10.9 oC). Our study illustrates that a visibly transparent cooler can match the cooling performance of opaque design with retaining its visibly transparent nature which can open avenues for high-performance energy-saving windows and covers. 
+Keywords: Visibly transparent radiative cooler, Passive radiative cooling, Equilibrium cooling temperature, Atmospheric transmittance window
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rajib Lochan Ghadei, rajiblochanghadei@gmail.com, Research Scholar, Department of Physis, IIT Guwahati
+Author 2: Rohit Gupta, g.rohit@alumni.iitg.ac.in, Project student, Department of Physis, IIT Guwahati
+Author 3: Rishi Maiti, rmaiti@iitg.a.in, Assistant Professor, Department of Physis, IIT Guwahati
+
+Corresponding Author: Rajib Lochan Ghadei (rajiblochanghadei@gmail.com)
+
+--- Presenter ---
+Rajib Lochan Ghadei, rajiblochanghadei@gmail.com, Research Scholar, Department of Physis, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-02 06:04:33

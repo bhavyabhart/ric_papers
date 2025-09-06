@@ -1,0 +1,26 @@
+Application ID: RICb42db98e
+Title: Phytochemical Profiling, Antioxidant Activity, and Total Phenolic Content Evaluation of Methanolic Extract of Piper betle Leaves
+Abstract: This study investigated the phytochemical makeup of Piper betle leaves to see what health advantages they might have. Piper betle is a plant often used in traditional medicine and cultural practices. We looked at methanolic extracts of Piper betle leaves. The tests showed alkaloids, flavonoids, and phenols were present. We used Mayer’s and Wagner’s tests for alkaloids, an alkaline reagent test for flavonoids, and the Folin-Ciocalteu reagent test for phenols. Other tests, like Shinoda’s and ferric chloride, came back negative for flavonoids and phenols. The total phenolic content (TPC) was found to be 19.24 mg GAE/g of dry extract, using the Folin-Ciocalteu method. This amount suggests good antioxidant ability, which could help the immune system and prevent diseases linked to oxidative stress. These results show Piper betle could be a helpful source of bioactive compounds for medical use. The study sets the stage for looking into precise pharmacological actions and making drugs from Piper betle's phytochemicals. It is advised to look into antimicrobial and anticancer qualities linked to these phytochemicals to see how helpful this plant could be for medicine.
+
+Keywords: Piper betle, Phytochemical analysis, Methanolic extract, Total phenolic content, Folin-Ciocalteu assay, Alkaloids, Flavonoids, Phenols, Natural antioxidants, Plant-based bioactive compounds, Oxidative stress, Traditional medicine, Nutraceutical potential
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+Author 2: KOMAL KUMARI, arpantheresearcher@gmail.com, MSc PASSOUT, DEPARTMENT OF BOTANY PATNA UNIVERSITY
+Author 3: INDRANI TRIVEDI, indranitrivedi987@gmail.com, ASSISTANT PROFESSOR, PATNA SCIENCE COLLEGE PATNA UNIVERSITY
+
+Corresponding Author: ARPAN NISHU (n.arpan@iitg.ac.in)
+
+--- Presenter ---
+ARPAN NISHU, n.arpan@iitg.ac.in, PhD SCHOLAR, INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 18:39:36

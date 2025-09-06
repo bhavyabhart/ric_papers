@@ -1,0 +1,26 @@
+Application ID: RICd49f3b47
+Title: Drying kinetics and quality analysis of Small Indigenous Fish (Aspidoparia morar ) using direct type solar dryer in Assam
+Abstract: Small Indigenous Fishes contribute significantly to rural people's nutritional security and livelihood across the northeastern region. Fishes are a highly perishable source; therefore, different preservation methods such as smoke drying, open sun drying, chilling and freezing are standard practice across this region. The above post-harvesting techniques have various constraints, such as product quality deteriorating due to excess solar radiation and contamination due to bacterial growth, dust, bird drops,  changes in texture, colour, and flavour, which can lead to toughness and rancidity. Dried small indigenous fish have a higher demand across the region due to their nutritional values, flavour, longer shelf life, and affordability. The present study used a direct type solar drying method to dry a small indigenous fish (Aspidoparia morar), a freshwater cyprinid species. 
+A total of 510 individual fish (mean length 5.8 cm; mean weight: 1.8 grams) were collected from the local fish market in Tezpur, Assam, during March 2024. Solar drying was done for two consecutive days, and the dryer temperature, solar radiation, and weight were measured hourly. The fish samples were oven-dried to analyse the equilibrium moisture content. A comparison of the drying time of solar drying and open sun drying was conducted. Thin-layer drying models were applied to describe the drying kinetics of Aspidoparia morar fish samples. To achieve a 72.7% moisture content reduction, the direct type solar dryer took 6 hours, whereas the open sun drying method took 13 hours. The Aspidoparia morar fish drying kinetics followed the approximation of diffusion thin-layer model. The solar-dried, oven-dried, and open sun-dried fish samples were analysed for proximate composition. The results showed that solar-dried fish had the highest levels of crude protein (56.2%) and crude fat (26.7%), whereas the total ash content was observed to be the highest in oven-dried fish (16.30%).
+Keywords: Direct type solar dryer, Assam, Small indigenous fish, Aspidoparia morar, sustainable, rural development.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Priti Soumya Tripathy, prititripathy@gmail.com, Research Scholar, Department of Environmental Science, Tezpur University (A Central University), Assam
+Author 2: Srinivasan G, srini@tezu.ernet.in, Assistant Professor, Department of Design, Tezpur University (A Central University), Assam
+Author 3: Kasi Marimuthu, kmmuthu@tezu.ernet.in, Professor, Department of Environmental Science, Tezpur University (A Central University), Assam
+
+Corresponding Author: Srinivasan G (srini@tezu.ernet.in)
+
+--- Presenter ---
+Priti Soumya Tripathy, prititripathy@gmail.com, Research Scholar, Department of Environmental Science, Tezpur University (A Central University), Assam
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 14:56:09

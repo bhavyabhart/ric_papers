@@ -1,0 +1,21 @@
+Application ID: RIC6ab31d57
+Title:  Determination of Topological Charge in Optical Vortex Arrays using Deep Learning
+Abstract: Optical vortex beams, characterized by their helical phase fronts and orbital angular momentum, play a vital role in optical communications, imaging, trapping, and encryption. Precise determination of the topological charge is crucial for these applications. Conventional interferometric and diffractive methods for topological charge measurement require manual fringe counting, which becomes impractical in case of large vortex arrays. Recently, methods employing correlation filters have been reported but their scalability is still limited. In this study, we propose a deep learning based framework for the automated detection and classification of topological charges in optical vortex arrays using the YOLOv8 object detection model.
+Keywords: Optical vortex array, Topological charge, Orbital angular momentum, Machine learning, YOLO, Deep learning, Optical communication
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Rahul Kumar, rahul_2121Ph25@iitp.ac.in, Ph.D. Research Scholar, Department of Physics, Indian Institute of Technology Patna, India
+Author 2: Sonu Kumar Rao, sonu_2321ph04@iitp.ac.in, Ph.D. Research Scholar, Department of Physics, Indian Institute of Technology Patna, India
+Author 3: Naveen K. Nishchal, nkn@iitp.ac.in, Professor, Department of Physics, Indian Institute of Technology Patna, India
+Author 4: Ayman Alfalou, ayman.al-falou@isen-ouest.yncrea.fr, Professor, L@bISEN, YncreaOuest, 20 rue Cuirasse Bretagne, CEDEX 2, Brest, France
+
+Corresponding Author: Naveen K. Nishchal (nkn@iitp.ac.in)
+
+--- Presenter ---
+Rahul Kumar, rahul_2121Ph25@iitp.ac.in, Ph.D. Research Scholar, Department of Physics, Indian Institute of Technology Patna, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-19 21:15:02

@@ -1,0 +1,28 @@
+Application ID: RIC75e2829a
+Title: Sensorless speed estimation of Squirrel Cage Induction Machines
+Abstract: Induction machines are preferred in many industries because they are cheaper, reliable, and easier to maintain than DC machines. One issue, however, is getting accurate speed information. Using sensors like encoders increases cost and makes the system more complicated, and sometimes they are not even accurate.
+This work looks at a way to estimate the speed of a squirrel cage induction machine (SCIM) without using mechanical sensors. The method is built on standard machine equations and uses Clarke and Park transformations to simplify them. A phase-locked loop (PLL) is then used to keep the estimated rotor position aligned with the actual one. A key feature of SCIMs, the zero q-axis rotor voltage caused by short-circuited rotor bars, is directly used to calculate rotor speed.
+The work was carried out in MATLAB Simulink using only three-phase stator voltage and current signals as inputs, since these are normally available in practice. Clarke’s transformation converted these signals into a stationary two-axis frame, and Park’s transformation rotated them into the d–q frame, which clearly separates torque and flux. The system continuously compared calculated and estimated speed, and the PLL corrected any difference. Stator and rotor d–q currents as well as electromagnetic torque were also evaluated to confirm realistic machine behavior.
+When tested, the actual rotor speed at no-load was 295 rad/s while the estimated speed was 294.92 rad/s, an error of just 0.026%. The approach stayed accurate during both steady operation and sudden load changes, with currents and torque responding as expected. These results show that speed estimation is possible without mechanical sensors. The method reduces hardware and cost, improves reliability, and is well suited for modern industrial systems and Industry 4.0 applications.
+Keywords: Sensorless speed estimation, Squirrel Cage Induction Machine (SCIM), Phase-Locked Loop (PLL), Clarke and Park transformations, MATLAB Simulink modeling, Rotor speed calculation, Electrical measurements, Industry 4.0 applications
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Manasjyoti Baishya, baishyamanasjyoti@gmail.com, Scientific Administrative Assistant, NIT Silchar
+Author 2: Akash Hazarika, akashhazarika2898@gmail.com, Senior Engineer- Electrical, NIT Silchar
+Author 3: Dr. Asha Rani M. A, asharani@ee.nits.ac.in, Assistant Professor, NIT Silchar
+
+Corresponding Author: Manasjyoti Baishya (baishyamanasjyoti@gmail.com)
+
+--- Presenter ---
+Akash Hazarika, akashhazarika2898@gmail.com, Senior Engineer- Electrical, NIT Silchar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-18T06:25:10.533652

@@ -1,0 +1,19 @@
+Application ID: RICa90fac7b
+Title: Computational Studies of Electrochemical Water Oxidation Reaction of Single-Atom Iron Catalysts 
+Abstract: Due to growing demand for energy and global environmental crises, there is an urgent need to develop green and sustainable solutions to produce clean fuel and chemicals, which replace fossil fuels and reduce carbon dioxide emissions. In this regard, electrochemical water oxidation reactions play a significant role in sustainable energy storage and production. Single-atom catalysts (SACs) in particular have great attraction, yet the influence of metal loading and coordination environment on their stability, reactivity, and tunability remains unclear. From our calculations, It is found that the single-atom iron catalyst exhibits the lowest overpotential, which is consistent with d-band centre.
+Keywords: DFT, Energy, Catalyst
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: KALISHANKAR BHATTACHARYYA, ksb@iitg.ac.in, ASSISTANT PROFESSOR, IIT GUWAHATI
+Author 2: PARTHA PRATIM BORAH, b.partha@iitg.ac.in, PHD RESEARCH SCHOLAR, IIT GUWAHATI
+
+Corresponding Author: KALISHANKAR BHATTACHARYYA (ksb@iitg.ac.in)
+
+--- Presenter ---
+PARTHA PRATIM BORAH, b.partha@iitg.ac.in, PHD RESEARCH SCHOLAR, IIT GUWAHATI
+
+Mode of Presentation: poster
+Submitted At: 2025-08-23 13:59:06

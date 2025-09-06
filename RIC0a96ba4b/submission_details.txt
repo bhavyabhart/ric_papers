@@ -1,0 +1,24 @@
+Application ID: RIC0a96ba4b
+Title: Vortex-induced vibrations of a 2-DOF elliptical cylinder at Reynolds number = 100
+Abstract: This study presents a comprehensive numerical investigation of vortex-induced vibrations of a 2-DOF elliptical bluff body subjected to uniform flow at a Reynolds number of 100. The primary objective is to analyze the body's dynamic response under varying reduced velocity conditions, while maintaining a constant structural mass ratio and zero structural damping. The simulations were conducted using an in-house incompressible flow solver developed in Fortran. The solver is based on the spectral element method, which provides high-order spatial accuracy. This approach employs fifth-order Lagrange interpolating polynomials, defined at Gauss-Legendre-Lobatto quadrature points, ensuring numerical precision and computational efficiency in capturing the flow-structure interaction phenomena. The elliptical body is flexibly supported in streamwise and transverse directions, allowing it to oscillate freely in response to fluid forces. The frequency ratio is set to 1.0, and the structural mass ratio is fixed at 10 throughout the study. Damping is neglected to isolate the effects of vortex shedding and fluid-structure interaction on the vibration response. A parametric study was performed over reduced velocities from 2.0 to 12.0. The amplitude response of the body in both the inline and crossflow directions was systematically analyzed. The results indicate a pronounced VIV response within this velocity range. The maximum oscillation amplitude in the crossflow direction was observed at a reduced velocity of U* = 5.0, while the maximum amplitude in the inline direction occurred at U* = 5.5. These peak responses correspond to the lock-in regime, where the vortex shedding frequency synchronizes with the structure's natural frequency, leading to resonant motion. Overall, the findings offer insights into the dynamic behavior of elliptical bluff bodies under low-Reynolds-number flow conditions and provide a foundation for further studies involving more complex geometries, higher Reynolds numbers, or the inclusion of structural damping.
+Keywords: Vortex-induced vibration, spectral element method, 2-DOF, elliptical bluff body
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Suman S. Mishra, suman.mishra@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 2: None, None, None, None
+
+Corresponding Author: Suman S. Mishra (suman.mishra@iitg.ac.in)
+
+--- Presenter ---
+Suman S. Mishra, suman.mishra@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:43:19

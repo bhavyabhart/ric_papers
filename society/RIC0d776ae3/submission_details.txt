@@ -1,0 +1,27 @@
+Application ID: RIC0d776ae3
+Title: Disaster risk management The interplay of early warning systems and mitigation strategies 
+Abstract: India is a highly seismically active region, with earthquakes posing significant threats to lives, infrastructure, and the economy, particularly in areas like the Himalayas, Andaman-Nicobar Islands, and Gujarat. Past events, such as the 1950 Great Assam Earthquake, which triggered an estimated 100,000 landslides, and the 2005 Kashmir Earthquake, which caused 1,293 landslides, highlight the dual risk of seismic activity and subsequent landslides.  
+Earthquake Early Warning Systems (EEWS) offer a promising approach by providing a few seconds to minutes of advance warning before strong ground shaking. Several institutes have pioneered EEW technologies, including the Indian Institute of Technology Roorkee, with the National Centre for Seismology (NCS) piloting a system in the NW Himalayas. However, these systems face challenges, including limited sensor coverage, communication delays, and a lack of public awareness. Critically, most existing EEWS in India primarily focus on alerts for human and structural safety, neglecting the secondary hazards of earthquake-induced landslides, especially in vulnerable terrains like the Northeast. Traditional slope protection methods also lack the adaptability to respond to dynamic ground shaking.  
+To address this gap, a novel approach using seismo-responsive foam-based intelligent underground foundation jet injection systems is proposed. This technology, known as the Seismo-Responsive Subsurface Foam (SRSF) system, remains dormant until a seismic event. During an earthquake, seismic vibrations or pressure waves trigger the foam to expand and stiffen the soil, which reinforces the ground and dissipates seismic energy, preventing slope failure. This intelligent system offers a dual benefit: reducing the impact of earthquakes while simultaneously mitigating landslide hazards. After the earthquake, the foam remains in the ground, providing long-term stabilization against aftershocks and heavy rainfall. The SRSF technology has a strong potential to significantly reduce landslide risk in India.
+Keywords: Early warning system, Earthquake induced landslide, slope stability, seismo-resilience
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Saswati Bhatta, saswati_ug_24@civil.nits.ac.in, undergraduate (btech 2nd year), NIT Silchar
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+
+Corresponding Author: Saswati Bhatta (saswati_ug_24@civil.nits.ac.in)
+
+--- Presenter ---
+Saswati Bhatta, saswati_ug_24@civil.nits.ac.in, undergraduate (btech 2nd year), NIT Silchar
+
+Mode of Presentation: model
+Submitted At: 2025-08-20 15:52:04

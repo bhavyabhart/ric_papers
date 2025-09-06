@@ -1,0 +1,28 @@
+Application ID: RIC339f69d6
+Title: CFD Analysis of the Influence of Plaque Deposition Length on Wall Shear Stress and Pulsatility in Carotid Artery Atherosclerosis
+Abstract: Atherosclerosis in the carotid artery is a major cause of ischemic stroke, with plaque rupture and embolization influenced by complex flow dynamics. Although stenosis percentage is commonly used for diagnosis, plaque geometry and hemodynamics strongly affect rupture risk. Clinical evidence shows carotid plaque area is a better predictor of ischemic stroke than intima–media thickness, and greater plaque burden correlates with increased risks of stroke and cardiovascular events. Additionally, longer plaques elevate embolic risk regardless of stenosis severity, underscoring the need to include plaque length in risk assessments. However, the mechanistic impact of plaque length on blood flow remains insufficiently explored, with most computational studies focusing on stenosis severity or bifurcation geometry rather than isolated plaque length effects.
+To address this, the study used a 3D bifurcated carotid artery model with fixed stenosis to analyze how plaque length affects wall shear stress and flow stability. Blood flow was simulated as a non-Newtonian fluid with pulsatile velocity, extracting Time-Averaged Wall Shear Stress (TAWSS) and Pulsatility Index (PI) as key parameters. The plaque-length study at fixed 50% stenosis revealed that shorter plaques (3 mm) create sharp curvature, strong recirculation, and high TAWSS (~2.45 Pa) and PI (~0.99). Increasing length to 5 and 7 mm flattened the plaque shape, promoting flow stability and reducing TAWSS and PI. At 10 mm, an anomalous increase in TAWSS and PI occurred due to entrance-length effects causing turbulence, while at 12 mm, fully developed laminar flow reemerged, lowering stress and pulsatility again.
+This demonstrates that rupture risk depends not only on stenosis severity but also on plaque length and flow dynamics, supporting improved stroke risk stratification and patient-specific treatment planning beyond simple stenosis measures.
+
+Keywords: Carotid artery, atherosclerosis, plaque length,Time-Averaged Wall Shear Stress (TAWSS), Pulsatility Index (PI), Computational Fluid Dynamics (CFD)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Praneel, Bhattacharya, Student, Indian Institute of Technology Guwahati
+Author 2: Subrata, Mukherjee, Technical Assistant, Heritage Institute of Technology
+Author 3: Abhyuday, Mallick, Assistant Professor, Heritage Institute of Technology
+
+Corresponding Author: Praneel (Bhattacharya)
+
+--- Presenter ---
+Praneel, Bhattacharya, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:53:39

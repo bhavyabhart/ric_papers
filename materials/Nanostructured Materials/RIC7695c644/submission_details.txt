@@ -1,0 +1,24 @@
+Application ID: RIC7695c644
+Title: Surface engineering of halide perovskite nanomaterials for enhanced stability and multifunctional applications
+Abstract: Halide perovskite nanomaterials show excellent optical and electronic properties, making them attractive for a wide range of technologies. However, their poor stability under light, moisture, and heat has limited their practical use. In this work, we focus on surface engineering as a strategy to overcome these challenges. By modifying the surface with suitable ligands and coatings, we are able to improve the structural stability, reduce surface defects, and tune the interaction of perovskites with their surroundings. These changes not only extend the lifetime of the nanomaterials but also enhance their performance in multiple applications. Our study highlights how surface modification provides a simple but powerful tool to unlock the full potential of halide perovskite nanomaterials.
+Keywords: Halide perovskite, Nanomaterials, Surface engineering
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pragalbh Kashyap, k.pragalbh@iitg.ac.in, PhD Scholar, IIT Guwahati
+Author 2: Dr. Saikat Bhaumik, s.bhaumik@iitg.ac.in, Assistant professor, IIT Guwahati
+
+Corresponding Author: Pragalbh Kashyap (k.pragalbh@iitg.ac.in)
+
+--- Presenter ---
+Pragalbh Kashyap, k.pragalbh@iitg.ac.in, PhD Scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:31:47

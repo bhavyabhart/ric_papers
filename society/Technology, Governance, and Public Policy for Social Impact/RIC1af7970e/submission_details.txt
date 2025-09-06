@@ -1,0 +1,29 @@
+Application ID: RIC1af7970e
+Title: Role of AI in Banking Operational Decision-Making: A Comparative Analysis of Selected Public and Private Sector Banks
+Abstract: Abstract—Purpose: With the advancement of latest technology, Artificial Intelligence (AI) is adopted rapidly by various financial sectors including banking to improve its operational efficiency which will ultimately help in enhancing decision making. Artificial intelligence plays a transformative role in shaping the modern banking industry. 
+Objectives: This study tries to assess and compare the level of awareness and perception of AI in public and private sector bank and also to analyse the impact of AI on operational efficiency and decision making in banks.
+Methodology: The methodology used for the study is exploratory, where 78 numbers of employees were selected as respondents to study the awareness and impact of AI services among the employees of selected public and private sector banks. The bank which is adopted for the study is State Bank of India, Punjab National Bank, ICICI Bank, HDFC Bank.
+Key Findings: AI helps in improving the services provided by the employees to their customers. AI contributes in increasing operational efficiency of banks which will ultimately facilitate in improving decision making for the bank. The study found that private sector banks are more advanced in adoption of AI services than public sector banks. Further, the findings also reveal that though AI services help in automating and providing personalized services, but it cannot fully eliminate the human expertise in banks.  The study also shows that credit risk management in private sector banks is more technologically advanced than public sector banks, whereas, public sector bank provides more personalized customer services than private sector bank. The study also identified that performance of banks as well as employees has significantly increased while adopting AI based services. Overall, this study provides optimum insights of adoption and utilization of AI services and also its implication for operational efficiency for shaping the future of banking services.
+
+
+Keywords: Artificial Intelligence (AI), Banking Operation, Employees Efficiency, Decision making, Customer Service
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: SUSHMITA PAUL, sushmita.paul@aus.ac.in, Full-Time Doctoral Fellow, Department of Commerce, Assam University
+Author 2: YARSO AWUNGSHI , a.s.yarso@aus.ac.in, Associate Professor, Department of Commerce, Assam University
+
+Corresponding Author: SUSHMITA PAUL (sushmita.paul@aus.ac.in)
+
+--- Presenter ---
+SUSHMITA PAUL, sushmita.paul@aus.ac.in, Full-Time Doctoral Fellow, Department of Commerce, Assam University
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 17:30:00

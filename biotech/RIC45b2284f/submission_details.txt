@@ -1,0 +1,21 @@
+Application ID: RIC45b2284f
+Title: A Fluorescent CRISPR-Cas12a Biosensor: A New Platform for the detection of AMR genes
+Abstract: Antibiotics revolutionised medicine in the 1940s, but antibiotic-resistant bacteria now pose a global crisis. Current antimicrobial resistance (AMR) detection methods are slow and lack specificity. This study developed a CRISPR-Cas12a-based fluorescent biosensor to detect the sul1 AMR gene in Escherichia coli, which confers sulfonamide resistance. The system uses programmable crRNA specificity and Cas12a collateral cleavage activity to detect target DNA. Upon recognition, the ribonucleoprotein complex cleaves a fluorescent reporter, generating a detectable signal. The assay operates at 37°C, produces results within 30 minutes, and shows excellent specificity with minimal background fluorescence.
+Keywords: CRISPR-Cas12a, antimicrobial resistance (AMR), sul1,  Escherichia coli, fluorescent reporter
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Aman Paul, amanpaul21@iitg.ac.in, Research Scholar (Chemical Engineering Department),  Indian Institute of Technology, Guwahati, Assam, India
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+Author 5: None, None, None, None
+Author 6: None, None, None, None
+
+--- Presenter ---
+Aman Paul, amanpaul21@iitg.ac.in, Research Scholar (Chemical Engineering Department),  Indian Institute of Technology, Guwahati, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 05:42:02

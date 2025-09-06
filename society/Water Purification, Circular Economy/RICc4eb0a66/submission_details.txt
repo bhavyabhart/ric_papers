@@ -1,0 +1,34 @@
+Application ID: RICc4eb0a66
+Title: A Versatile and Scalable Multifunctional Membrane for Comprehensive Environmental Cleanup 
+Abstract: Environmental pollutants such as micro- and nanoplastics, oil spills, synthetic dyes, and toxic metal ions are increasing globally, posing severe risks to ecological balance and human health. Micro- and nanoplastics in particular accumulate in aquatic systems, creating long-term environmental hazards. Addressing this challenge requires advanced materials capable of removing multiple pollutant classes in a single step. In this work, we report the development of a multifunctional cellulose acetate (CA)-based membrane with broad-spectrum remediation capabilities.
+
+The membrane is fabricated via phase inversion, where CA is dissolved in N,N-dimethylformamide (DMF) and precipitated in water as a non-solvent. By carefully regulating solvent–non-solvent exchange, the porosity of the resulting structure is tuned to optimize adsorption and filtration efficiency. To further enhance performance, the CA membrane is functionalized with tannic acid, chitosan, and activated charcoal. Each additive imparts distinct yet complementary functionalities: chitosan provides positive charges and biocompatibility, enabling electrostatic interactions with negatively charged pollutants; tannic acid introduces abundant phenolic groups for chelation of toxic metal ions and hydrogen bonding with dyes and organics; activated charcoal contributes high surface area and surface chemistry, facilitating hydrophobic adsorption of oil droplets and synthetic dyes.
+
+The synergistic incorporation of these components provides multiple reactive and adsorptive sites, significantly extending the membrane’s remediation scope. As a result, the membrane is capable of simultaneously capturing micro- and nanoplastics, separating oil droplets, adsorbing synthetic dyes, and chelating toxic metal ions. Importantly, this approach avoids reliance on expensive or harmful fabrication methods while utilizing cellulose acetate, a low-cost and abundant biopolymer, ensuring scalability and sustainability.
+
+Overall, this study demonstrates a simple yet effective strategy for creating multifunctional membranes. By combining natural polymers, polyphenols, and high-surface-area carbon materials in a CA framework, we present a cost-effective and sustainable platform for next-generation water purification and comprehensive environmental remediation.
+Keywords: Micro nanoplastics, Cellulose acetate membrane, Filteration
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Mohammad Najmus Saquib, mohd.saquib@iitg.ac.in, Student, IIT Guwahati
+Author 2: Arijit Mohanta, m.arijit@iitg.ac.in, Student, IIT GUWAHATI
+Author 3: Saurabh Dubey, saurabh.dubey@iitg.ac.in, Student, IIT GUWAHATI
+Author 4: Sachin Kumar Sharma, sachin.ks@iitg.ac.in, Student, IIT GUWAHATI
+Author 5: Srijita De, d.srijita@iitg.ac.in, Student, IIT GUWAHATI
+Author 6: Dipankar Bandyopadhyay, dipban@iitg.ac.in, Professor, IIT GUWAHATI
+
+Corresponding Author: Dipankar Bandyopadhyay (dipban@iitg.ac.in)
+
+--- Presenter ---
+Mohammad Najmus Saquib, mohd.saquib@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:26:01

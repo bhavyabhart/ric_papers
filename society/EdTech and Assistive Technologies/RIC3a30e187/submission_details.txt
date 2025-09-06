@@ -1,0 +1,26 @@
+Application ID: RIC3a30e187
+Title: Vāṇī the Voice from Watch: A Wearable AAC Ecosystem for Neurodiverse Children 
+Abstract: Neurodiverse nonverbal (NNV) and minimally verbal (NMV) children often rely on Augmentative and Alternative Communication (AAC) systems to express needs and emotions. However, many high-tech AAC devices face abandonment due to bulky design, high cost, limited cultural adaptability, lack of real-time responsiveness, and caregiver dependence. Existing solutions are primarily suited for structured, supervised settings, leaving children vulnerable in dynamic, unsupervised environments such as public spaces or transitions between caregivers. This work presents Vāṇī, a wearable AAC ecosystem designed through iterative, multi-user-centric co-design involving children, caregivers, therapists, and educators. Combining contextual inquiries, field observations, and participatory prototyping, Vāṇī integrates a wristwatch with tactile buttons, pictorial menus, and gesture-based shortcuts for rapid communication. A connected mobile application enables real-time caregiver alerts, ensuring safety and autonomy while reducing response delays. Field testing at Shishu Sarothi rehabilitation center yielded positive feedback. Children benefited from tactile simplicity, multimodal feedback (visual, auditory, haptic), and lightweight, child-friendly aesthetics. Caregivers valued contextual awareness features and real-time notifications, which extended communication beyond immediate proximity and reduced supervision demands.
+By embedding AAC within a wearable, connected ecosystem, Vāṇī redefines communication aids as socio-technical systems fostering independence, inclusivity, and caregiver confidence. This work informs future wearable AAC designs, participatory development approaches, and broader HCI engagement with neurodiverse populations.
+Keywords: Augmentative and Alternative Communication (AAC), Wearable AAC, Neurodiverse children, Assistive technology, Real-time communication, Co-design, Human–Computer Interaction (HCI)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Anish Karan, karananish98@gmail.com, Student, Indian Institute of Technology Guwahati
+Author 2: Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, Indian Institute of Technology Guwahati
+Author 3: Shakuntala Acharya, shakuntala.a@iitg.ac.in, Asst Prof, Indian Institute of Technology Guwahati
+
+Corresponding Author: Anish Karan (karananish98@gmail.com)
+
+--- Presenter ---
+Anish Karan, karananish98@gmail.com, Student, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:29:29

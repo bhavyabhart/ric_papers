@@ -1,0 +1,25 @@
+Application ID: RICa75daa42
+Title: Understanding Spending Behaviour in the Age of Digital Payments: A Systematic Literature Review and Future Agenda
+Abstract: The rapid adoption of digital payment has changed the way individuals conduct transactions. From credit cards to e-wallets, these technologies have not only enhanced convenience and efficiency but have also affected spending behaviours. Existing literature shows mixed findings on how digital payment affects spending behaviour. There are studies that focus on perceived spending behaviours and others that measure actual spending behaviour using transaction-level data. However, there are limited studies that synthesize the literature on digital payment and spending behaviour. Hence, the current paper intends to contribute to this gap using a TCCM (theory-context-method-characteristics) (Paul & Criado, 2020) framework to systematically review (SPAR-4-SLR) and analyse the existing body of literature. A total of 56 papers were selected from the Web of Science and Scopus databases after applying inclusion and exclusion criteria. The findings of the paper revealed that behavioural theories dominate over technology adoption theories in the literature to analyse the effect of digital payment on spending. Further, the methodological dominance of self-reported surveys over transaction-based or experimental studies has been seen in papers. The paper reveals thematic insights along with antecedents, moderators, mediators, and outcomes of existing literature. A future research agenda on the lines of the TCCM framework has been suggested. Theoretical and practical implications were highlighted in the paper for policymakers, researchers, and businesses.  
+
+Keywords:  Digital Payment, Spending behaviour, SPAR-4-SLR, TCCM, buying behaviour
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Shweta Gwalani, 2023rhs9525@mnit.ac.in, Research Scholar ,  Department of Humanities and Social Sciences, Malaviya National Institute of Technology Jaipur 
+Author 2: None, None, None, None
+
+Corresponding Author: Shweta Gwalani (2023rhs9525@mnit.ac.in)
+
+--- Presenter ---
+Shweta Gwalani, 2023rhs9525@mnit.ac.in, Research Scholar ,  Department of Humanities and Social Sciences, Malaviya National Institute of Technology Jaipur 
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 13:13:35

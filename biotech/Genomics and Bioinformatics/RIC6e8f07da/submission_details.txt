@@ -1,0 +1,18 @@
+Application ID: RIC6e8f07da
+Title: Molecular Mechanisms Underlying the Therapeutic Effects of Amalaki Rasayana: A Network Pharmacology Perspective
+Abstract: Amalaki Rasayana (AR) is a Ayurvedic formulation derived from the fruits of Phyllanthus emblica (Indian gooseberry). 18 metabolites of AR collectively target 40 protein targets. Among these, six targets- ACADM, COX4I1, COX6B1, HBB, MYH14, and SLC25A emerge as critical pharmacological co-targets, having significant roles in overall cardiac function and metabolic processes. Further topological analysis of the PPI network identified key hub proteins (COX5B, PPARG, PPARA), alongside non-hub yet critical proteins such as MTR, PTGS2, PTGS1, CA1, GMPR, ATIC, and CA3. The network pharmacology analysis reveals a robust synergistic interaction among AR metabolites at multiple levels, spanning metabolites, protein targets,
+Keywords: Network Pharmacology, Ayurveda, Phytochemicals, Metabolites
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Naveen Kumar, naveen6014@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Corresponding Author: Naveen Kumar (naveen6014@iitg.ac.in)
+
+--- Presenter ---
+Naveen Kumar, naveen6014@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 17:38:26

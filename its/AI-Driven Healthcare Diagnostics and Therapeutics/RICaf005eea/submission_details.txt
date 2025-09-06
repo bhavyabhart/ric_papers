@@ -1,0 +1,18 @@
+Application ID: RICaf005eea
+Title: Evidence of Neuronal Dysregulation in Alzheimer’s Disease using Dendritic Learning
+Abstract: In this article, we investigate the differential Hebbian learning rule known as the Input-Correlations (ICO) learning [1-2] in the time-series analysis of EEG signals of patients suffering from Alzheimer’s Disease (ALD). We are particularly concentrating on the frontal region of the brain, since it plays a crucial role in higher level cognitive functions such as decision-making, movement and speech. In our analysis, we observed that the EEG signal of ALD patients exhibit monotonous long-term depression and this neuronal dysregulation is exactly what could be attributed to in the diagnosis of ALD patients.
+Keywords: Differential Hebbian Learning, Computational Neuroscience, Alzheimer's disease
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Jyoti Prasad Deka, jyotiprdeka@gmail.com, Assistant Professor, Department of Physics, Assam Engineering College
+
+Corresponding Author: Jyoti Prasad Deka (jyotiprdeka@gmail.com)
+
+--- Presenter ---
+Jyoti Prasad Deka, jyotiprdeka@gmail.com, Assistant Professor, Department of Physics, Assam Engineering College
+
+Mode of Presentation: oral
+Submitted At: 2025-08-12T18:32:09.825592

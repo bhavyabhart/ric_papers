@@ -1,0 +1,23 @@
+Application ID: RICe911f9a0
+Title: Testing by Kamal
+Abstract: This is noly for testing purpose please ignore or delete this.
+Keywords: ABC
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Kamal, kkamal@iitg.ac.in, Student, IITG
+
+Corresponding Author: Kamal (kkamal@iitg.ac.in)
+
+--- Presenter ---
+Kamal, kkamal@iitg.ac.in, Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-08-15T08:05:18.679488

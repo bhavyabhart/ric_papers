@@ -1,0 +1,32 @@
+Application ID: RIC8464031c
+Title: Peptide-based Hydrogel for the Bioremediation of Water Pollutants
+Abstract: The bioremediation of toxic dyes and heavy metals has emerged as a persistent challenge in recent years, owing to the growing scarcity of freshwater resources[1, 2]. Developing safe, cost-effective, and eco-friendly adsorbents is therefore of significant importance[3]. In this study, we report the rational design of peptide-based hydrogels as efficient adsorbents for water purification. The hydrogels were extensively characterized by using several analytical techniques. Circular Dichroism (CD) spectroscopy confirmed the peptide secondary structure, while rheological studies demonstrated their mechanical stability. Morphological features were examined using Field-Emission Scanning Electron Microscopy (FE-SEM), Field-Emission Transmission Electron Microscopy (FE-TEM), and Atomic Force Microscopy (AFM). The adsorption efficiency of the hydrogels toward different dyes and heavy metals was systematically evaluated, with UV–Vis Spectroscopy and Atomic Emission Spectroscopy (AES), revealing high removal efficiency influenced by pollutant concentration. Furthermore, cell viability assays confirmed their biocompatibility, highlighting the potential of peptide hydrogels as sustainable and environmentally friendly biomaterials for wastewater treatment.
+
+References
+1. 	Mondal B, Bairagi D, Nandi N, et al (2020) Peptide-Based Gel in Environmental Remediation: Removal of Toxic Organic Dyes and Hazardous Pb2+ and Cd2+ Ions from Wastewater and Oil Spill Recovery. Langmuir 36:12942–12953. 
+2. 	Fortunato A, Mba M (2022) A peptide-based hydrogel for adsorption of dyes and pharmaceuticals in water remediation. Gels 8:672
+3. 	Lin J, Ye W, Xie M, et al (2023) Environmental impacts and remediation of dye-containing wastewater. Nature Reviews Earth & Environment 4:785–803
+
+
+Keywords: Peptide, Hydrogel, Bioremediation, Water pollutant, Sustainable method, Adsorption, Biocompatible
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Kalpana Kumari, k.kalpana@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 2: Dikshita Hazarika, d.hazarika@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+Author 3: Vibin Ramakrishnan, vibin@iitg.ac.in, Professor, Indian Institute of Technology Guwahati
+
+Corresponding Author: Kalpana Kumari (k.kalpana@iitg.ac.in)
+
+--- Presenter ---
+Dikshita Hazarika, d.hazarika@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 13:33:23

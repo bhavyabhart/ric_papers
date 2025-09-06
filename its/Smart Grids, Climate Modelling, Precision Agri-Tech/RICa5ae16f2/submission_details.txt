@@ -1,0 +1,20 @@
+Application ID: RICa5ae16f2
+Title: Thermal and Velocity Measurements in Laboratory Set-up for Earth’s Outer Core
+Abstract: The Earth’s outer core, composed of molten iron and nickel, drives the geodynamo through thermal convection and rotation, but its inaccessibility necessitates laboratory analogues. This study proposes a rotating annular tank experiment to investigate heat flux, temperature distribution, and velocity fields under planetary-like conditions. Embedded thermal sensors will measure temperature, while Particle Image Velocimetry (PIV) will capture internal flow dynamics. The setup integrates controlled heating and cooling to simulate convection patterns relevant to geodynamo studies. The outcomes aim to provide high-resolution experimental data for validating convection models and advancing the understanding of planetary core dynamics.
+Keywords: Outer core, thermal convection, rotating annulus, heat flux, Particle Image Velocimetry, geodynamo, velocity field
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Suraj Kumar, 24mt0468@iitism.ac.in, Student, Indian Institute of Technology (ISM), Dhanbad
+Author 2: Swarandeep Sahoo, swarandeep@iitism.ac.in, Assistant Professor, Indian Institute of Technology (ISM), Dhanbad
+Author 3: Susil Kumar Nayak, 23dr0332@iitism.ac.in, Researcher, Indian Institute of Technology (ISM), Dhanbad
+
+Corresponding Author: Swarandeep Sahoo (swarandeep@iitism.ac.in)
+
+--- Presenter ---
+Suraj Kumar, 24mt0468@iitism.ac.in, Student, Indian Institute of Technology (ISM), Dhanbad
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 17:41:35

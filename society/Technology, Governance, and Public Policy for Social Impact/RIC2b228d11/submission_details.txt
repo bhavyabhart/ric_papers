@@ -1,0 +1,32 @@
+Application ID: RIC2b228d11
+Title: Nutrition Sensitive Value Chain for Smallholder Farmers
+Abstract: Introduction
+The second Sustainable Development Goal (SDG 2) aims to eradicate hunger and malnutrition by 2030. While global food insecurity has declined slightly, 512 million people are projected to remain hungry by 2030 (FAO et al., 2025). In developing countries, the need for food and livelihood assistance continues to rise, particularly in rural areas. Despite being a major agricultural producer, India struggles with stagnation in achieving zero hunger (Sustainable Development Report, 2025). Achieving SDG 2 requires not only more food but also affordable, diverse, and sustainable diets.
+Food systems, shaped by food value chains, are central to this transformation. Conventional value chains focus mainly on market participation and income generation, while their potential for improving nutrition has been underutilized. Nutrition-sensitive value chain (NSVC) approaches address underlying causes of malnutrition by improving the availability, affordability, acceptability, and quality of food. Unlike short-term solutions such as supplementation, NSVC emphasizes long-term, sustainable improvements.
+Conceptual Framework
+NSVC links nutrition problems in target populations to supply or demand constraints within the chain. It identifies opportunities to enhance food availability and dietary diversity while addressing both demand and supply barriers. Traditional VC analyses are of single commodities, but NSVC can adopt a multi-chain perspective to reflect actual consumer diets. Aligning nutrition goals with business incentives is also key.
+Strategies include increasing the supply of nutritious foods through upgrading practices, preserving nutrition by reducing losses, and stimulating demand via awareness campaigns. These interventions can improve diet quality directly (on-farm consumption) and indirectly (via increased income and market access). However, trade-offs exist; higher incomes may not automatically improve diets, and focusing on cash crops may reduce on-farm diversity. Hence, NSVC should integrate nutrition education and behaviour change alongside economic strategies.
+Conclusion
+The NSVC framework connects food systems to dietary outcomes, showing potential for achieving food security.
+
+Keywords: Nutrition sensitive, value chain, food security, food system, nutrition
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Pankhi Goswami, pankhi.goswami@iitg.ac.in, PhD Reasearch Scholar, 1st year , SART, IITG
+Author 2: Dr. Sagar Surendra Deshmukh, sagarsd@iitg.ac.in, Assistant Professor , SART, IITG
+
+Corresponding Author: Pankhi Goswami (pankhi.goswami@iitg.ac.in)
+
+--- Presenter ---
+Pankhi Goswami, pankhi.goswami@iitg.ac.in, PhD Reasearch Scholar, 1st year , SART, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 05:19:55

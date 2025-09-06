@@ -1,0 +1,19 @@
+Application ID: RIC0c0b0861
+Title: Integrating Bamboo Bioethanol and Carbon Capture for a Low-Carbon Future: A Case Study from Assam
+Abstract: Bamboo, a fast-growing and locally abundant lignocellulosic resource in Assam, offers a dual opportunity for sustainable energy production and climate change mitigation through carbon sequestration. This paper explores an integrated 'grow-convert-capture' framework that links bamboo cultivation with the Numaligarh bamboo-based second-generation (2G) bioethanol refinery and associated carbon capture pathways. Empirical studies in Northeast India report wide variability in bamboo carbon storage.By combining geospatial mapping of bamboo resources, field-based carbon accounting, and consequential life-cycle assessment, the study evaluates net greenhouse gas benefits derived from in-situ carbon sequestration, fossil fuel displacement through bioethanol, and substitution credits from co-products and captured CO₂.
+Keywords: Bamboo, Bioethanol, Carbon Sequestration, Assam, Low-Carbon Technology
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: JAGRABRAT HAZARIKA , jagrabrat.hazarika.amj24@aau.ac.in, Student , Assam Agricultural University, Jorhat-13 
+Author 2: Sukanya Sarmah Tamuly , sukanya.tamuly.ca@aau.ac.in, Student , Assam Agricultural University Jorhat-13 
+
+Corresponding Author: JAGRABRAT HAZARIKA  (jagrabrat.hazarika.amj24@aau.ac.in)
+
+--- Presenter ---
+JAGRABRAT HAZARIKA , jagrabrat.hazarika.amj24@aau.ac.in, Student , Assam Agricultural University, Jorhat-13 
+
+Mode of Presentation: poster
+Submitted At: 2025-09-03 06:31:52

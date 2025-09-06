@@ -1,0 +1,23 @@
+Application ID: RIC6d805962
+Title: Electromagnetic aircraft launching system based on Linear Induction Motor for High-performance applications
+Abstract: The evolution of launching technologies has reached a critical juncture, as traditional fuel-based methods struggle to meet the increasing demands for higher projectile velocities and specific thrust capabilities. In this context, linear electromagnetic launchers emerge as a promising alternative, offering significant advantages such as reduced costs, simplified equipment, and the ability to propel objects rapidly using electromagnetic forces. Among various EMAL topologies, Linear Induction Motors (LIMs), particularly stationary long-primary Double-sided LIMs (DSLIMs), have emerged as an attractive option due to their high force density, lightweight secondary sheets, and elimination of sliding contacts. This technology finds applications across various sectors, including national defence, aerospace, traffic, and space exploration, including the launch of unmanned vehicles, tactical missiles, torpedoes, and aircraft, because of its inherent benefits, including a simple structure, recyclability, and controllability.
+Keywords: Electromagnetic launch (EML), Linear Induction Motor (LIM), Finite element method (FEM), Double-Sided LIM (DSLIM), thrust optimization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: ANANT KUMAR, anantkumar.rs.eee21@itbhu.ac.in, Research Scholar, IIT BHU
+
+Corresponding Author: ANANT KUMAR (anantkumar.rs.eee21@itbhu.ac.in)
+
+--- Presenter ---
+ANANT KUMAR, anantkumar.rs.eee21@itbhu.ac.in, Research Scholar, IIT BHU
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 19:20:50

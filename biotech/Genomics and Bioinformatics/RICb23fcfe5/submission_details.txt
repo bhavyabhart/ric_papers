@@ -1,0 +1,19 @@
+Application ID: RICb23fcfe5
+Title: In Silico Characterization of Secretory Clusterin Mutations: Structural and Functional Insights into Cancer Pathogenesis
+Abstract: Clusterin (CLU) is a secreted heterodimeric glycoprotein expressed in several tissues and biological fluids, and is increasingly recognized for its roles in apoptosis regulation, cancer progression, and therapeutic resistance. Translated as a 449 amino acid precursor with a 22-amino acid signal peptide, CLU undergoes post-translational processing including disulfide bond formation and N-glycosylation to form a mature, antiparallel heterodimer that functions as a molecular chaperone. Despite its biological significance, the pathogenic potential of CLU mutations in cancer remains poorly defined. In this study, we systematically investigated 18 missense mutations in CLU retrieved from the cBioPortal cancer genomics database. 
+Keywords: Clusterin, mutations, cancer genomics, in silico analysis, protein stability, pathogenicity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Himanshu Dutta, himanshudutta64@gmail.com, PhD Research Scholar, Tezpur University
+Author 2: Venkata Satish Kumar Mattaparthi, mvenkatasatishkumar@gmail.com, Professor, Tezpur University
+
+Corresponding Author: Venkata Satish Kumar Mattaparthi (mvenkatasatishkumar@gmail.com)
+
+--- Presenter ---
+Himanshu Dutta, himanshudutta64@gmail.com, PhD Research Scholar, Tezpur University
+
+Mode of Presentation: poster
+Submitted At: 2025-08-29 07:31:19

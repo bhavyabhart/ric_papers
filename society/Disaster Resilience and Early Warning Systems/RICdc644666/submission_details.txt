@@ -1,0 +1,24 @@
+Application ID: RICdc644666
+Title: Parametric study on RC T-beam bridge under most severe Load and Loading combination for different seismic regions.
+Abstract: Bridge structures plays a major role in increasing connectivity and promoting socio-economic growth, especially in rural areas. T-beam bridge is most commonly used because of its structural integrity and cost effectiveness. The seismic performance, however, differs greatly depending on the seismic region in which it is located. This study focuses on the different design parameters of a T-beam bridge under different seismic zones of India, designed as per the Indian standard. To ensure accuracy and to highlight the variation between analytical and computational approaches finite element software is used.  The responses of various components of bridge under various seismic conditions from zone II to zone V are evaluated and compared. The outcomes of this research will provide valuable insights to optimize bridge design in various seismic regions and comparative assessment of cost effectiveness.
+Keywords: T-beam bridge, finite element analysis, bridge engineering, Seismic zones of India, seismic design.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Dr. Govardhan Bhat, gov.ce@nitrr.ac.in, Associate Professor, NIT Raipur
+Author 2: Ashish Kumar Chandra, akchandra002.mtech2024@civil.nitrr.ac.in, M.Tech Student, NIT Raipur
+
+Corresponding Author: Dr. Govardhan Bhat (gov.ce@nitrr.ac.in)
+
+--- Presenter ---
+Ashish Kumar Chandra, akchandra002.mtech2024@civil.nitrr.ac.in, M.Tech Student, NIT Raipur
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 10:48:03

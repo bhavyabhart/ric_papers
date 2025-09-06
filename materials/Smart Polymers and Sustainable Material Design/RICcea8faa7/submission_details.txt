@@ -1,0 +1,22 @@
+Application ID: RICcea8faa7
+Title: Mechanically Responsive Organic-Inorganic Hybrid as Advanced Delivery Vehicle for Targeted Cancer Treatment
+Abstract: Clinical oncology grapples with daunting challenge therapy defiance in tumors evolves rapidly, undermining treatment efficacy. Chemotherapy, while inducing specific cancer cell death, often falls short due to intrinsic cellular defences. This underscores the urgent need for precision and controlled therapeutic strategies. A breakthrough emerges in tumor targeted drug delivery through interlamellar surface modification of hydroxyl groups in pristine Li-Al-based layered double hydroxide (LDH). Grafting polyurethane (PU/P) onto LDH enhances its mechanical integrity, achieving an extraordinary elongation at break of 1230%. This exceptional flexibility enables the material to withstand substantial deformation, ensuring adaptability within dynamic physiological environments - critical for injectable and implantable drug carriers navigating complex biological structures. Engineered for optimal therapeutic interaction, these fully biodegradable nanohybrids facilitate sustained doxorubicin (Dox) release. The polyurethane prepolymer graft fine-tunes the hydrophilic hydrophobic balance, orchestrating synchronized drug delivery. First principle density functional theory (DFT) analyses reveal intricate molecular interactions between the nanohybrid and Dox, reinforcing its potential as an advanced drug carrier. In vitro and in vivo studies, particularly in luciferase - expressing melanoma-bearing mice, demonstrate remarkable biocompatibility and synergistic anticancer efficacy. Furthermore, an injectable hydrogel beneath the tumor site mitigates chemotherapy’s toxic side effects by precisely regulating drug release. This pioneering nanohybrid heralds a new era in multifunctional nanomedicine, offering enhanced precision, stability, and patient compatibility, transforming the landscape of next generation cancer therapies. 
+Keywords: Nanocomposite, Mechanical Stability, DFT, Controlled Drug Release, Cancer Treatment
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1002/adhm.202500738
+
+--- Authors ---
+Author 1: Dr. Swapan Maity, swapanmaity.rs.mst19@itbhu.ac.in, Research Associate, SMST, IIT(BHU)
+Author 2: Souvik Chowdhury, souvikchowdhury.rs.mst23@itbhu.ac.in, Research Scholar, SMST, IIT(BHU)
+Author 3: Dipesh Kumar Dubey, dipeshkumardubey.mst20@itbhu.ac.in, Student, SMST, IIT(BHU)
+Author 4: Prof. Pralay Maiti, pmaiti.mst@itbhu.ac.in, Professor, SMST, IIT(BHU)
+
+Corresponding Author: Prof. Pralay Maiti (pmaiti.mst@itbhu.ac.in)
+
+--- Presenter ---
+Dr. Swapan Maity, swapanmaity.rs.mst19@itbhu.ac.in, Research Associate, SMST, IIT(BHU)
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 16:35:09

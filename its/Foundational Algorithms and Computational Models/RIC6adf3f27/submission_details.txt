@@ -1,0 +1,27 @@
+Application ID: RIC6adf3f27
+Title:  Comparative Evaluation of Separate and Shared Machine Learning Models for Predicting Thermophysical Properties of Organic Compounds
+Abstract: Accurate prediction of thermophysical properties of organic compounds is critical for advancing chemical process design, material development, and sustainability-driven applications. In this work, we present a machine learning framework that compares two modelling strategies—separate models, trained individually for each property, and a shared multi-target model, trained jointly across multiple properties. Molecular features were derived from SMILES representations of compounds and pre-processed using standard scaling and label encoding. Two machine learning models were then constructed: (i) separate regressors for each property (Density, Heat of vaporisation, and Enthalpy of mixing), and (ii) a shared multi-output regressor trained on all properties simultaneously. Model performance was assessed using the coefficient of determination (R²) and root mean squared error (RMSE).
+Results indicate that the shared model slightly outperformed the separate models for Density and Enthalpy of mixing, with marginal improvements in both R² (0.684 vs. 0.683 and 0.423 vs. 0.420, respectively) and RMSE (0.055 vs. 0.055 and 0.759 vs. 0.761, respectively). Conversely, for Heat of vaporisation, the separate model demonstrated superior predictive accuracy (R² = 0.896, RMSE = 0.832) compared to the shared approach (R² = 0.896, RMSE = 0.834). These findings suggest that while shared models offer advantages for properties with higher correlation or overlapping feature dependencies, separate models may remain more effective for properties governed by distinct molecular interactions.
+The comparative study highlights the trade-off between generalisation and specialisation in machine learning models for chemical property prediction. By establishing a systematic benchmarking framework, this work provides valuable insights for selecting optimal modelling strategies tailored to specific thermophysical properties. Such approaches have significant implications for accelerating computational chemistry pipelines and enabling data-driven design in chemical engineering and materials science.
+
+Keywords: Density, Enthalpy of mixing, Heat of vaporization, Machine learning, Thermophysical property prediction
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sauradeep Bhattacharjee, s.bhattacharjee@iitg.ac.in, Research Scholar, Indian Institute of Technology, Guwahati
+Author 2: Dr. Pallab Ghosh, pallabg.iitg.ac.in, Professor, Indian Institute of Technology, Guwahati
+
+Corresponding Author: Sauradeep Bhattacharjee (s.bhattacharjee@iitg.ac.in)
+
+--- Presenter ---
+Sauradeep Bhattacharjee, s.bhattacharjee@iitg.ac.in, Research Scholar, Indian Institute of Technology, Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 14:32:57

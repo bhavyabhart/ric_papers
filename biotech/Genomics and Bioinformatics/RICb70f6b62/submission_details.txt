@@ -1,0 +1,20 @@
+Application ID: RICb70f6b62
+Title: Prevalence of Biliary atresia related single nucleotide polymorphisms in Indian population cohort
+Abstract: Biliary Atresia is a significant contributor to neonatal cholestasis due to the obliteration of extrahepatic bile ducts. If untreated, it can lead to cirrhosis, underscoring the importance of early diagnosis. This study investigates the prevalence of BA-related SNPs within the Indian population. A meta-analysis of existing GWAS studies was conducted to assess the frequency of these SNPs among Indians. SNPs associated with Biliary Atresia were sourced from the GWAS Catalogue and analyzed against Indian Genome data for potential risk factors. This research is ongoing, and results are forthcoming.
+Keywords: Biliary atresia, GWAS, Indian genome, SNP
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: SAYADRI SEN, s.sayadri@iitg.ac.in, M. Tech, BSBE
+Author 2: NABANITA ROY, roynita@rnd.iitg.ac.in, Post Doctoral Fellow, BSBE
+Author 3: KAPISH GUPTA, kapgupta@iitg.ac.in, Assistant Professor, BSBE
+
+Corresponding Author: KAPISH GUPTA (kapgupta@iitg.ac.in)
+
+--- Presenter ---
+SAYADRI SEN, s.sayadri@iitg.ac.in, M. Tech, BSBE
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 11:06:42

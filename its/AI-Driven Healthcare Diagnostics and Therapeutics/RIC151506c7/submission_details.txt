@@ -1,0 +1,25 @@
+Application ID: RIC151506c7
+Title: Synergistic Fusion of Multi-Scale Convolutions and Contextual Refinement for Robust Skin Cancer Classification 
+Abstract: The early and accurate diagnosis of skin cancer is critical for improving patient prognosis, yet automated classification from dermoscopic images remains a significant challenge due to the subtle inter-class similarities and high intra-class variations of skin lesions. While deep Convolutional Neural Networks (CNNs) excel at extracting hierarchical local features, they often struggle to capture the broader spatial context and long-range dependencies necessary for distinguishing complex cases. To address this limitation, we propose a novel and synergistic hybrid architecture that enhances a powerful convolutional backbone with a bespoke context-aware refinement module. Our core contribution is this module, which integrates three key principles: large-kernel depthwise convolutions to efficiently expand the model's receptive field, Global Response Normalization (GRN) to encourage feature competition and improve feature calibration, and an adaptive layer-scaling mechanism within the residual pathway. This adaptive scaling is crucial as it stabilizes gradient flow during training, which is particularly beneficial for medical imaging datasets that are often limited in size. Evaluated on the widely-recognized HAM10000 benchmark, our model demonstrates state-of-the-art performance in binary (malignant vs. benign) classification, achieving superior metrics in accuracy, AUC, and precision-recall balance compared to established baseline models. The proposed framework presents a robust, computationally efficient, and highly accurate solution, highlighting the significant potential of integrating context-aware mechanisms into modern CNNs to create valuable decision-support tools for clinical dermatology.
+Keywords: Deep Learning, Skin Cancer, Classification, Dermoscopic Imaging
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Nitin Yadav, nitin.yadav@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Guwahati, Assam, India
+Author 2: Bibek Goswami, b.goswami@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Guwahati, Assam, India
+Author 3: M.K. Bhuyan, mkb@iitg.ac.in, Professor, Indian Institute of Technology Guwahati, Guwahati, Assam, India
+
+Corresponding Author: Nitin Yadav (nitin.yadav@iitg.ac.in)
+
+--- Presenter ---
+Nitin Yadav, nitin.yadav@iitg.ac.in, Research Scholar, Indian Institute of Technology Guwahati, Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 17:32:44

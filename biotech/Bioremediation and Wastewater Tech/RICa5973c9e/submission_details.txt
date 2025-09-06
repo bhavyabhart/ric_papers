@@ -1,0 +1,26 @@
+Application ID: RICa5973c9e
+Title: Biological Remediation of Persistent Triphenylmethane Dyes by Neobacillus cucumis L03: Process Optimization through RSM and Pathway Elucidation
+Abstract: Untreated textile effluents release toxic triphenylmethane dyes, causing water pollution, ecological imbalance, health risks, and IARC Category 3 classification. Effluent samples from textile discharge and sewage treatment sites yielded microbial isolates screened for laccase activity and aniline degradation. The best isolate, Neobacillus cucumis L03, achieved the highest degradation and laccase initially. Through multi-response optimization, 97.65% degradation and 2.63 U/mL laccase activity at aniline concentration 94.015 mg/L, glucose 5.26 g/L, CuSO₄ 0.247 mM, and inoculum level 4.15%. Analytical techniques confirmed degradation and intermediates, establishing L03 as a novel, potent laccase producer for eco-friendly triphenylmethane dye removal and sustainable wastewater treatment.
+Keywords: Triphenylmethane dyes, Laccase, Multiresponse optimization, Characterization
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ajithkumar Veluchamy, v.ajithkumar@iitg.ac.in, PhD Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Jothika Jeyabalan, j.jothika@iitg.ac.in, PhD Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+Author 3: Dr. Selvaraju Narayanasamy, selva@iitg.ac.in, Associate Professor, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+Author 4: Dr. Ankur Verma, ankurv.che@iitbhu.ac.in, Associate Professor, Department of Chemical Engineering & Technology, Indian Institute of Technology (BHU), Varanasi, Uttar Pradesh, India
+
+Corresponding Author: Dr. Selvaraju Narayanasamy (selva@iitg.ac.in)
+
+--- Presenter ---
+Ajithkumar Veluchamy, v.ajithkumar@iitg.ac.in, PhD Research Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-19 07:17:59

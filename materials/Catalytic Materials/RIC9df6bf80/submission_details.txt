@@ -1,0 +1,25 @@
+Application ID: RIC9df6bf80
+Title: Ultrasensitive Electrochemical Sensors Based on V2O5 Nanostructures for Detection of Nitrite
+Abstract: The pollutants of emerging nature are major concerns of environmental scientists as their long-term health and environmental effects are mostly unknown. A huge amount of nitrite-based fertilizers is applied for accelerated agricultural productivity across the entire globe. The remnant nitrite residues pose a rising hazard to ecosystems and human health. The abundance of nitrite in the environment increases gradually over the period due to excessive fertilizer use, industrial discharge, and sewage effluents. According to the WHO, nitrite exposure at concentrations of 8.7-28.3 μM may result in fatal outcomes . The in-situ detection and determination of nitrite at its source could help understand the nature of exposure and its polluting effect in water, soil, and food. Developing a highly efficient in situ system for the detection and determination of nitrite is the need of the hour to control nitrite pollution in India and globally. Electrochemical sensors are considered promising for in-situ detection and determination of trace analytes such as nitrite, agriculture pesticides, pharmaceuticals, heavy metal ions, etc. They are merited with low-cost, easy sample preparation, low detection limit, and high sensitivity and selectivity towards the target analyte. Moreover, the modification of the electrode surface by using metal, metal oxide, and metal sulphide nanocatalysts such as AgNPs, V2O5, ZnO, Bi2S3, etc., could improve the performance of the electrochemical sensors by several folds. However, conventionally, nanomaterials synthesis is carried out in chemical-intensive processes and employs many environmentally hazardous chemicals and reagents. Herein, we report the green synthesis of V2O5 nanostructures using ascorbic acid as a reducing agent for electrochemical sensing of nitrite by the square wave voltammetry (SWV) technique. V2O5 nanostructures were immobilized onto the surface of the glassy carbon electrode (GCE), the anodic and cathodic peak currents increased by 58.4 and 27.8%, respectively, compared to the bare GCE.
+Keywords: Green synthesis, V2O5 nanostructures, Electrochemical nitrite detection, Square wave voltammetry, High sensitivity
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Chandra Bhan, bchandra@iitg.ac.in, PhD Research Scholar, Indian Institute of Technology Guwahati, Assam, India
+Author 2: Parag Shrivastava , parag.shrivastava@iitg.ac.in, M. Tech, Indian Institute of Technology Guwahati, Assam, India
+Author 3: Animes Kumar Golder, animes@iitg.ac.in, Professor, Indian Institute of Technology Guwahati, Assam, India
+
+Corresponding Author: Animes Kumar Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Parag Shrivastava , parag.shrivastava@iitg.ac.in, M. Tech, Indian Institute of Technology Guwahati, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 13:53:15

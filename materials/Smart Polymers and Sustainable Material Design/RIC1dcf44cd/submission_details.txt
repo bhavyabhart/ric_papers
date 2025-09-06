@@ -1,0 +1,24 @@
+Application ID: RIC1dcf44cd
+Title: Functionalized Poly(vinylidene fluoride) for Piezoelectric Nanogenerator: The Effect of Solvent and Unsaturation on Polar β-Phase
+Abstract: Dehydrohalogenated poly (vinylidene fluoride) (D-PVDF) has been developed as a super piezoelectric materials and utilized as a novel nanogenerator for energy harvesting. Through structural and morphological alterations, the distinct impacts of alkali concentration and solvent dependency on the electroactive phase have been thoroughly investigated. A single-step process in a specific solvent produced about 85% of the piezoelectric β-phase, with a d33 of 11 pC.N-1 unfilled polymer with no additional processing techniques. Using spectroscopic, thermal, and morphological studies, the cause of the electroactive phase—varying degrees of unsaturation—has been determined. This D-PVDF film is appropriate for device applications since it is tougher, ductile, and rigid by design. A very effective piezoelectric energy harvester has been created using this D-PVDF thin film. This device's ability to generate electrical power under mechanical stress over an extended period of time allows for accurate evaluation of its mechanical-to-electrical power conversion efficiency. With a maximum power density of 1218.8 μW/cm² under varying force and 289 μW/cm² under varied load resistance utilizing the finger tapping method, the manufactured device displays an extraordinarily high output voltage of 312 V. Its capacity to detect a human pulse is one of its primary features; it produces roughly 1.5 V at the wrist, 5 V at the left chest, and almost 0 V at the right chest. This manufactured device's remarkable charging capacity, which can reach about 4 V in just 50 s, is another noteworthy feature. Additionally, the underlying charge separation mechanism in the template system has been identified, providing insight into the remarkably high energy conversion efficiency of the device.
+Keywords: Dehydrohalogenated PVDF, Piezoelectricity, Energy harvesting devices, Heart pulse sensing
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.cej.2025.166521
+
+--- Authors ---
+Author 1: Alok Kumar, alokkumar.rs.mst23@itbhu.ac.in, PhD, IIT-BHU
+Author 2: Upakar Patel, upakarpatel.rs.mst23@itbhu.ac.in, PhD, IIT-BHU
+Author 3: Subham Sekhar Mandal, subhamsekharmandal.rs.mst21@itbhu.ac.in, PhD, IIT-BHU
+Author 4: Anupama Devi, anupamadevi.rs.mst23@itbhu.ac.in, PhD, IIT-BHU
+Author 5: Dipesh Dubey, dipeshkumardubey.mst20@itbhu.ac.in, PhD, IIT-BHU
+Author 6: Pralay Maiti, pmaiti.mst@itbhu.ac.in, Professor, IIT-BHU
+
+Corresponding Author: Pralay Maiti (pmaiti.mst@itbhu.ac.in)
+
+--- Presenter ---
+Alok Kumar, alokkumar.rs.mst23@itbhu.ac.in, PhD, IIT-BHU
+
+Mode of Presentation: poster
+Submitted At: 2025-08-19 11:51:01

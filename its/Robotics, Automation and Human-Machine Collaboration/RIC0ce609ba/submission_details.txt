@@ -1,0 +1,23 @@
+Application ID: RIC0ce609ba
+Title: Variational Optimization of Magnetic Field Profiles in Hall Thrusters Using a Lagrangian–Constraint Framework
+Abstract: The performance of Hall-effect thrusters is strongly influenced by the magnetic field topology, which governs electron confinement, ion acceleration, and power losses. While most optimization studies rely on numerical simulations, there remains a need for simplified analytical models that can provide physical insight and design scaling. In this work, we construct an analytical variational framework to optimize the axial magnetic field profile 𝐵 ( 𝑥 ) B(x) in a one-dimensional Hall thruster channel. Starting from continuity, momentum, and energy balance equations for electrons and ions, we introduce a Lagrangian functional that includes ionization, collisional, and wall loss terms, together with
+Keywords: Hall Thrusters, Electric Propulsion
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: Arnav Gupta, arnav.21mez0014@iitrpr.ac.in, Research Scholar, IIT ROPAR
+
+Corresponding Author: Arnav Gupta (arnav.21mez0014@iitrpr.ac.in)
+
+--- Presenter ---
+Arnav Gupta, arnav.21mez0014@iitrpr.ac.in, Research Scholar, IIT ROPAR
+
+Mode of Presentation: oral
+Submitted At: 2025-08-19 19:58:02

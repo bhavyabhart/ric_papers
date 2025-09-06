@@ -1,0 +1,24 @@
+Application ID: RICc72f8383
+Title: Waste Valorizing of Pisum sativum (green pea) pods: A green chemistry pathway for sustainable environmental remediation
+Abstract: The valorization of agricultural waste offers a promising strategy for addressing environmental pollution and resource scarcity, aligning with the principles of sustainable development and a circular economy. This study explores the innovative transformation of Pisum sativum (green pea) pods, an abundant agricultural byproduct, into an economical and eco-friendly biosorbent for addressing environmental contaminants. The biosorbent underwent a thorough characterization and was evaluated for its efficacy in simultaneously removing synthetic dyes, heavy metals, and pharmaceutical contaminants from synthetic water samples. Batch adsorption tests were conducted to determine the optimal removal efficiencies, considering various physicochemical factors such as dosage, pH, contact time, initial concentration, and temperature, along with their thermodynamics, kinetic, and isotherm model studies. The biosorbent demonstrated a significant capacity for water retention and reusability, indicating its potential applicability in practical wastewater treatment scenarios. This study presents a comprehensive approach to transforming waste into valuable resources by converting food processing byproducts into effective materials for environmental remediation. The integration of sustainable practices, resource recovery, and environmental management offers a systematic approach to address pressing ecological challenges. This study makes a notable contribution to global efforts in sustainable environmental management by promoting the reuse of agro-waste for water purification, in accordance with the United Nations Sustainable Development Goals (SDGs), particularly those aimed at clean water, sustainable industry, and responsible consumption.
+Keywords: Biosorbent, Lignocellulosic, Contaminants, Reusability, Sustainable Development Goals (SDGs)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sourav Maity, sourav92@rnd.iitg.ac.in, Institute Postdoctoral Fellow, Centre for the Environment, Indian Institute of Technology Guwahati
+Author 2: Animes Kr. Golder, animes@iitg.ac.in, Professor, Centre for the Environment, Indian Institute of Technology Guwahati
+
+Corresponding Author: Animes Kr. Golder (animes@iitg.ac.in)
+
+--- Presenter ---
+Sourav Maity, sourav92@rnd.iitg.ac.in, Institute Postdoctoral Fellow, Centre for the Environment, Indian Institute of Technology Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 12:10:18

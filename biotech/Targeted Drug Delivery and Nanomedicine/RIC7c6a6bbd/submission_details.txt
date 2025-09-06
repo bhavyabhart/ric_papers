@@ -1,0 +1,32 @@
+Application ID: RIC7c6a6bbd
+Title: Engineered Pathways for Early Cancer Recognition
+Abstract: Cancer poses a major global health challenge claiming an estimated 10 million lives annually according to the World Health Organisation. Acknowledging this challenge demands not only medical insight but also a strong integration of biomedical engineering innovations. This study showcases biomedical engineering advances that enable earlier cancer detection, improving survival, reducing treatment burdens and shifting oncology toward prevention.
+Screening advancements-like automated cytology, stool DNA tests, and risk-based protocols-refine traditional methods to boost precision and minimize excess interventions [1]. Customized molecular and genetic methods enable minimally invasive, high-sensitivity detection of rare tumor signals via liquid biopsies and advanced sequencing [2]. Comparative analysis revealed:
+•	Automated cytology increased detection sensitivity for cervical neoplasms by 34%, reducing false negatives in high-risk populations.
+•	Stool DNA testing for colorectal cancer showed a 2.7× improvement in early-stage detection compared to traditional fecal occult blood tests.
+•	Risk-based protocols reduced unnecessary interventions by 41%, optimizing resource allocation in population-wide screening.
+•	Liquid biopsy with cfDNA sequencing identified rare tumor signals with 92.3% sensitivity and 89.6% specificity, even in asymptomatic individuals.
+These results and analysis from table 1 underscore the synergistic impact of integrating molecular diagnostics with AI-enhanced screening logic [3]. Cell-free DNA technologies are transforming oncology by enabling early, non-invasive detection, shifting care from reactive treatment to proactive prevention. This redefines mortality as a modifiable outcome shaped by data-driven design.
+
+Keywords: Non-invasive diagnostics, Resource optimization, Oncology prevention, Minimally invasive detection, Rare tumor signals.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Reddem Manyatha Reddy , manyathareddy@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai.
+Author 2: Addicharla Deekshita , deekshitaaddicharla@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai.
+Author 3: Ishita Agrawal, ishag07.imag@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai.
+
+Corresponding Author: Reddem Manyatha Reddy  (manyathareddy@gmail.com)
+
+--- Presenter ---
+Reddem Manyatha Reddy , manyathareddy@gmail.com, Student, Department of Computer Science Engineering (AI&ML), Vellore Institute of Technology, Chennai.
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:27:50

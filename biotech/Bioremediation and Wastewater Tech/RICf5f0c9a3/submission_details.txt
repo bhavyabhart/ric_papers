@@ -1,0 +1,25 @@
+Application ID: RICf5f0c9a3
+Title: Artificial Neural Network Assisted Optimization of Methylene Blue Dye Removal using Activated Carbon from Indigenous Bamboo 
+Abstract: Textile effluents contribute extensively to global environmental pollution by contaminating soil, sediment, and surface water. Methylene Blue (MB) is a cationic dye widely used in textile, paper, and leather industries that is persistent, non-biodegradable, toxic, carcinogenic, and mutagenic, posing a serious threat to the environment and human health. Various physical, chemical, and biological techniques have been developed for removal of MB-containing effluents. Among them, adsorption using activated carbon is the most feasible method due to its simple design, low initial cost, flexibility, and high efficiency. Biomass-based activated carbon has gained attention due to renewable biomass source, eco-friendly, and cost-effective nature. This study explores two indigenous bamboo species from Manipur, India, for activated carbon synthesis, viz., Dendrocalamus flagellifer (Longwa) and Bambusa nana (Khokwa). Activation was done using acidic activating agents (H3PO4, H2SO4, and HNO3) at varying concentrations, impregnation ratios (raw material: acid), and carbonization at varying temperatures for optimum production. Batch adsorption experiments were conducted to evaluate the effects of initial dye concentration, pH strength, adsorbent dosage, contact time, and temperature. Adsorption isotherm (Langmuir and Fruendlich isotherm) and kinetics (Pseudo-first order, Pseudo-second order, and intra-particle diffusion model), and regeneration studies assessed recovery efficiency. ANN modeling predicted MB removal efficiency using five input parameters (pH, temperature, initial dye concentration, adsorbent dose, and contact time). The results showed optimum MB removal at pH 7 with 0.5N H3PO4 (1:1.5 ratio) activated carbon carbonized at 450°C. Dendrocalamus flagellifer derived AC exhibits higher adsorption efficiency than Bambusa nana. Adsorption followed pseudo-second order kinetics (R2 > 0.94) and fitted well to both Langmuir and Freundlich isotherms (R2 > 0.96), suggesting chemisorption and multilayer adsorption. BAC exhibits a maximum 97% MB removal and 51% desorption efficiency. Artificial Neural Network prediction showed good agreement with experimental data, confirming BAC as sustainable, cost-effective adsorbent for MB removal.
+Keywords: Wastewater, Methylene Blue, Bamboo, Activated Carbon, Isotherms, Kinetics, Desorption. ANN
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Kshetrimayum Kevin, kevinksh@nitmanipur.ac.in, Research Scholar, Department of Civil Engineering, National Institute of Technology, Manipur, India. 
+Author 2: Malvika Thangjam, thangjammalvika@gmail.com, Student, Department of Civil Engineering, National Institute of Technology, Manipur, India. 
+Author 3: Potsangbam Albino Kumar, albino@nitmanipur.ac.in, Professor, Department of Civil Engineering, National Institute of Technology, Manipur, India. 
+
+Corresponding Author: Kshetrimayum Kevin (kevinksh@nitmanipur.ac.in)
+
+--- Presenter ---
+Kshetrimayum Kevin, kevinksh@nitmanipur.ac.in, Research Scholar, Department of Civil Engineering, National Institute of Technology, Manipur, India. 
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 09:30:52

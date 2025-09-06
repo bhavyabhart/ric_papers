@@ -1,0 +1,19 @@
+Application ID: RICdda10975
+Title: Riboflavin linked graphene chitosan nanocomposite for topical wound infection therapy
+Abstract: Wound healing is a complex and regulated biological process where hypoxic conditions cause delays tissue repair and promote bacterial infection. While nanotechnology-based oxygen-releasing materials (ORMs) mitigate hypoxia by enhancing collagen synthesis, angiogenesis, and cell proliferation, conventional ORMs suffer from cytotoxicity, limited biodegradability, and oxidative damage. This study introduces flavins (riboflavin, FMN, FAD) as bio-derived ORM alternatives. Riboflavin (RF) act as a photosensitizer, generating controlled reactive oxygen species, while providing antimicrobial, antioxidant, and anti-inflammatory benefits. We engineered a nanocomposite combining RF with chitosan (CS) and graphene oxide (GO) for structural reinforcement. The synthesized nanocomposite was evaluated for wound healing activity.
+Keywords: Wound,  riboflavin, healing, antimicrobial
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Arpan Kotal, a.kotal@iitg.ac.in, Research Scholar, IIT Guwahati
+Author 2: Dr. Rajiv K Kar, rajivkar@iitg.ac.in, Assistant Professor, IIT Guwahati
+
+Corresponding Author: Dr. Rajiv K Kar (rajivkar@iitg.ac.in)
+
+--- Presenter ---
+Arpan Kotal, a.kotal@iitg.ac.in, Research Scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-12T05:53:30.934613

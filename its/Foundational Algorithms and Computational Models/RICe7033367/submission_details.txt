@@ -1,0 +1,24 @@
+Application ID: RICe7033367
+Title: Hybrid Neural Network-Model Predictive Control for Robust Voltage Regulation in Buck Converters
+Abstract: This work proposes a hybrid Neural Network-Model Predictive Control (NN-MPC) framework to achieve robust voltage regulation in buck converters under dynamic and unpredictable load variations. By integrating the predictive optimization strengths of Model Predictive Control (MPC) with the real-time adaptability of neural networks, the proposed approach dynamically corrects discrepancies between nominal and actual system dynamics. The neural network learns residual dynamics online, enabling the controller to adapt swiftly to load uncertainties without requiring an exact system model. Key contributions include the development of a hybrid NN-MPC controller with online dynamics correction, real-time adaptation to varying load conditions, and extensive simulation results demonstrating rapid convergence, minimal steady-state error (below 0.1 V), and superior robustness compared to traditional control methods like PID and sliding mode control. The framework ensures precise voltage tracking, stable inductor current, and efficient control effort under both steady-state and transient conditions. This scalable and versatile solution highlights the transformative potential of combining machine learning with predictive control for addressing uncertainties in power electronics, offering significant implications for applications in renewable energy, electric vehicles, and data center power systems.
+Keywords: Buck Converter, Model Predictive Control, Neural Networks, Voltage Regulation, Online Learning
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Muzammil Ahmed, m.ahmed@iitg.ac.in, PhD, IIT Guwahati
+Author 2: Jilhaj Sk, 24pd06016@iitbbs.ac.in, M.Tech, IIT Bhubaneswar
+
+Corresponding Author: Muzammil Ahmed (m.ahmed@iitg.ac.in)
+
+--- Presenter ---
+Muzammil Ahmed, m.ahmed@iitg.ac.in, PhD, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-28 08:40:22

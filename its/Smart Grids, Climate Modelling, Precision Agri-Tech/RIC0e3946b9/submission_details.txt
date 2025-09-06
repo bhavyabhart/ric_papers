@@ -1,0 +1,32 @@
+Application ID: RIC0e3946b9
+Title: MITRA: Machine for Intelligent Targeted Removal of Weeds in Agriculture
+Abstract: Modern agriculture grapples with significant challenges, including labor shortages, the environmental impact of herbicides, and the inefficiency of manual tasks. To address these issues, this project introduces MITRA (Multi-Terrain-Agricultural-Bot), an autonomous rover designed to enhance agricultural sustainability and productivity through precision agriculture. MITRA is engineered for complex field conditions, featuring a robust rocker-bogey suspension system that ensures stability and mobility across varied terrains. The system's methodology integrates advanced computer vision, localization, and 3D mapping for autonomous navigation, eliminating the need for constant human supervision.
+
+A primary achievement is the development of a robust weed detection model. To overcome the scarcity of well-labeled agricultural datasets, we employed a semi-supervised learning approach to effectively classify crops and weeds from limited annotated data. This enabled the training and fine-tuning of a YOLOv8 object detection model, which was selected for its low inference time, a critical factor for real-time field operations. The model achieved 93.7% precision and a 92% F1 score on our sesame crop and weed datasets, enabling precise, real-time weed identification.
+
+The hardware backbone features an Intel NUC and Arduino, while a Flask web application provides a user interface complete with an LLM-based farmer support system for instant guidance. Currently focused on detection, MITRA is a modular platform designed for future expansion. Forthcoming enhancements include the integration of functional modules for automated weed removal, precision irrigation, and targeted pesticide application. By automating these key processes, MITRA aims to significantly boost crop yield, reduce operational costs, and promote more sustainable farming practices, evolving into a comprehensive agricultural assistant
+Keywords: Precision Agriculture, Agricultural Robotics, Weed Detection, Autonomous Rover, Computer Vision, Object Detection, YOLOv8, Semi-Supervised Learning, Sustainable Farming, Rocker-Bogey Suspension, Large Language Models (LLM)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Varun tej Kasula, t.kasula@iitg.ac.in, Student, IIT Guwahati
+Author 2: Ayush Kumar, ayush.kmr@iitg.ac.in, Student, IIT Guwahati
+Author 3: Aryan, aryan.3019@iitg.ac.in, Student, IIT Guwahati
+Author 4: Aakaansha Saikia, s.aakaansha@iitg.ac.in, Student, IIT Guwahati
+Author 5: Ekshith S. G. Pasala, g.pasala@iitg.ac.in, Student, IIT Guwahati
+Author 6: Vivek, v.nimmala@iitg.ac.in,, Student, IIT Guwahati
+
+Corresponding Author: Varun tej Kasula (t.kasula@iitg.ac.in)
+
+--- Presenter ---
+Varun tej Kasula, t.kasula@iitg.ac.in, Student, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 15:54:43

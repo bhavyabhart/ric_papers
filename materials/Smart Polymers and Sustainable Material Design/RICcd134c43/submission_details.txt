@@ -1,0 +1,24 @@
+Application ID: RICcd134c43
+Title: Stable multi-phase drop generation in microfluidic device using Volume Of Fluids (VOF) method
+Abstract:  We have studied the stability of multi-phase drop generation  in microfluidic flow-focusing devices using Volume of Fluid (VOF) method. Primarily, we have focussed on generating stable Janus droplets through numerical simulation and later, we extended the method for the formation of stable ternary emulsions inside microfluidic devices. Janus droplets are basically colloids that have been compartmentalised and have two sides with various chemistry or polarity while ternary emulsions are composed of three different types of fluids. Each droplet can be considered as a micro-reactor because of the "high surface to volume ratio" and the quick heat and mass transfer mechanism, which thus increases the influence of the reactor's thermodynamic parameters, and this mechanism is applied for the synthesis of monodisperse multifunctional particles inside the microfluidic devices. Stability of droplets is controlled by the combination of continuous phase and disperse phase capillary numbers (Ca) which thus helps for the generation of monodisperse multi-functional droplets of different sizes. We have observed that the disperse phase capillary number  influences the shape of multiphase-droplets. Finally, a phase plot has been drawn to examine the stability of the   droplets by using  different combination of disperse phase and continuous phase capillary numbers. It is found that there is a regime of capillary numbers to produce stable ternary droplets similar like Janus drops. This study helps us to predict the multi-droplet shape and morphologies for flow-focussing microfluidic devices which finds application in drug delivery, cosmetics, rubber processing industry, polymer industry and environment application.  
+Keywords: Droplet microfluidics; Colloidal Janus; Distinct ternary emulsion; VOF method; Capillary number
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Antaripa Saha, antaripa.saha@iitg.ac.in, PHD SCHOLAR, Indian Institute of Technology Guwahati
+Author 2: Somnath Ghosh, Somnath.Ghosh@chemical.iitd.ac.in, Assistant Professor, Indian Institute of Technology Delhi
+
+Corresponding Author: Antaripa Saha (antaripa.saha@iitg.ac.in)
+
+--- Presenter ---
+Antaripa Saha, antaripa.saha@iitg.ac.in, PHD SCHOLAR, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-27 17:15:51

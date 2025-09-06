@@ -1,0 +1,25 @@
+Application ID: RIC91221792
+Title: Smart and Sustainable Nanostructured Polymeric Materials  Bioinspired Antimicrobial Coatings for Advanced Applications
+Abstract: Nanostructured materials and functional material systems have emerged as pivotal components in advancing modern science and technology due to their unique physicochemical properties at the nanoscale. The synthesis and application of these materials, including smart polymers, bioinspired systems, and sustainable designs, have led to significant breakthroughs across various sectors such as healthcare, electronics, energy, and environmental science(Seo et al., 2022). Among these, polymeric materials have attracted special attention because of their structural versatility, tunable properties, and responsiveness to external stimuli, giving rise to the class of "smart polymers." These intelligent materials can respond to changes in temperature, pH, light, or biological signals, enabling their use in targeted drug delivery, tissue engineering, sensors, and responsive coatings. A particularly impactful area of development lies in the sustainability and functionality of Antimicrobial polymeric coatings, which integrate nanomaterials and smart polymer design to offer long-lasting, eco-friendly solutions for pathogen control(Jose et al., 2024). These coatings are designed to inhibit microbial growth on surfaces, thereby reducing the risk of infections, especially in clinical, food processing, and public environments. Traditional antimicrobial treatments often suffer from leaching of biocides, short functional lifespan, and potential environmental toxicity (Fatima et al., 2025). In contrast, nanostructured and polymer-based antimicrobial coatings offer controlled and sustained activity, high surface area for interaction, and low environmental impact. Recent advancements in bioinspired and biomimetic materials have further enriched the field, allowing scientists to mimic natural defense mechanisms such as the lotus leaf’s self-cleaning property or shark skin’s antifouling texture (Naik and Singamaneni, 2017). These natural designs are being replicated using smart polymers embedded with nanomaterials like silver nanoparticles, zinc oxide, or copper ions to create coatings that are not only antimicrobial but also durable, non-toxic, and recyclable. Importantly, the sustainability of such materials is achieved through biodegradable polymers, low-energy synthesis processes, and minimal leaching
+Keywords: sustainable,nanomaterials, antimicrobial
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: No
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: Kaushiki , Dubey, PhD Scholar, Department of chemical engineering ,Dr BR Ambedkar NIT Jalandhar
+Author 2: Raj Kumar Arya, aryark@nitj.ac.in, Associate Professor, Department of chemical engineering ,Dr BR Ambedkar NIT Jalandhar
+Author 3: George D. Verros, gdverros@gmail.com, Professor, Department of Chemistry, Aristotle University of Thessaloniki, Thessaloniki, Greece
+
+Corresponding Author: Raj Kumar Arya (aryark@nitj.ac.in)
+
+--- Presenter ---
+Kaushiki , Dubey, PhD Scholar, Department of chemical engineering ,Dr BR Ambedkar NIT Jalandhar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 11:07:41

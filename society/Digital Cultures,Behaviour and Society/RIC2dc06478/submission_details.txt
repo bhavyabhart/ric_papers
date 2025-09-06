@@ -1,0 +1,26 @@
+Application ID: RIC2dc06478
+Title: Study of magnetic properties of a quasi two dimensional anti-ferromagnetic Ising chain.
+Abstract: In this work, we study a quasi-two-dimensional Ising spin chain with multiple-site interactions. The chain is composed of three layers. The central layer contains S-spins, while the upper and lower layers contain σ-spins. Ferromagnetic interactions occur between both S-S and σ−σ spins, whereas the S and σ-spins have antiferromagnetic interactions. Using Monte Carlo simulations, we studied the system across a range of temperatures to understand how these different interactions affect thermodynamic quantities such as energy, magnetization, specific heat, and susceptibility. The system exhibits all
+three distinct phases, depending on the temperature and the strength of the interactions. At high temperatures, it is in the paramagnetic phase, where spins are random and not aligned. At lower temperatures, below a temperature (TN), antiferromagnetic order appears with spins aligned in opposite directions. Within a certain temperature range, the chain exhibits ferromagnetic order, where S-S spins are aligned in the same direction because of the high interaction strength.
+Keywords: Ising spin chain, quasi-two-dimensional, multi-site interactions, S-spins, σ-spins, ferromagnetic interactions, antiferromagnetic interactions, paramagnetic phase, antiferromagnetic order, Néel temperature, ferromagnetic order, Monte Carlo simulations, thermodynamic quantities, energy, magnetization, specific heat, susceptibility.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: No
+Plagiarism Confirmation: No
+Consent to Editorial Terms: No
+
+--- Authors ---
+Author 1: Ajay Yadav, y.ajay@iitg.ac.in, Phd Student, Department of Physics, Indian Institute of Technology Guwahati
+Author 2: Sitangshu Bikas Santra, santra@iitg.ac.in, Professor, Department of Physics, Indian Institute of Technology Guwahati
+Author 3: Dilip Pal, dpal@iitg.ac.in, Professor, Department of Physics, Indian Institute of Technology Guwahati
+
+Corresponding Author: Ajay Yadav (y.ajay@iitg.ac.in)
+
+--- Presenter ---
+Ajay Yadav, y.ajay@iitg.ac.in, Phd Student, Department of Physics, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 13:05:19

@@ -1,0 +1,21 @@
+Application ID: RIC84569eb1
+Title: Energy recovery and optimization from real wastewater using a micron-scale microbial fuel cell.
+Abstract: The development of an effective small-scale MFC for energy generation from different types of real wastewater for energy generation is necessary. An innovative miniature MFC with a crosslinked membrane was developed, using a microfabrication technique unique with structural features like a heart-shaped flow channel, which has increased its power density and biofilm growth along with COD removal efficiency. The advantage of developing micron-scale MFC devices for energy harvesting is portable power supplies, especially when connected in series to achieve increased voltage and power. It can act as a small robot where the tummy of the robot will be filled with wastewater, and also for power devices like mobile phones. Miniature MFC has got its applications in heavy metal detection in wastewater. Moreover, the current generation is associated with local electron transfer at -electrode interface. The number of electrically addressable cells should scale down with electrode area so that measurement can be done in a uniform local environment. A lab-fabricated low cost membrane has been used. Maximum voltage of 800mV has been achieved. It has got wide application as a remote sensor where MFC can act as a low-power sensor that collects data from remote areas. It can act as a small robot where the tummy of the robot will be filled with wastewater water also for power devices like mobile phones. The miniature MFC also has its application in heavy metal detection in wastewater. 
+
+
+Keywords: Miniature Microbial fuel cell; Real wastewater; Poly (vinyl alcohol); charge separator
+Submission Type: 
+Publication Status: yes
+Publish With RIC: 
+
+--- Authors ---
+Author 1: Aparajita Roy, r.aparajita@iitg.ac.in, PhD student, Indian institute of Technology Guwahati Assam India
+Author 2: Vimal katiyar, vkatiyar@iitg.ac.in, Proffessor, Indian institute of Technology Guwahati Assam india
+
+Corresponding Author: Vimal katiyar (vkatiyar@iitg.ac.in)
+
+--- Presenter ---
+Aparajita Roy, r.aparajita@iitg.ac.in, PhD student, Indian institute of Technology Guwahati Assam India
+
+Mode of Presentation: poster
+Submitted At: 2025-08-15T07:15:17.771763

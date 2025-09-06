@@ -1,0 +1,27 @@
+Application ID: RIC8dce55fa
+Title: Integrating Predictive Analytics with Low-Cost Biomass Adsorbents for Efficient Iron Removal
+Abstract: Iron contamination in groundwater is a concern in many regions where it serves as the primary source of drinking water. Excess iron impairs taste, color, and odor, causes health risks, and damages distribution systems, underscoring the need for simple and low-cost treatment methods. Adsorption is a practical and efficient approach, with growing interest in using waste-derived materials as sustainable adsorbents. This study evaluated common biowaste materials; banana peels, fermented bamboo shoots, wood charcoal, and spinach leaves, for their capacity to remove iron from water. Batch adsorption experiments identified banana peel as the most effective adsorbent, achieving about 95% removal efficiency . Fixed-bed column experiments using banana peel–derived adsorbent (influent concentration 10 ppm, flow rate 2 mL min⁻¹, bed depth 30 cm) indicated breakthrough at 15 min and complete exhaustion at 60 min, with the decline in performance attributed to mass-transfer-zone expansion. Experimental results were analyzed with breakthrough models and further assessed using an Artificial Neural Network (ANN). The ANN model demonstrated high predictive accuracy with R² values of 0.99 (training), 0.98 (testing), and 0.95 (validation), along with a low mean squared error of 0.000856. Feature importance analysis showed bed depth as the most dominant factor influencing adsorption efficiency, followed by initial iron concentration and flow rate, while time had a lesser effect.
+Keywords: Iron contamination, Biowaste adsorbents, Fixed-bed adsorption, Artificial Neural Network (ANN)
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Lairenlakpam Helena, Lairenlakpamhelena@gmail.com, Research Scholar, NIT MANIPUR
+Author 2: Suniratnam Chongtham, suniratnam12@gmail.com, Student, NIT MANIPUR
+Author 3: LD Lepou Alfeo, lepoudaso@live.com, Student, NIT MANIPUR
+Author 4: Mohd Tauseef, mohdtauseef522@gmail.com, Student, NIT MANIPUR
+Author 5: Potsangbam Albino Kumar , albino@nitmanipur.ac.in, Professor, NIT MANIPUR
+
+Corresponding Author: Lairenlakpam Helena (Lairenlakpamhelena@gmail.com)
+
+--- Presenter ---
+Lairenlakpam Helena, Lairenlakpamhelena@gmail.com, Research Scholar, NIT MANIPUR
+
+Mode of Presentation: oral
+Submitted At: 2025-08-19 08:16:16

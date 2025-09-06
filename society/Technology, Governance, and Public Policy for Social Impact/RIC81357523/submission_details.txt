@@ -1,0 +1,24 @@
+Application ID: RIC81357523
+Title: Digital Public Infrastructure and Digital Government Performance: Cross-country Evidence from DPI Map and GTMI
+Abstract: Digital Public Infrastructure (DPI), broadly understood as an approach towards building shared digital systems for the delivery of society-scale services, is gaining unequivocal global attention, but data-supported cross-country evidence has been limited. This study addresses that gap by analysing two datasets with a simple and transparent design. We combine the DPI Map—78 indicators covering ID, Payments, and Data Exchange —with the World Bank’s GovTech Maturity Index (GTMI) and compute correlations after harmonizing country coverage. We calculate two sets of coefficients: (i) implementation-status scores for each DPI rail and GTM index and sub-indices (ii) an ID ecosystem index averaged from 13 documented indicators alongside GTM index and sub-indices. Across 196 countries, implementation status for all the three DPI artefacts is strongly and positively associated with GTMI (all r>0.5); the composite DPI status shows the largest association with GTMI-Composite (r=0.717) and all four sub-indices, with Data Exchange the strongest single rail (r=0.590 with GTMI-Composite). Using 13 ID indicators (n=178), the ID ecosystem index also correlates strongly with GTMI (Pearson r=0.661; Spearman ρ=0.657), indicating a stable, monotonic relationship. Findings suggest that stacking DPI layers – and especially strengthening data exchange and ID ecosystem – co-travels with higher digital government capacity. We recommend releasing usage and redress metrics to enable future causal designs.
+Keywords: Digital Public Infrastructure, GovTech, Public Service Delivery, Digital Government, Digital ID
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Nidhi Taparia, 2023rhs9062@mnit.ac.in, Research Scholar, Malaviya National Institute of Technology Jaipur
+Author 2: Prof. Manju Singh, manjus.hum@mnit.ac.in, Professor of Economics, Malaviya National Institute of Technology Jaipur
+
+Corresponding Author: Nidhi Taparia (2023rhs9062@mnit.ac.in)
+
+--- Presenter ---
+Nidhi Taparia, 2023rhs9062@mnit.ac.in, Research Scholar, Malaviya National Institute of Technology Jaipur
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 12:24:27

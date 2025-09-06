@@ -1,0 +1,19 @@
+Application ID: RICc6eba633
+Title: Elucidating the Role of the Vacuolar P5B-ATPase Ypk9 in Organelle Morphology and Inter-organelle Communication
+Abstract: Polyamines are small, ubiquitous, positively charged molecules essential for cellular growth, protein synthesis, and oxidative stress protection. Their homeostasis is maintained by intricate regulation of synthesis, degradation, and transport, coordinated by mitochondria, peroxisomes, and the vacuole. Imported polyamines are routed through the vacuole to the cytosol and further catabolized in peroxisomes, while they also support mitochondrial functionality. Ypk9, a Vacuolar P5B-type ATPase, exports polyamines from the vacuole to the cytoplasm. Disruption of this activity perturbs cellular polyamine homeostasis, yet its consequences remain poorly defined. Here, fluorescence microscopy-based analysis revealed altered organelle morphologies in ypk9-deleted cells under different metabolic conditions.
+Keywords: Polyamines, Vacuolar P5B-type ATPase, Organelle dynamics, Inter-organelle communication, Fluorescence Microscopy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Darshani Sardar Chopade, darshani@iitg.ac.in, Research Scholar , Department of Biosciences and Bioengineering at the Indian Institute of Technology Guwahati
+Author 2: Shirisha Nagotu, snagotu@iitg.ac.in, Assistant Professor, Department of Biosciences and Bioengineering at the Indian Institute of Technology Guwahati
+
+Corresponding Author: Shirisha Nagotu (snagotu@iitg.ac.in)
+
+--- Presenter ---
+Darshani Sardar Chopade, darshani@iitg.ac.in, Research Scholar , Department of Biosciences and Bioengineering at the Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:19:38

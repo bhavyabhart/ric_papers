@@ -1,0 +1,22 @@
+Application ID: RIC8db06142
+Title: Design and Development of an Interactive Music-Based Therapy Device for Hand Motor Rehabilitation in Children with Cerebral Palsy 
+Abstract: Cerebral Palsy (CP) is the most common motor disability in childhood, affecting 2–3 per 1000 live births globally, with particularly high prevalence in India [2][3]. Among children with CP, up to 60% experience significant impairments in hand and upper limb function, limiting independence in daily activities such as grasping, releasing, and manipulating objects [4][5]. While conventional therapies such as Constraint-Induced Movement Therapy (CIMT) and Hand-Arm Bimanual Intensive Therapy (HABIT) remain effective, they often rely on repetitive tasks that are monotonous and difficult to sustain for children [6][7]. In contrast, music-based interventions have shown promise in enhancing motor learning through rhythmic auditory stimulation, sustaining engagement, and stimulating neuroplasticity [8].
+A multi-user centric co-design (mCoDe) approach [1] guided the development of a modular tabletop therapy device. Therapists, caregivers, and music educators were engaged throughout contextual inquiries, expert interviews, and iterative prototyping conducted at Shishu Sarothi, a rehabilitation center in Assam. The device integrates pressing, pulling, twisting, sliding, and squeezing actions, each mapped to auditory, visual, and tactile feedback. A companion mobile application allows therapists to remotely trigger cues, personalize therapy sessions, and track progress longitudinally, ensuring adaptability across children classified under the Manual Ability Classification System (MACS) [3].
+
+Keywords: Cerebral Palsy, Hand-motor rehabilitation, co-design, Music Therapy
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Priya Tandel, t.priya@alumni.iitg.ac.in, Student, IITG
+Author 2: Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+Author 3: Dr  Shakuntala Acharya, shakuntala.a@iitg.ac.in, Asst Professor, IITG
+
+Corresponding Author: Kavyashree Venkatesh (v.kavyashree@iitg.ac.in)
+
+--- Presenter ---
+Kavyashree Venkatesh, v.kavyashree@iitg.ac.in, Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 14:27:32

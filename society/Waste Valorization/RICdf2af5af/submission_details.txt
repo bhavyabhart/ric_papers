@@ -1,0 +1,20 @@
+Application ID: RICdf2af5af
+Title: Sustainable Fortification of Edible Oils with Passion Fruit Rind Antioxidants: Oxidative, Thermal, and Structural Insights
+Abstract: Crude edible oils contain contaminants and are prone to oxidation, which makes them inappropriate for direct consumption and poses health hazards during storage and frying [1,2]. Synthetic antioxidants such as BHA, TBHQ, BHT, and PG are effective, although they raise safety issues, whereas plant-derived antioxidants from agro-industrial waste provide safer, sustainable alternatives [3,4]. The rind of passion fruit (PFR) possesses significant antioxidant compounds that could be effectively extracted. This study explores the utilization of PFR as a natural antioxidant to improve the quality and stability of edible oils. Antioxidants were extracted from PFR using soybean and sunflower oils as solvents with ultrasonic extraction, subsequently removing residual biomass. The extract-infused oils (EIO) were assessed for quality, oxidative and thermal stability, and structural integrity. The results indicated that EIOs demonstrated enhanced antioxidant activity attributed to increased concentrations of carotenoids, phenolics, and flavonoids. The Rancimat analysis revealed a 1.40 to 1.72-fold enhancement in oxidative stability relative to the control oil at 140 °C. Differential scanning calorimetry and thermogravimetric analysis demonstrated enhanced thermal stability at both low and high temperatures. However, fourier-transform infrared spectroscopy confirmed no structural alterations in the oil post-enrichment. Ultrasound-assisted enrichment of edible oils with antioxidants from passion fruit rind offers a sustainable method for producing functional oils with enhanced shelf life and quality.
+Keywords: Edible oil, Natural antioxidants, Oxidative stability, Passion fruit rind, Ultrasound-assisted extraction
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: 10.1016/j.foodchem.2025.144668
+
+--- Authors ---
+Author 1: Kakali Borah, b.kakali@iitg.ac.in, Research Scholar, School of Energy Science and Engineering, Indian Institute of Technology Guwahati
+Author 2: Vaibhav V. Goud, vvgoud@iitg.ac.in, Professor, Department of Chemical Engineering, Indian Institute of Technology Guwahati
+
+Corresponding Author: Kakali Borah (b.kakali@iitg.ac.in)
+
+--- Presenter ---
+Kakali Borah, b.kakali@iitg.ac.in, Research Scholar, School of Energy Science and Engineering, Indian Institute of Technology Guwahati
+
+Mode of Presentation: thesis
+Submitted At: 2025-09-03 16:36:34

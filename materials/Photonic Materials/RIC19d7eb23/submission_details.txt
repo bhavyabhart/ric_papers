@@ -1,0 +1,18 @@
+Application ID: RIC19d7eb23
+Title: Grain Boundary Assisted Infiltration and Surface Reconstruction Enables Durable Perovskite Solar Cells
+Abstract: Trap-assisted non-radiative recombination in perovskite layers severely limits the efficiency and stability of inverted perovskite solar cells (PSCs). Here, we present a graded infiltrated low-dimensional heterojunction (GILDH) strategy, where quasi-2D perovskite infiltrates grain boundaries throughout the 3D bulk. This process heals structural voids, relieves lattice stress and reorients the internal electric field for efficient charge extraction while suppressing type-II band alignment. Coupled with a dipolar interfacial layer, GILDH devices achieve 24.24% efficiency, 1.176 V open-circuit voltage, and 84.6% fill factor, alongside superior humidity and operational stability, highlighting infiltration as a promising route to durable, high-performance PSCs.
+Keywords: Perovskite Solar cells, Defects, Stability, Low Dimensional Heterojunction
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Ramkrishna Das Adhikari, ramkrishnaphysics@gmail.com, Research Scholar, Centre for Nanotechnology, Indian Institute of Technology Guwahati, Guwahati-781039, Assam, India
+
+Corresponding Author: Ramkrishna Das Adhikari (ramkrishnaphysics@gmail.com)
+
+--- Presenter ---
+Ramkrishna Das Adhikari, ramkrishnaphysics@gmail.com, Research Scholar, Centre for Nanotechnology, Indian Institute of Technology Guwahati, Guwahati-781039, Assam, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 13:56:01

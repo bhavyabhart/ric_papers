@@ -1,0 +1,23 @@
+Application ID: RIC123fa6f0
+Title: Materials for Energy Storage and Conversion
+Abstract: Electric cars are still struggling with Lithium-ion batteries due to it's limited range. Lithium-Sulfur batteries offer far more greater energy storage but suffer from the “polysulfide shuttle", which dissolves the cathode. A Metal-Organic Framework holds these polysulfides in place almost like a tiny net. With this design, batteries lasted four times longer and reached energy densities of about 450 Wh/kg. This can finally make long range EVs more practical and easy range anxiety. 
+Keywords: Lithium-Sulphur batteries, Polysulfide shuttle, Molecular immobilization, Metal-Organic Framework, Energy density, Cycling stability, Range anxiety, Electric vehicles
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Susnata Mandal, susnatamandal30@gmail.com, B.Tech Computer Science (AI and ML), Vellore Institute of Technology, Chennai, India
+
+Corresponding Author: Susnata Mandal (susnatamandal30@gmail.com)
+
+--- Presenter ---
+Susnata Mandal, susnatamandal30@gmail.com, B.Tech Computer Science (AI and ML), Vellore Institute of Technology, Chennai, India
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 14:07:17

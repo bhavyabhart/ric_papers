@@ -1,0 +1,29 @@
+Application ID: RIC9560a982
+Title: Analysis of the Box Blended wing UAV
+Abstract: The Unmanned aerial vehicle (UAV) market is growing at a very fast rate. [1]. Hybrid UAV is a new platform of UAV which is an integration of fixed wing and multirotor to get vertical take-off and landing capability with high range and long endurance. One of the most efficient configurations is the Blended-Wing Body (BWB). It has numerous advantages like less fuel consumption, large internal volume, high Aerodynamic efficiency, elliptic lift distribution, and lower operating expenses than traditional design [2,3].
+
+In this paper a box  type BWB UAV configuration is  modelled using Open VSP and Solid works. Later Aerodynamic analysis is carried out using Open VSP . The result is that that the analysis shows that the Box wing UAV is efficient.
+
+
+Keywords: Blended Wing, Unmanned Aerial Vehicle, Configuration layout.
+Keywords:  Blended Wing, Unmanned Aerial Vehicle, Configuration layout, Box Wing
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Reni Varghese , vreni@iitg.ac.in, PhD Student, IITG
+Author 2: Santosha Kumar Dwivedy, dwivedy@iitg.ac.in, Professor, IITG
+
+Corresponding Author: Reni Varghese  (vreni@iitg.ac.in)
+
+--- Presenter ---
+Reni Varghese , vreni@iitg.ac.in, PhD Student, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-09-05 17:00:18

@@ -1,0 +1,24 @@
+Application ID: RIC51a13070
+Title: Human-Centric Computing and Language Technologies: Bridging the Gap Between Humans and Machines
+Abstract: Human Centric Computing is an innovative concept that focuses on crafting computing systems that accommodate human behaviour, thinking, and experiences on a deeper level. Instead of expecting human beings to fit the rigid boundaries of technology, HCC aims to develop technology that, in a seamless manner, responds to users. Of chief importance are technology of the language, natural language processing, speech and language processing, machine translation, and dialogue systems. These help in promoting smoother HCI and its seamlessness. In particular, the strides being made in Artificial Intelligence, notably the BERT and GPT models, have improved machines from the BERT and GPT models on machines having the capability to understand and produce human language in context. These are used to improve the functions served by intelligent virtual assistants, sentiment analysis, language translation, and personalized learning. Moreover, they also help to foster enhanced digital accessibility aimed at disabled persons, as well as those with different languages and even non-verbal communication. Even with the progress made, there are still existing problems. One of the most prevalent problems is linguistic inclusiveness—achieving equity of systems across different and social languages, dialects, and other variations. Additional complications arise from language negativity and cultural and emotional complexity. There is also the issue of user privacy, the prevailing data bias, and the security concern of the data used. Research regarding the use of HCC involves the advancement of facial gestures, expressive body movements, and sign language. HCC is concerned with technology-driven interactions where human behaviours and virtual body language are aligned. As HCC develops, social and professional rights will more likely indulge in the use of avatars. Moreover, Explainable AI (XAI) is particularly crucial in analysing AI decisions in sensitive environments such as AI, law, and education. To wrap up, human-centric language technologies systems are psychologically based in
+Keywords: Human-Centric Computing, Natural Language Processing, BERT, GPT, Language Technology, Multimodal Interaction, Explainable AI, Ethical AI, Accessibility, Human-Computer Interaction
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Addicharla Deekshita, deekshitaaddicharla@gmail.com, computer science and engineering , Vellore Intitution of Technology,Chennai
+Author 2: None, None, None, None
+
+Corresponding Author: Addicharla Deekshita (deekshitaaddicharla@gmail.com)
+
+--- Presenter ---
+Addicharla Deekshita, deekshitaaddicharla@gmail.com, computer science and engineering , Vellore Intitution of Technology,Chennai
+
+Mode of Presentation: model
+Submitted At: 2025-09-03 17:28:17

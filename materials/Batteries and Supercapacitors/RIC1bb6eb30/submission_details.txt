@@ -1,0 +1,20 @@
+Application ID: RIC1bb6eb30
+Title: Green Conversion of Bamboo Waste into Hierarchical Porous Carbon for Supercapacitors
+Abstract: The growing demand for sustainable energy storage solutions has intensified research on biomass-derived porous carbons for high-performance supercapacitors. This study utilized waste bamboo as a renewable precursor to synthesize hierarchical porous carbon via a salt-templated activation route using potassium bicarbonate (KHCO₃) as a green activating agent and potassium chloride (KCl) as the template [1]. The molten salt-assisted process facilitated enhanced interaction between carbon and KHCO₃, generating a high surface area (1078 m² g⁻¹) and large pore volume (1.12 cm³ g⁻¹). The resulting carbon demonstrated a specific capacitance of 221 F g⁻¹ and delivered an energy density of 34 Wh kg⁻¹
+Keywords: Salt template, supercapacitor, porous carbon
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Abhishek Kumar, abhishekk.cl@iitg.ac.in, Research Scholar, Department of Chemical Engineering, IIT Guwahati
+Author 2: Ranjith Thangavel, ranjith.t@iitg.ac.in, Assistant Professor, School of Energy Science and Engineering
+Author 3: Kaustubha Mohanty, kmohanty@iitg.ac.in, Professor, Department of Chemical Engineering, IIT Guwahati
+
+Corresponding Author: Kaustubha Mohanty (kmohanty@iitg.ac.in)
+
+--- Presenter ---
+Abhishek Kumar, abhishekk.cl@iitg.ac.in, Research Scholar, Department of Chemical Engineering, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 15:55:16

@@ -1,0 +1,26 @@
+Application ID: RICac073cbf
+Title: Harnessing the UPF3B-NMD Pathway: A Strategy for Engineering Cellular Stress Resilience 
+Abstract: UPF3B is a critical regulator of nonsense-mediated mRNA decay (NMD), an RNA surveillance pathway that degrades both aberrant transcripts and a specific subset of normal mRNAs to control gene expression dynamically. Mutations in UPF3B are linked to neurodevelopmental disorders, but the full scope of its regulatory network and the consequences of its loss remain undefined. This study investigates how UPF3B knockout (KO) reprograms cellular stress response pathways. We demonstrate that UPF3B loss triggers significant activation of the unfolded protein response (UPR), marked by the upregulation of key downstream UPR factors. RNA-Seq analysis identified a stress-response gene “X”, a known attenuator of ER stress, as significantly upregulated, suggesting its stabilization as a direct or indirect NMD target may contribute to the amplified UPR signature.
+Surprisingly, despite this heightened ER stress state which is often associated with oxidative damage, UPF3B KO cells displayed no increase in basal oxidative stress and exhibited marked resistance to exogenous H₂O₂. Our proteomic analysis attempts to resolve this paradox, which revealed a concurrent upregulation of powerful antioxidant defences. Our findings support a model wherein UPF3B deficiency stabilizes a group of transcripts that orchestrate a mechanistic cellular adaptation: the initial triggering of the UPR is coupled with the induction of a compensatory antioxidant response. This work positions UPF3B-mediated NMD as a central integrator of proteostatic and oxidative stress pathways, and its dysfunction activates a coordinated pro-survival network that enhances cellular resilience. Understanding this regulatory mechanism contributes to the foundational knowledge by providing new insights into cellular engineering for improved stress tolerance, which is a key challenge in therapeutic development.
+
+Keywords: UPF3B, NMD, Unfolded protein response, Oxidative stress resistance, Proteostasis
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Sourabh Chakrabarty, c.sourabh@iitg.ac.in, Student , Indian Institute of Technology Guwahati 
+Author 2: Kusum K. Singh, kusumsingh@iitg.ac.in, Assistant Professor , Indian Institute of Technology Guwahati 
+
+Corresponding Author: Kusum K. Singh (kusumsingh@iitg.ac.in)
+
+--- Presenter ---
+Sourabh Chakrabarty, c.sourabh@iitg.ac.in, Student , Indian Institute of Technology Guwahati 
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 14:44:16

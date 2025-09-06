@@ -1,0 +1,19 @@
+Application ID: RIC98138f4c
+Title: Biogenic Fabrication of Silver Nanoparticles by Soil Bacteria: A Sustainable Antimicrobial Approach
+Abstract: Nanotechnology is rapidly advancing, with nanoparticles offering exceptional chemical, optical, and antimicrobial applications due to their small size and large surface-to-volume ratio. However, conventional physio-chemical synthesis methods often generate toxic byproducts, highlighting the need for eco-friendly alternatives. In this study, AgNPs were biosynthesized using the cell-free supernatant of overnight bacterial culture, which reduced silver nitrate to form AgNPs. Formation was confirmed by colour change and a UV–Vis plasmon peak at 413 nm. XRD, FESEM, AFM, and FETEM analyses revealed crystalline, spherical nanoparticles (8–20 nm). The biosynthesized AgNPs demonstrated strong antibacterial efficacy against Escherichia coli underscoring their biomedical and environmental potential.
+Keywords: Nanotechnology, Silver nanoparticles (AgNPs), Biogenic synthesis, Bacterial culture, supernatant, Antibacterial activity, Escherichia coli, Environmental applications.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Lovely Nigam, n.lovely@iitg.ac.in, student, IIT Guwahati
+Author 2: Lal Mohan Kundu, lmkundu@iitg.ac.in, Professor , IIT Guwahati
+
+Corresponding Author: Lal Mohan Kundu (lmkundu@iitg.ac.in)
+
+--- Presenter ---
+Lovely Nigam, n.lovely@iitg.ac.in, student, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-01 12:10:58

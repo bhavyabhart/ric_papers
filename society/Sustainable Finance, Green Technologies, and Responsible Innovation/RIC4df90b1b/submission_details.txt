@@ -1,0 +1,36 @@
+Application ID: RIC4df90b1b
+Title: Design processes for architects and planner for affordable Housing 
+Abstract: This study investigates how affordable housing is designed in India and examines whether existing architectural
+design processes are adequate to meet the needs of economically weaker communities. The research is important
+because most housing projects still follow generalized, top-down models that often fail to consider local context,
+cultural practices, or user adaptability leading to poor satisfaction and inefficient outcomes. To explore this, a
+systematic literature review was conducted using peer-reviewed articles from leading databases. Studies were
+selected based on their focus on affordable housing design processes, challenges faced by designers, and
+strategies proposed to improve housing outcomes. The findings reveal key gaps in current practice, including
+minimal user involvement, rigid design frameworks, lack of interdisciplinary collaboration, and misalignment
+between policy and on-ground implementation. The results suggest that while affordable housing is widely
+addressed in policy, design processes remain outdated and disconnected from end-user needs. However, the
+review also identifies promising enablers such as flexible planning, participatory design, and locally responsive
+materials that can significantly enhance housing quality and relevance. This study sets the foundation for
+developing a comprehensive, context-sensitive design framework that can guide architects and planners toward
+creating housing that is not only cost-effective but also socially and environmentally sustainable
+Keywords: Design, affordable housing, low cost housing, social housing.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Rohini Jaybhaye, r.jaybhaye@iitg.ac.in, Student , Indian Institute of Technology, Guwahati 
+
+Corresponding Author: Rohini Jaybhaye (r.jaybhaye@iitg.ac.in)
+
+--- Presenter ---
+Rohini Jaybhaye, r.jaybhaye@iitg.ac.in, Student , Indian Institute of Technology, Guwahati 
+
+Mode of Presentation: oral
+Submitted At: 2025-09-03 05:40:42

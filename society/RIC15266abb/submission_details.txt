@@ -1,0 +1,22 @@
+Application ID: RIC15266abb
+Title: Optimising LiG5O8 Thin Film Growth: Impact of Mist CVD Deposition Temperature 
+Abstract: Gallium oxide (Ga2O3) is a promising ultra-wide bandgap (UWBG) semiconductor for next-generation power electronics and deep-UV optoelectronic devices, but its lack of p-type conductivity presents a major challenge [1], [2]. To overcome this, other p-type wide bandgap semiconductors such as p-type NiO, CuO, and SiC have been employed to fabricate p-n heterojunction devices with Ga2O3 [3], [4] [5]. However, the performance of these heterojunction devices remains limited by lattice mismatch, interface defects, and band alignment issues, resulting in reliability issues for long-term operations. Recently, LiGa5O8 has been discovered as a p-type UWBG material by Zhang et. al. [6] with a bandgap of 5.3 eV. In this work, we have fabricated LiGa5O8 thin films using the cost-effective Mist Chemical Vapor Deposition (Mist-CVD) technique at different processing temperatures ranging from 400 °C to 900 °C. Further, the deposited thin films were characterized using various techniques such as X-ray diffraction (XRD), UV-Vis spectrophotometer, and field emission scanning electron microscope (FESEM) to investigate their structural and optical properties, and surface morphologies. The XRD confirms the growth of LiGa5O8 thin films. At a lower temperature below 600 °C, mixed phases of LiGa5O8, along with LiGaO2 and κ-Ga2O3, form, which diminish at higher processing temperatures. The optical band gap of the deposited films was calculated to be between 4.9 to 5.3 eV. The surface morphology of the LiGa5O8 film deposited at 800 °C exhibits a granular structure. The current findings of our work highlight the role of processing temperature on the growth of LiGa5O8 thin films. The study supports the potential of spinel-type p-type UWBG LiGa5O8 for enabling effective bipolar device architectures based on Ga2O3.
+Keywords: Ultra-wide bandgap semiconductors, β-Ga2O3, LiGa5O8, growth, phase, optoelectronics
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Lalit Katariya, l.katariya@iitg.ac.in, PhD Scholar, Centre for Nanotechnology IIT Guwahati
+Author 2: None, None, None, None
+Author 3: None, None, None, None
+Author 4: None, None, None, None
+Author 5: None, None, None, None
+
+Corresponding Author: Lalit Katariya (l.katariya@iitg.ac.in)
+
+--- Presenter ---
+Lalit Katariya, l.katariya@iitg.ac.in, PhD Scholar, Centre for Nanotechnology IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-09-04 16:37:23

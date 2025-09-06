@@ -1,0 +1,17 @@
+Application ID: RICe81bf808
+Title: Packed Bed CO₂ Capture: A CFD Comparative Hydrodynamic Analysis of Glass Spheres and Ceramic Pall Rings
+Abstract: The research conducts an extensive analysis of CO₂ absorption in a packed bed utilizing ceramic Raschig rings and ceramic glass spheres through a Computational Fluid Dynamics (CFD) methodology. The simulation of gas-liquid flow in the packed bed, focusing on CO₂ absorption, was conducted using a 2D axis-symmetric, laminar multiphase model. The Volume of Fluid (VOF) approach was utilized to represent the intermingling characteristics of phases, while the PRESTO! algorithm for pressure interpolation and the SIMPLE algorithm for pressure-velocity coupling were implemented within the finite volume framework. A grid independence analysis determined that a grid size of 80,342 is optimal, guaranteeing findings that closely correspond with experimental data. Simulations were performed for both packing materials with a bed diameter of 7 cm and a height of 14 cm. The stream function, molecular viscosity, absolute pressure, and static pressure were quantified to corroborate the findings. The results indicated a clear flow behavior, with ceramic Raschig rings providing a superior regime, thereby improving mass transfer efficiency relative to ceramic glass spheres. The shift in bed height from 14 cm to 56 cm at a constant diameter resulted in increased flow resistance, causing a pressure drop and a diminished mass transfer coefficient. An increased column diameter markedly influenced static pressure and velocity profiles; in beds containing ceramic glass spheres, it enhanced flow dynamics and efficiency. The CFD model effectively represented gas-liquid interactions, with experimental and simulated pressure differentials varying from 13% to 34%. Consequently, CFD demonstrates reliability in studying mass transfer increase in packed bed columns, thereby enhancing CO₂ absorption for greenhouse gas mitigation.
+Keywords: Gas phase pulsation, Ceramic Pall Rings, Glass Spheres, Flow resistance, Packed Bed, Mass transfer Coefficient.
+Submission Type: abstract
+Publication Status: yes
+Publish With RIC: 
+DOI: https://doi.org/10.1016/j.jiec.2024.11.046
+
+--- Authors ---
+Author 1: Darpan Borah, darpanborah2004@gmail.com, BTech 4th Year (Undergraduate), KIIT School of Chemical Engineering
+
+--- Presenter ---
+Darpan Borah, darpanborah2004@gmail.com, BTech 4th Year (Undergraduate), KIIT School of Chemical Engineering
+
+Mode of Presentation: poster
+Submitted At: 2025-08-18T11:48:53.833742

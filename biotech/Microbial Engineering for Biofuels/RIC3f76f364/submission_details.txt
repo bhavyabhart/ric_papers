@@ -1,0 +1,25 @@
+Application ID: RIC3f76f364
+Title: Enhancing the E. coli cell density expressing the recombinant cellulolytic chimeric enzyme from Acetivibrio thermocellus by statistical optimization of the medium
+Abstract: In this study, optimization of medium components for high cell density culturing of Escherichia coli BL21(DE3) cells expressing the gene coding for the recombinant cellulolytic chimera, CtGH1-L1-CtGH5-F194A was carried out. The chimera comprised an N-terminal β-glucosidase, of glycoside hydrolase family 1, CtGH1 and a C-terminal mutant of an β-1,4-endoglucanase of family GH5, CtGH5-F194A both from Clostridium thermocellum (now known as Acetivibrio thermocellus), fused together with natural linker L1. The growth dynamics of E. coli BL21(DE3) cells was analysed in minimal salt medium (M9) supplemented with glycerol or glucose. The glycerol-supplemented medium provided higher growth (OD600nm ~5) and lower acetic acid accumulation (0.3 g/L) than that of glucose supplemented medium giving OD600nm ~4 and acetic acid accumulation of 2.1 g/L. The optimum inoculum size of 5%(v/v) and initial medium pH 7.0 gave the maximum cell growth. The screening of medium components performed by Plackett-Burman design, revealed KH2PO4, (NH4)2HPO4 and glycerol as significant variables influencing the cell growth. Response surface methodology (RSM) and central composite design (CCD) utilized for optimization of medium component composition gave final concentrations, KH2PO4 (11.22 g/L), (NH4)2HPO4 (5.19 g/L) and glycerol (18.11 g/L) resulting in model predicted value of cell, OD600nnm 7.7. The experimental validation of optimized concentration of medium components displayed cell, OD600nm of 7.0, fairly matching with the model predicted value.  The optimised M9 medium gave 5.3 g DCW/L with a total protein yield of 12.5 mg/g DCW displaying 59 U/mL and 44 U/mL β-1,4-endoglucanase and β-glucosidase activity, respectively.
+Keywords: E. coli, Chimeric enzyme, media optimization, Plackett Burman, CCD-RSM
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Vishwanath Yadav, vishwanath.yada@iitg.ac.in, PhD scholar, IIT Guwahati
+Author 2: Premeshworii Devi Maibam, p.maibam@iitg.ac.in, PhD, IIT Guwahati
+Author 3: Arun Goyal, arungoyl@iitg.ac.in, PhD, IIT Guwahati
+
+Corresponding Author: Vishwanath Yadav (vishwanath.yada@iitg.ac.in)
+
+--- Presenter ---
+Vishwanath Yadav, vishwanath.yada@iitg.ac.in, PhD scholar, IIT Guwahati
+
+Mode of Presentation: oral
+Submitted At: 2025-08-27 11:25:14

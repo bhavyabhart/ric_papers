@@ -1,0 +1,18 @@
+Application ID: RICcfcc7bed
+Title: Probing the Conformational Dynamics of the Receptor Binding Domain of SARS-CoV-2
+Abstract: This study explores the structural dynamics of the SARS-CoV-2 spike protein receptor-binding domain (RBD) from wild-type (WT), Delta, and Omicron variants using NMR spectroscopy. High-purity ¹³C/¹⁵N/²H-labeled WT-RBD was prepared for atomic-resolution analysis. NMR reveals variant-specific structural differences that may impact ACE2 binding and immune evasion. Future work will extend these studies to Delta and Omicron RBDs. Understanding conformational dynamics is vital for developing broad-spectrum antivirals and next-generation vaccines. This research supports improved therapeutic strategies and preparedness against emerging variants and future pandemics.
+Keywords: SARS CoV2 RBD, NMR, Dynamics study
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Astha, a.astha@iitg.ac.in, Research Scholar, Indian institute of technology, Guwahati
+
+Corresponding Author: Astha (a.astha@iitg.ac.in)
+
+--- Presenter ---
+Astha, a.astha@iitg.ac.in, Research Scholar, Indian institute of technology, Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 08:14:24

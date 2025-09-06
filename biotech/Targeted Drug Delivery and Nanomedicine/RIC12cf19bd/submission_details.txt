@@ -1,0 +1,19 @@
+Application ID: RIC12cf19bd
+Title: Japanese encephalitis virus facilitates its replication in neuronal cells by inducing glucose metabolism via Hypoxia-inducible factor-1α
+Abstract: Japanese encephalitis virus (JEV) is the causative agent of viral encephalitis in humans. Glycolysis is one of the crucial metabolic pathways regulated by most RNA viruses. In this study, we investigated the regulation of glycolysis upon JEV infection in neurons. We identified HIF-1α as a critical regulator of glycolysis during JEV infection. JEV infection resulted in enhanced expression of key glycolytic enzymes, including HIF-1α. Cobalt chloride-induced expression of HIF-1α enhanced JEV replication, while its knockdown abrogated this effect in treated cells. In conclusion, JEV modulates host glucose metabolism via HIF-1α to facilitate its replication in neurons.
+Keywords: Japanese encephalitis virus, Glycolysis, 2-Deoxy-D-glucose, sodium oxamate, hypoxia-inducible factor 1α
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Sachin Kumar, sachinku@iitg.ac.in, Professor, IIT GUWAHATI
+Author 2: Vijay Singh Bohara, vijay.singh@iitg.ac.in, Research scholar, IIT Guwahati
+
+Corresponding Author: Sachin Kumar (sachinku@iitg.ac.in)
+
+--- Presenter ---
+Vijay Singh Bohara, vijay.singh@iitg.ac.in, Research scholar, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-09-05 16:45:07

@@ -1,0 +1,29 @@
+Application ID: RIC0bdc149c
+Title: Thickness-Dependent Optoelectronic Properties of Thermally Evaporated WO₃ Thin Films
+Abstract: Transition metal oxides (TMOs) are promising for energy harvesting owing to their tunable optoelectronic properties and extrinsic semiconducting nature without external doping. Tungsten oxide (WO₃), in particular, offers high optical transparency, with thin films (<100 nm) exhibiting transmittance above 80%. Since its electronic properties, including conductivity and work function, are strongly influenced by W–O bonding states, WO₃ is a potential candidate for dopant-free heterojunction solar cells.
+
+In this work, WO₃ thin films of three thicknesses (~40 nm, 80 nm, and 120 nm) were deposited at room temperature via thermal evaporation of 10 mg, 20 mg, and 30 mg of precursor, respectively. UV–Vis–NIR spectroscopy showed transmittance above 80% in the visible spectrum, increasing with reduced thickness. Tauc’s plots indicated a widening band gap, from 3.01 eV (120 nm) to 3.17 eV (40 nm).
+
+Surface and morphological analyses confirmed uniform deposition. Atomic force microscopy (AFM) revealed smooth films, while field emission scanning electron microscopy (FESEM) showed an average grain size of 17 ± 5 nm. X-ray photoelectron spectroscopy (XPS) confirmed W–O single bonds through W 4f₇/₂ and W 4f₅/₂ peaks with a 4:3 area ratio. Deconvolution of O 1s spectra revealed additional W=O and W–OH bonds, indicating oxygen vacancies (OVs) in the WO₃ structure. These OVs are crucial in tailoring the optoelectronic properties, making thermally evaporated WO₃ films attractive for low-temperature fabrication of dopant-free heterojunction solar cells, with significant potential for further development in transparent energy-harvesting devices.
+Keywords: Transition metal oxide, energy harvesting, thermal evaporation, tunable optoelectronic properties, dopant free heterojunction solar cells.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Ashish Kumar Patel, ashish.patel@iitg.ac.in, Research Scholar, Dept. of Physics, IIT Guwahati
+Author 2: Rahul, rahul_1997@iitg.ac.in, Research Scholar, Dept. of Physics, IIT Guwahati
+Author 3: Pratima Agarwal, pratima@iitg.ac.in, Professor, Dept. of Physics, IIT Guwahati
+
+Corresponding Author: Pratima Agarwal (pratima@iitg.ac.in)
+
+--- Presenter ---
+Ashish Kumar Patel, ashish.patel@iitg.ac.in, Research Scholar, Dept. of Physics, IIT Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 18:02:11

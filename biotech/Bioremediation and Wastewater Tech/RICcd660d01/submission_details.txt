@@ -1,0 +1,28 @@
+Application ID: RICcd660d01
+Title: HEAVY METAL TOXICITY ASSESSMENT OF MILLET BASED TRADITIONAL BREW AMONG MUNDA TRIBE OF JHARKHAND
+Abstract:  Traditional millet Handia a major part of food culture of tribal communities in Jharkhand, predominantly among Munda tribe. Millet Handia prepared from pure millet or in combination with traditional rice using local natural herbs in form of starter culture RANU. Making of Millet Handia is a household practice and the quality and nature of handia preparation and consumption shows seasonal variation. Categorized among moderately alcoholic brew Handia has both nutritional and social value seen as sacred gift of nature. Use of untreated water, locally sourced grains, and traditional utensils raises concerns about heavy metal pollution. This study looks at Millet Handia and RANU sold and consumed in local market to assess heavy metal toxicity and its effects on health of Munda tribe consuming and preparing this drink.
+During study Millet Handia and RANU samples were collected from Munda t women preparing and selling Millet Handia in Ranchi district. ICP-OES was used to quantify heavy metals (Pb, Ni, As, Cr, and Hg) following acid digestion. To analyse possible health risks tools such as Target Hazard Quotient (THQ) and Estimated Daily Intake (EDI) were used.
+Results revealed that Millet Handia contained significant concentrations of Ni (7.375 µg/mL) and Cr (12.133 µg/mL) in addition to higher than permitted levels of Pb (0.555 µg/mL) and As (0.475 µg/mL). EDI 9.29 µg/day (Pb), 123.17 µg/day (Ni), 7.99 µg/day (As), and 202.63 µg/day (Cr) and THQ 2.32 (Pb), 61.58 (Ni), and 26.62 (As) values indicated high health risks, particularly for Ni and As, while cumulative hazard index indicated additive toxicity. The finding suggests synergistic toxicity from prolonged, daily consumption of Millet Handia in conventional preparation settings. These findings also point alarming contamination and dietary consumption in conventional food systems which needs immediate Effective monitoring and scientific interventions.
+
+Keywords: Heavy metal, Millet based handia, Munda tribe,Estimated Daily Intake , Target Hazard Quotient .
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Srishti munda , srishtimunda05@gmail.com, Research scholar , Ranchi University 
+Author 2: Vishal Kumar Singh , vsevishal67@gmail.com, Research scholar , Ranchi University 
+Author 3: Ladly Rani , Ladlyrani@gmail.com, HOD University Department of Botany & Director M.Sc. Biotechnology, Ranchi University 
+
+Corresponding Author: Ladly Rani  (Ladlyrani@gmail.com)
+
+--- Presenter ---
+Srishti munda , srishtimunda05@gmail.com, Research scholar , Ranchi University 
+
+Mode of Presentation: poster
+Submitted At: 2025-09-04 15:50:20

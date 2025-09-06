@@ -1,0 +1,26 @@
+Application ID: RICdefab107
+Title: Porous canal system for flood resilience and disaster management
+Abstract: Flooding in Assam, causes widespread damage to agriculture, infrastructure, and livelihoods. Current flood management methods rely mostly on embankments, impermeable channels, and wetlands for diversion. These approaches have limitations in balancing flood control, groundwater recharge, and agricultural water needs. This study proposes an innovative flood resilience solution: canals lined internally with porous materials that enable partial water absorption into adjoining agricultural soils, temporary water storage in the structure, and controlled routing of excess floodwaters back to rivers. This concept integrates engineered infrastructure with natural hydrological processes to optimize flood mitigation and enhance water availability. A comprehensive literature review reveals that porous canal walls designed for such multifunctional roles are currently undocumented globally, highlighting a unique research gap and significant potential for transformative application in flood-prone regions. The study examines advanced porous construction materials such as high-performance porous concrete, geocells, and layered composites with geotextile filters to achieve the necessary permeability and structural strength. Particular focus will be on laboratory testing and pilot-scale field trials in Assam to evaluate infiltration rates, mechanical performance, and resilience under real flood conditions. These trials aim to provide practical validation of the system’s feasibility while addressing both technical and socio-economic challenges. Cost-benefit considerations are crucial. Unlike impermeable canal linings that prioritize seepage prevention, porous linings bring potential gains in groundwater recharge and irrigation support, which may offset higher construction and maintenance costs. The phased methodology emphasizes material characterization, extensive literature-backed design, and pilot-scale field demonstrations to enable real-world adoption. Main Aim: Creation of underground canals (porous pipe systems) from river banks, equipped with gates to regulate water inflow according to need. The semi-porous canal structure allows controlled groundwater recharge while ensuring water can be distributed to agricultural fields or directed to treatment plants for reuse. This dual-purpose approach strengthens both disaster resilience and water management.  
+Keywords: Flood resilience, disaster management, porous canals
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: yes
+
+--- Declarations ---
+Originality Declaration: Yes
+Plagiarism Confirmation: Yes
+Consent to Editorial Terms: Yes
+
+--- Authors ---
+Author 1: Olympa Baro, olympa@civil.nits.ac.in, Assistant Professor, Department of civil engineering ,NIT Silchar
+Author 2: Avik Gupta, avik_ug_24@civil.nits.ac.in, Student, Department of civil engineering ,NIT Silchar
+Author 3: Devej Bharadwaj, devej_ug_24@civil.nits.ac.in, Student, Department of civil engineering ,NIT Silchar
+Author 4: Priyanka Paul, priyankap_ug_24@civil.nits.ac.in, Student, Department of civil engineering ,NIT Silchar
+
+Corresponding Author: Olympa Baro (olympa@civil.nits.ac.in)
+
+--- Presenter ---
+Avik Gupta, avik_ug_24@civil.nits.ac.in, Student, Department of civil engineering ,NIT Silchar
+
+Mode of Presentation: oral
+Submitted At: 2025-08-20 15:28:45

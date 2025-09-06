@@ -1,0 +1,19 @@
+Application ID: RICd7449942
+Title: iPSC-derived Neutrophils Expressing Chimeric Antigenic Receptor for Targeted Breast Cancer Therapy
+Abstract: Breast cancer remains the leading malignancy among women, where HER2-positive subtypes pose significant therapeutic challenges owing to poor solid tumour penetration and resistance observed with CAR-T cell therapy. This study is trying to develop an iPSC-based platform to generate CAR-engineered neutrophils for targeted therapy. A dual gene editing strategy was applied: GATA1 knockout to enhance granulocytic differentiation and Pertuzumab-derived CAR integration into the AAVS1 locus for HER2 targeting. An in-house iPSC line (C3) was validated, and essential molecular tools were successfully constructed and confirmed. These results provide the foundation for advancing iPSC-derived CAR-neutrophil immunotherapies against solid tumours.
+Keywords: Breast cancer, Neutrophils, Chimeric antigen receptor
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Harsh Vikram Singh, harsh.vsingh@iitg.ac.in, Research Scholar, IITG
+Author 2: Rajkumar P. Thummer, rthu@iitg.ac.in, Assistant Professor, IITG
+
+Corresponding Author: Rajkumar P. Thummer (rthu@iitg.ac.in)
+
+--- Presenter ---
+Harsh Vikram Singh, harsh.vsingh@iitg.ac.in, Research Scholar, IITG
+
+Mode of Presentation: oral
+Submitted At: 2025-08-30 17:42:48

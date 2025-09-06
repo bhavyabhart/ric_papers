@@ -1,0 +1,22 @@
+Application ID: RICda02ccf0
+Title: Towards Practical SERS Sensing: Easy-to-Fabricate Plasmonic Substrates for Micro- and Nanoplastic Detection 
+Abstract: Micro- and nanoplastics (MNPs) are emerging pollutants that are difficult to detect using convention-al Raman or FTIR methods due to weak signals and matrix interference. Surface-enhanced Raman scattering (SERS) offers ultrasensitive molecular fingerprinting, but existing substrates often suffer from poor reproducibility and complex fabrication. Here, we present a scalable patterned PDMS–AuNP plasmonic substrate, fabricated via CD/DVD grating replication, APTES functionalization, and immobilization of 10–30 nm gold nanoparticles. The resulting plasmonic hotspots enable sensi-tive, reproducible detection of trace MNPs. This is the first patterned PDMS–AuNP platform tai-lored for MNP monitoring, offering practical scalability and applicability to complex environmental samples.
+Keywords: Surface-Enhanced Raman Scattering, Micro- and Nanoplastics, Plasmonic Substrate, PDMS–Gold Nanoparticles.
+Submission Type: abstract
+Publication Status: no
+Publish With RIC: no
+
+--- Authors ---
+Author 1: Saurabh Dubey , saurabh.dubey@iitg.ac.in, Student, Centre for Nanotechnology, Indian Institute of Technology Guwahati
+Author 2: Aman Paul, amanpaul21@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati
+Author 3: Musaddique Mahfuz Ahmed, a.musaddique@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati
+Author 4: Srijita De, d.srijita@iitg.ac.in, Student, Centre for Nanotechnology, Indian Institute of Technology Guwahati
+Author 5: Dipankar Bandyopadhyay, dipban@iitg.ac.in, Student, Department of Chemical Engineering, Indian Institute of Technology Guwahati
+
+Corresponding Author: Dipankar Bandyopadhyay (dipban@iitg.ac.in)
+
+--- Presenter ---
+Saurabh Dubey , saurabh.dubey@iitg.ac.in, Student, Centre for Nanotechnology, Indian Institute of Technology Guwahati
+
+Mode of Presentation: poster
+Submitted At: 2025-08-20 17:35:57
